@@ -149,6 +149,10 @@
   .ghost-open .ghost-dist { color:var(--muted); font-size:.78rem; font-weight:400; }
   .ghost-del { flex:none; background:transparent; border:none; color:var(--muted); cursor:pointer; padding:2px 6px; font-size:.95rem; }
   .ghost-del:hover, .ghost-del:focus-visible { color:#f87171; }
+  .ghost-onroute { flex-basis:100%; display:flex; flex-wrap:wrap; align-items:center; gap:8px; color:#fbbf24; font-size:.78rem; }
+  .ghost-offroute { background:#7c2d12; border:1px solid #f59e0b; color:#fde68a; border-radius:20px; padding:2px 10px; font-size:.75rem; cursor:pointer; }
+  .ghost-offroute:hover, .ghost-offroute:focus-visible { background:#92400e; }
+  button.stop-alternate { border:1px solid #a16207; cursor:pointer; }
   #golfMsg:empty { display:none; }
   #golfMsg { font-size:.85rem; margin-top:8px; }
   #golfMap, #foodMap, #barMap, #brewMap, #campMap, #hotelMap { display:none; }
@@ -1519,7 +1523,7 @@ function renderStops(){
       + '<span class="stop-info">' + esc(s.name)
       + (isStart ? ' <span class="tag">start</span>' : '')
       + (isEnd ? ' <span class="tag">end</span>' : '')
-      + ' <span class="tag ghost-tag stop-alternate" hidden>alternate</span>'
+      + ' <button type="button" class="tag ghost-tag stop-alternate" data-act="offroute" data-id="' + s.id + '" hidden title="Take this stop off the route and keep it only as an alternate marker">alternate · take off route</button>'
       + '<br><span class="muted">' + s.lat.toFixed(3) + ', ' + s.lng.toFixed(3) + '</span>'
       + attBadge(s.name)
       + '<br><span class="stop-wx muted" data-wx="' + i + '" hidden></span></span>';
@@ -1571,6 +1575,7 @@ $('stops').addEventListener('click', e => {
   if (b.dataset.act === 'hotels') { findHotelsForStop(state.stops[i]); return; }
   if (b.dataset.act === 'food') { findFoodForStop(state.stops[i]); return; }
   if (b.dataset.act === 'note') { openStopPanel(state.stops[i]); return; }
+  if (b.dataset.act === 'offroute') { takeStopOffRoute(b.dataset.id); return; }
   if (b.dataset.act === 'del') {
     const stop = state.stops[i];
     if (!confirm('Remove “' + stop.name + '” from the route?\n\nThis changes the shared plan for everyone, and the route, mileage and itinerary all move.')) return;
@@ -2982,7 +2987,7 @@ function paintGhosts(){
     ul.querySelectorAll('li[data-stop]').forEach(li => {
       const stop = state.stops.find(s => s.id === li.dataset.stop);
       const tag = li.querySelector('.stop-alternate');
-      if (tag) tag.hidden = !(stop && ghostList().some(g => ghostKey(g) === ghostKey(stop)));
+      if (tag) tag.hidden = !(stop && ghostList().some(g => samePlace(g, stop)));
     });
   }
   renderGhostList();
@@ -3008,14 +3013,22 @@ function paintGhostToggles(){
 }
 
 function ghostRowsHTML(list){
-  return list.map((g, i) =>
-    '<div class="ghost-item">'
-    + '<button type="button" class="ghost-open" data-ghost-show="' + i + '">'
-    + '<span>' + esc(g.name) + '<span class="tag ghost-tag">alternate</span></span>'
-    + '<span class="ghost-dist">Tap to find its dashed pin on the route map</span>'
-    + '</button>'
-    + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternates">✕</button>'
-    + '</div>').join('');
+  return list.map((g, i) => {
+    const stop = stopForCourse(g);
+    return '<div class="ghost-item">'
+      + '<button type="button" class="ghost-open" data-ghost-show="' + i + '">'
+      + '<span>' + esc(g.name) + '<span class="tag ghost-tag">alternate</span></span>'
+      + '<span class="ghost-dist">' + (stop
+        ? 'Also stop ' + (state.stops.indexOf(stop) + 1) + ' on your route — it is still part of the drive'
+        : 'Tap to find its alternate pin on the route map') + '</span>'
+      + '</button>'
+      + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternates">✕</button>'
+      + (stop
+        ? '<span class="ghost-onroute">Still on the route as “' + esc(stop.name) + '”'
+          + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></span>'
+        : '')
+      + '</div>';
+  }).join('');
 }
 
 // The same rows are painted in the golf panel and again under the route's own
@@ -3051,11 +3064,35 @@ function showGhostOnMap(g){
 // trip", or by someone else on the trip. That is the only way an alternate can
 // end up on the driving path, so it is found by name or by being close enough to
 // be the same place.
-function stopForCourse(course){
+// Two entries are the same place when they are within about five kilometres or
+// their names are the same once punctuation and city suffixes are ignored. The
+// radius is deliberately loose: a course picked from search and the same course
+// typed in by hand rarely carry identical coordinates.
+function samePlace(a, b){
+  if (!a || !b) return false;
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  const near = (a, b) => Math.abs(+a.lat - +b.lat) < 0.005 && Math.abs(+a.lng - +b.lng) < 0.005;
-  const want = norm(course.name);
-  return (state.stops || []).find(s => near(s, course) || (want && norm(s.name) === want)) || null;
+  if (Math.abs(+a.lat - +b.lat) < 0.05 && Math.abs(+a.lng - +b.lng) < 0.05) return true;
+  const x = norm(a.name), y = norm(b.name);
+  if (!x || !y) return false;
+  return x === y || (Math.min(x.length, y.length) >= 8 && (x.includes(y) || y.includes(x)));
+}
+
+function stopForCourse(course){
+  if (typeof state === 'undefined' || !state || !Array.isArray(state.stops)) return null;
+  return state.stops.find(s => samePlace(s, course)) || null;
+}
+
+// The one thing that can put an alternate on the driving path is a stop at the
+// same place. This takes it off in one tap, from the stops list or the
+// alternates list.
+async function takeStopOffRoute(id){
+  const stop = ((typeof state !== 'undefined' && state && state.stops) || []).find(s => s.id === id);
+  if (!stop) return;
+  if (!confirm('Take “' + stop.name + '” off the route?\n\nIt stays on the map as an alternate marker. The drive, mileage, days and budget change for everyone on the trip.')) return;
+  const gone = await write('DELETE', '/api/stops/' + encodeURIComponent(id));
+  golfMsg(gone
+    ? '“' + stop.name + '” is off the route — the alternate marker stays.'
+    : 'Could not take that stop off the route — try again.');
 }
 
 async function toggleGhost(course){
@@ -3178,6 +3215,8 @@ $('golfList').addEventListener('change', e => {
 });
 
 function handleGhostListClick(e){
+  const off = e.target.closest('[data-ghost-off]');
+  if (off) { takeStopOffRoute(off.dataset.ghostOff); return; }
   const del = e.target.closest('[data-ghost-del]');
   if (del) { removeGhost(ghostList()[+del.dataset.ghostDel]); return; }
   const show = e.target.closest('[data-ghost-show]');
