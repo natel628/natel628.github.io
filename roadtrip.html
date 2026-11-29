@@ -576,7 +576,7 @@
       <button type="button" class="explore-tab" data-tab="events" role="tab" aria-selected="false">🏟️ Events</button>
     </div>
     <div class="explore-panel" id="panel-golf">
-      <p class="muted">Search a town or area, or click the map to drop a search pin, then look over the courses and add one straight to your route. Tick <b>Alternate</b> on a course you might want instead — it shows as a ghost pin for reference and is never added to the trip.</p>
+              <p class="muted">Search a town or area, or click the map to drop a search pin, then look over the courses and add one straight to your route. Tick <b>Alternate</b> on a course you might want instead — it shows as a ghost pin for reference and is never added to the trip. If that course is already a stop, ticking Alternate takes it off the route too.</p>
       <div class="row">
         <input id="golfQuery" placeholder="Search near — e.g. Bethpage, NY" aria-label="Search golf courses near" />
         <select id="golfRadius" aria-label="Search radius" style="max-width:170px;flex:none">
@@ -2990,11 +2990,18 @@ function paintGhosts(){
   // further down the page.
   const notice = $('altNotice');
   if (notice) {
-    const pairs = ghostList().map(g => ({ g, stop: stopForCourse(g) })).filter(p => p.stop && state && state.stops);
-    notice.hidden = !pairs.length;
-    notice.innerHTML = pairs.map(p => '<div class="alt-notice-row"><span>⚠️ “' + esc(p.g.name)
-      + '” is also stop ' + (state.stops.indexOf(p.stop) + 1) + ' on your route — the drive still goes there.</span>'
-      + '<button type="button" class="alt-notice-btn" data-ghost-off="' + esc(p.stop.id) + '">Take it off the route</button></div>').join('');
+    const rows = ghostList().map(g => {
+      const stop = stopForCourse(g);
+      const near = stop ? null : stopNear(g);
+      if (!stop && !near) return '';
+      const named = stop ? stop : near.stop;
+      return '<div class="alt-notice-row"><span>⚠️ “' + esc(g.name) + '” is still on your route as “' + esc(named.name) + '”'
+        + (stop ? ' (stop ' + (state.stops.indexOf(stop) + 1) + ')' : ' (' + near.mi.toFixed(1) + ' mi away)')
+        + ' — the drive still goes there.</span>'
+        + '<button type="button" class="alt-notice-btn" data-ghost-off="' + esc(named.id) + '">Take it off the route</button></div>';
+    }).filter(Boolean);
+    notice.hidden = !rows.length;
+    notice.innerHTML = rows.join('');
   }
 
   // A stop that sits on an alternate (the same course added to the trip) says so
@@ -3037,14 +3044,11 @@ function ghostRowsHTML(list){
       + '<button type="button" class="ghost-open" data-ghost-show="' + i + '">'
       + '<span>' + esc(g.name) + '<span class="tag ghost-tag">alternate</span></span>'
       + '<span class="ghost-dist">' + (stop
-        ? 'Also stop ' + (state.stops.indexOf(stop) + 1) + ' on your route — it is still part of the drive'
+        ? 'Also stop ' + (state.stops.indexOf(stop) + 1) + ' on your route'
         : 'Tap to find its alternate pin on the route map') + '</span>'
       + '</button>'
       + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternates">✕</button>'
-      + (stop
-        ? '<span class="ghost-onroute">Still on the route as “' + esc(stop.name) + '”'
-          + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></span>'
-        : '')
+      + stopStillOnRouteHTML(g)
       + '</div>';
   }).join('');
 }
@@ -3100,6 +3104,36 @@ function stopForCourse(course){
   return state.stops.find(s => samePlace(s, course)) || null;
 }
 
+// A search result and a hand-typed stop for the same course rarely carry the
+// same name or coordinates, so when nothing matches exactly the nearest stop is
+// offered by name and distance instead. Nothing is removed until it is tapped.
+function stopNear(place, maxMi){
+  if (typeof state === 'undefined' || !state || !Array.isArray(state.stops)) return null;
+  if (!Number.isFinite(+place.lat) || !Number.isFinite(+place.lng)) return null;
+  let best = null;
+  state.stops.forEach(s => {
+    if (!Number.isFinite(+s.lat) || !Number.isFinite(+s.lng)) return;
+    const mi = legMi(s, place);
+    if (!Number.isFinite(mi)) return;
+    if (!best || mi < best.mi) best = { stop: s, mi };
+  });
+  return best && best.mi <= (maxMi || 20) ? best : null;
+}
+
+// One line under the map and one under each alternate, so a place that is both
+// a stop and an alternate always has a way off the route right next to it.
+function stopStillOnRouteHTML(place){
+  const stop = stopForCourse(place);
+  if (stop) {
+    return '<span class="ghost-onroute">Still stop ' + (state.stops.indexOf(stop) + 1) + ' on the route (“' + esc(stop.name) + '”)'
+      + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></span>';
+  }
+  const near = stopNear(place);
+  if (!near) return '';
+  return '<span class="ghost-onroute">The route still goes to “' + esc(near.stop.name) + '”, ' + near.mi.toFixed(1) + ' mi away — looks like the same place?'
+    + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(near.stop.id) + '">Take it off the route</button></span>';
+}
+
 // The one thing that can put an alternate on the driving path is a stop at the
 // same place. This takes it off in one tap, from the stops list or the
 // alternates list.
@@ -3118,24 +3152,17 @@ async function toggleGhost(course){
   const key = ghostKey(course);
   const before = ghostList().slice();
   const on = !before.some(g => ghostKey(g) === key);
-  // Keeping a marker must not keep a detour: offer to take the same place off
-  // the route, so it shows up and nothing else changes.
-  let demote = null;
-  if (on) {
-    const twin = stopForCourse(course);
-    if (twin) {
-      const at = state.stops.indexOf(twin) + 1;
-      if (confirm('“' + twin.name + '” is already stop ' + at + ' on your route.\n\nRemove it from the route so it only shows as an alternate marker?\n\nThe drive, mileage, days and budget are recalculated without it, for everyone on the trip.')) {
-        demote = twin;
-      }
-    }
-  }
+  // Alternate means not a destination. Ticking it on a place that is already a
+  // stop takes that stop off the route in the same tap, so the marker is the only
+  // thing left on the map — no confirm in between, no trip that still drives
+  // there. Unticking only drops the marker; the stop is not put back.
+  const demote = on ? stopForCourse(course) : null;
   extra.ghosts = on
     ? before.concat([{ id: 'g' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: course.name, lat: +course.lat, lng: +course.lng, at: Date.now() }])
     : before.filter(g => ghostKey(g) !== key);
   paintGhosts();
   golfMsg(on
-    ? '“' + course.name + '” is an alternate — ghost pin on the route map, route unchanged.'
+    ? '“' + course.name + '” is an alternate — ghost pin only' + (demote ? ', taking its stop off the route…' : ', route unchanged.')
     : '“' + course.name + '” is no longer an alternate.');
   if (!await saveExtras()) {
     extra.ghosts = before;
