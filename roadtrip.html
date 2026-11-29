@@ -129,6 +129,14 @@
   .ghost-box input { flex:none; width:16px; height:16px; min-width:0; margin:0; padding:0; border:0; accent-color:var(--accent); cursor:pointer; }
   .ghost-box.on { color:var(--accent); }
   .ghost-box:focus-within { outline:2px solid var(--accent); outline-offset:3px; border-radius:4px; }
+  /* A tucked-aside course says so in the list, beside its name. */
+  .ghost-tag { background:#7c5a13; color:#fde68a; font-size:.7rem; letter-spacing:.04em; text-transform:uppercase; margin:0 0 0 6px; padding:1px 8px; }
+  .tag.ghost-tag[hidden] { display:none; }
+  /* Pins on the route map wear the same word permanently, so a dashed marker
+     can never be mistaken for a stop — least of all the end of the trip. */
+  .leaflet-tooltip.ghost-tip { background:transparent; border:none; box-shadow:none; padding:0; color:#94a3b8;
+    font-size:.68rem; letter-spacing:.05em; text-transform:uppercase; text-shadow:0 1px 2px #0f172a; }
+  .leaflet-tooltip.ghost-tip::before { display:none; }
   #ghostWrap { margin-top:14px; border-top:1px dashed #334155; padding-top:10px; }
   #ghostWrap[hidden] { display:none; }
   #ghostWrap h3 { margin:0 0 2px; font-size:1rem; }
@@ -449,7 +457,7 @@
       <div class="ac"><input id="locInput" placeholder="Add a stop in between — city, park, address…" /></div>
       <button id="addLoc" type="button">Add stop</button>
     </div>
-    <p class="muted" id="ghostLegend" hidden style="margin:0 0 6px;font-size:.8rem">◌ Dashed grey pins are backup golf courses — saved for reference, not part of the route.</p>
+    <p class="muted" id="ghostLegend" hidden style="margin:0 0 6px;font-size:.8rem">◌ Dashed grey pins are alternate golf courses — saved for reference, not part of the route.</p>
     <div id="map"></div>
     <div id="mapAdd" class="row" hidden style="margin-top:10px;align-items:center">
       <input id="mapAddName" placeholder="Name this stop" aria-label="Name for the stop you clicked on the map" autocomplete="off" />
@@ -550,7 +558,7 @@
       <button type="button" class="explore-tab" data-tab="events" role="tab" aria-selected="false">🏟️ Events</button>
     </div>
     <div class="explore-panel" id="panel-golf">
-      <p class="muted">Search a town or area, or click the map to drop a search pin, then look over the courses and add one straight to your route. Tick <b>Backup</b> on a course you might want instead — it shows as a ghost pin for reference and is never added to the trip.</p>
+      <p class="muted">Search a town or area, or click the map to drop a search pin, then look over the courses and add one straight to your route. Tick <b>Alternate</b> on a course you might want instead — it shows as a ghost pin for reference and is never added to the trip.</p>
       <div class="row">
         <input id="golfQuery" placeholder="Search near — e.g. Bethpage, NY" aria-label="Search golf courses near" />
         <select id="golfRadius" aria-label="Search radius" style="max-width:170px;flex:none">
@@ -570,7 +578,7 @@
       <div id="golfMap"></div>
       <div id="golfList"></div>
       <div id="ghostWrap" hidden>
-        <h3>👻 Backup courses <span class="muted" id="ghostCount" style="font-weight:400;font-size:.85rem"></span></h3>
+        <h3>👻 Alternate courses <span class="muted" id="ghostCount" style="font-weight:400;font-size:.85rem"></span></h3>
         <p class="muted" style="margin:2px 0 0;font-size:.85rem">Kept as ghost pins on the route map, so you know where they are if a course is full. The route, mileage, days and budget are left exactly as they are.</p>
         <div id="ghostList"></div>
       </div>
@@ -2951,7 +2959,8 @@ function paintGhosts(){
       fillColor: '#94a3b8', fillOpacity: 0.05
     })
       .addTo(ghostLayer)
-      .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Backup course — a ghost pin, not on your route.</span>');
+      .bindTooltip('alternate', { permanent: true, direction: 'top', offset: [0, -6], className: 'ghost-tip', opacity: 1 })
+      .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Alternate course — a ghost pin, not on your route.</span>');
   });
   renderGhostList();
   paintGhostToggles();
@@ -2967,7 +2976,11 @@ function paintGhostToggles(){
     const label = box.closest('.ghost-box');
     if (label) label.classList.toggle('on', on);
     const row = box.closest('.golf-item');
-    if (row) row.classList.toggle('ghosted', on);
+    if (row) {
+      row.classList.toggle('ghosted', on);
+      const tag = row.querySelector('.ghost-tag');
+      if (tag) tag.hidden = !on;
+    }
   });
 }
 
@@ -2983,7 +2996,7 @@ function renderGhostList(){
     + '<span>' + esc(g.name) + '</span>'
     + '<span class="ghost-dist">Tap to find it on the route map</span>'
     + '</button>'
-    + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from backup courses">✕</button>'
+    + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternate courses">✕</button>'
     + '</div>').join('');
 }
 
@@ -3006,12 +3019,12 @@ async function toggleGhost(course){
     : before.filter(g => ghostKey(g) !== key);
   paintGhosts();
   golfMsg(on
-    ? '“' + course.name + '” is a backup — ghost pin on the route map, route unchanged.'
-    : '“' + course.name + '” is no longer a backup.');
+    ? '“' + course.name + '” is an alternate — ghost pin on the route map, route unchanged.'
+    : '“' + course.name + '” is no longer an alternate.');
   if (!await saveExtras()) {
     extra.ghosts = before;
     paintGhosts();
-    golfMsg('Could not save the backup list — nothing was changed.');
+    golfMsg('Could not save the alternate list — nothing was changed.');
   }
 }
 
@@ -3020,11 +3033,11 @@ async function removeGhost(g){
   const before = ghostList().slice();
   extra.ghosts = before.filter(x => ghostKey(x) !== ghostKey(g));
   paintGhosts();
-  golfMsg('“' + g.name + '” removed from backups.');
+  golfMsg('“' + g.name + '” removed from alternates.');
   if (!await saveExtras()) {
     extra.ghosts = before;
     paintGhosts();
-    golfMsg('Could not save the backup list — nothing was changed.');
+    golfMsg('Could not save the alternate list — nothing was changed.');
   }
 }
 
@@ -3049,10 +3062,10 @@ function renderGolf(){
   el.innerHTML = golfCourses.map((c, i) =>
     '<div class="golf-item">'
     + '<button type="button" class="golf-pick" data-pick="' + i + '">'
-    + '<span class="golf-name">' + esc(c.name) + '</span>'
+    + '<span class="golf-name">' + esc(c.name) + '<span class="tag ghost-tag" hidden>alternate</span></span>'
     + '<span class="golf-dist">' + esc(distanceLabel(c, golfCenter ? golfCenter.name : 'search')) + '</span>'
     + '</button>'
-    + '<label class="ghost-box"><input type="checkbox" data-ghost="' + i + '" aria-label="Keep ' + esc(c.name) + ' as a backup course — ghost pin only, not on the route" />Backup</label>'
+    + '<label class="ghost-box"><input type="checkbox" data-ghost="' + i + '" aria-label="Keep ' + esc(c.name) + ' as an alternate course — ghost pin only, not on the route" />Alternate</label>'
     + '<button type="button" class="small ghost" data-maptrig="' + i + '" aria-label="Map options for ' + esc(c.name) + '">🗺️</button>'
     + '<button type="button" class="small" data-add="' + i + '" aria-label="Add ' + esc(c.name) + ' to the trip">Add to trip</button>'
     + '</div>').join('');
