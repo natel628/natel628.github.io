@@ -132,11 +132,14 @@
   /* A tucked-aside course says so in the list, beside its name. */
   .ghost-tag { background:#7c5a13; color:#fde68a; font-size:.7rem; letter-spacing:.04em; text-transform:uppercase; margin:0 0 0 6px; padding:1px 8px; }
   .tag.ghost-tag[hidden] { display:none; }
-  /* Pins on the route map wear the same word permanently, so a dashed marker
-     can never be mistaken for a stop — least of all the end of the trip. */
-  .leaflet-tooltip.ghost-tip { background:transparent; border:none; box-shadow:none; padding:0; color:#94a3b8;
-    font-size:.68rem; letter-spacing:.05em; text-transform:uppercase; text-shadow:0 1px 2px #0f172a; }
-  .leaflet-tooltip.ghost-tip::before { display:none; }
+  /* An alternate on the route map is a badge that carries its own word, so it
+     can never be mistaken for a stop — least of all the end of the trip. Muted,
+     and drawn behind the route's own amber pins. */
+  .alt-icon { background:none; border:none; }
+  .alt-pin { display:block; width:100%; text-align:center; font-size:.6rem; line-height:1.6; letter-spacing:.08em;
+    text-transform:uppercase; color:#fbbf24; background:rgba(15,23,42,.72); border:1px dashed #a16207;
+    border-radius:999px; white-space:nowrap; }
+  #ghostRouteWrap[hidden] { display:none; }
   #ghostWrap { margin-top:14px; border-top:1px dashed #334155; padding-top:10px; }
   #ghostWrap[hidden] { display:none; }
   #ghostWrap h3 { margin:0 0 2px; font-size:1rem; }
@@ -474,6 +477,11 @@
       <ul id="stops"></ul>
     </div>
     <button type="button" id="toggleStops" class="small ghost stops-toggle" hidden aria-controls="stopsWrap" aria-expanded="false">Show all stops ▾</button>
+    <div id="ghostRouteWrap" hidden style="margin-top:12px;border-top:1px dashed #334155;padding-top:10px">
+      <h3 style="margin:0 0 2px;font-size:1rem">👻 Alternates <span class="muted" id="ghostRouteCount" style="font-weight:400;font-size:.85rem"></span></h3>
+      <p class="muted" style="margin:2px 0 0;font-size:.8rem">Not on the route and not in the mileage — tap one to jump to its dashed pin.</p>
+      <div id="ghostRouteList" style="display:grid;gap:8px;margin-top:8px"></div>
+    </div>
     <p id="wxNightNote" class="muted" style="margin:6px 0 0;font-size:.8rem" hidden></p>
     <div id="stopPanel" hidden style="margin-top:14px;border-top:1px solid #334155;padding-top:12px">
       <h3 style="margin:0 0 4px;font-size:1rem">📎 <span id="stopPanelTitle"></span></h3>
@@ -1511,6 +1519,7 @@ function renderStops(){
       + '<span class="stop-info">' + esc(s.name)
       + (isStart ? ' <span class="tag">start</span>' : '')
       + (isEnd ? ' <span class="tag">end</span>' : '')
+      + ' <span class="tag ghost-tag stop-alternate" hidden>alternate</span>'
       + '<br><span class="muted">' + s.lat.toFixed(3) + ', ' + s.lng.toFixed(3) + '</span>'
       + attBadge(s.name)
       + '<br><span class="stop-wx muted" data-wx="' + i + '" hidden></span></span>';
@@ -2951,17 +2960,31 @@ function paintGhosts(){
   const legend = $('ghostLegend');
   if (legend) legend.hidden = !list.length;
   list.forEach(g => {
-    // Kept deliberately faint: a thin dashed outline with almost no fill, so a
-    // backup reads as a note in the margin rather than part of the planned trip
-    // and its solid amber route line.
-    L.circleMarker([+g.lat, +g.lng], {
-      radius: 7, color: '#94a3b8', weight: 1.5, opacity: 0.4, dashArray: '2 5',
-      fillColor: '#94a3b8', fillOpacity: 0.05
-    })
+    // A badge rather than a pin: a dashed circle this faint vanished against the
+    // light map and left a stray word floating over a real stop, so the marker
+    // itself now says "alternate".
+    const altIcon = L.divIcon({
+      className: 'alt-icon',
+      html: '<span class="alt-pin">alternate</span>',
+      iconSize: [64, 18],
+      iconAnchor: [32, 9]
+    });
+    L.marker([+g.lat, +g.lng], { icon: altIcon, zIndexOffset: -500 })
       .addTo(ghostLayer)
-      .bindTooltip('alternate', { permanent: true, direction: 'top', offset: [0, -6], className: 'ghost-tip', opacity: 1 })
-      .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Alternate course — a ghost pin, not on your route.</span>');
+      .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Alternate course — not on your route.</span>');
   });
+
+  // A stop that sits on an alternate (the same course added to the trip) says so
+  // in the stops list too, so the entry below the map is never mistakable for a
+  // plain destination.
+  const ul = $('stops');
+  if (ul && typeof state !== 'undefined' && state && Array.isArray(state.stops)) {
+    ul.querySelectorAll('li[data-stop]').forEach(li => {
+      const stop = state.stops.find(s => s.id === li.dataset.stop);
+      const tag = li.querySelector('.stop-alternate');
+      if (tag) tag.hidden = !(stop && ghostList().some(g => ghostKey(g) === ghostKey(stop)));
+    });
+  }
   renderGhostList();
   paintGhostToggles();
 }
@@ -2984,20 +3007,35 @@ function paintGhostToggles(){
   });
 }
 
-function renderGhostList(){
-  const wrap = $('ghostWrap'), el = $('ghostList');
-  if (!wrap || !el) return;
-  const list = ghostList();
-  wrap.hidden = !list.length;
-  $('ghostCount').textContent = list.length ? list.length + ' saved' : '';
-  el.innerHTML = list.map((g, i) =>
+function ghostRowsHTML(list){
+  return list.map((g, i) =>
     '<div class="ghost-item">'
     + '<button type="button" class="ghost-open" data-ghost-show="' + i + '">'
-    + '<span>' + esc(g.name) + '</span>'
-    + '<span class="ghost-dist">Tap to find it on the route map</span>'
+    + '<span>' + esc(g.name) + '<span class="tag ghost-tag">alternate</span></span>'
+    + '<span class="ghost-dist">Tap to find its dashed pin on the route map</span>'
     + '</button>'
-    + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternate courses">✕</button>'
+    + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternates">✕</button>'
     + '</div>').join('');
+}
+
+// The same rows are painted in the golf panel and again under the route's own
+// stops, because that is where the crew looks while planning the drive.
+function renderGhostList(){
+  const list = ghostList();
+  const rows = list.length ? ghostRowsHTML(list) : '';
+  const count = list.length ? list.length + ' saved' : '';
+  const wrap = $('ghostWrap'), el = $('ghostList');
+  if (wrap && el) {
+    wrap.hidden = !list.length;
+    if ($('ghostCount')) $('ghostCount').textContent = count;
+    el.innerHTML = rows;
+  }
+  const rwrap = $('ghostRouteWrap'), rel = $('ghostRouteList');
+  if (rwrap && rel) {
+    rwrap.hidden = !list.length;
+    if ($('ghostRouteCount')) $('ghostRouteCount').textContent = count;
+    rel.innerHTML = rows;
+  }
 }
 
 function showGhostOnMap(g){
@@ -3109,12 +3147,14 @@ $('golfList').addEventListener('change', e => {
   if (course) toggleGhost(course);
 });
 
-$('ghostList').addEventListener('click', e => {
+function handleGhostListClick(e){
   const del = e.target.closest('[data-ghost-del]');
   if (del) { removeGhost(ghostList()[+del.dataset.ghostDel]); return; }
   const show = e.target.closest('[data-ghost-show]');
   if (show) { const g = ghostList()[+show.dataset.ghostShow]; if (g) showGhostOnMap(g); }
-});
+}
+$('ghostList').addEventListener('click', handleGhostListClick);
+$('ghostRouteList').addEventListener('click', handleGhostListClick);
 
 function clearGolfPin(){
   golfPin = null;
