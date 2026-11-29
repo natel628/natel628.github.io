@@ -2943,9 +2943,12 @@ function paintGhosts(){
   const legend = $('ghostLegend');
   if (legend) legend.hidden = !list.length;
   list.forEach(g => {
+    // Kept deliberately faint: a thin dashed outline with almost no fill, so a
+    // backup reads as a note in the margin rather than part of the planned trip
+    // and its solid amber route line.
     L.circleMarker([+g.lat, +g.lng], {
-      radius: 7, color: '#cbd5e1', weight: 2, opacity: 0.8, dashArray: '3 4',
-      fillColor: '#cbd5e1', fillOpacity: 0.12
+      radius: 7, color: '#94a3b8', weight: 1.5, opacity: 0.4, dashArray: '2 5',
+      fillColor: '#94a3b8', fillOpacity: 0.05
     })
       .addTo(ghostLayer)
       .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Backup course — a ghost pin, not on your route.</span>');
