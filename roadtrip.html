@@ -153,6 +153,11 @@
   .ghost-offroute { background:#7c2d12; border:1px solid #f59e0b; color:#fde68a; border-radius:20px; padding:2px 10px; font-size:.75rem; cursor:pointer; }
   .ghost-offroute:hover, .ghost-offroute:focus-visible { background:#92400e; }
   button.stop-alternate { border:1px solid #a16207; cursor:pointer; }
+  .alt-notice { margin-top:10px; background:#2a1a06; border:1px solid #a16207; border-radius:8px; padding:8px 10px; color:#fde68a; font-size:.82rem; display:grid; gap:8px; }
+  .alt-notice[hidden] { display:none; }
+  .alt-notice-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+  .alt-notice-btn { background:#f59e0b; color:#1a1206; border:none; border-radius:20px; padding:6px 12px; font-weight:700; font-size:.8rem; cursor:pointer; }
+  .alt-notice-btn:hover, .alt-notice-btn:focus-visible { background:#fbbf24; }
   #golfMsg:empty { display:none; }
   #golfMsg { font-size:.85rem; margin-top:8px; }
   #golfMap, #foodMap, #barMap, #brewMap, #campMap, #hotelMap { display:none; }
@@ -466,6 +471,7 @@
     </div>
     <p class="muted" id="ghostLegend" hidden style="margin:0 0 6px;font-size:.8rem">◌ Dashed grey pins are alternate golf courses — saved for reference, not part of the route.</p>
     <div id="map"></div>
+    <div id="altNotice" class="alt-notice" hidden></div>
     <div id="mapAdd" class="row" hidden style="margin-top:10px;align-items:center">
       <input id="mapAddName" placeholder="Name this stop" aria-label="Name for the stop you clicked on the map" autocomplete="off" />
       <button type="button" id="mapAddGo">Add this stop</button>
@@ -2979,6 +2985,18 @@ function paintGhosts(){
       .bindPopup('<b>' + esc(g.name) + '</b><br><span class="muted">Alternate course — not on your route.</span>');
   });
 
+  // Right under the map, where the pin and the amber line are: an alternate that
+  // is also a stop still bends the drive to it, so say so there rather than only
+  // further down the page.
+  const notice = $('altNotice');
+  if (notice) {
+    const pairs = ghostList().map(g => ({ g, stop: stopForCourse(g) })).filter(p => p.stop && state && state.stops);
+    notice.hidden = !pairs.length;
+    notice.innerHTML = pairs.map(p => '<div class="alt-notice-row"><span>⚠️ “' + esc(p.g.name)
+      + '” is also stop ' + (state.stops.indexOf(p.stop) + 1) + ' on your route — the drive still goes there.</span>'
+      + '<button type="button" class="alt-notice-btn" data-ghost-off="' + esc(p.stop.id) + '">Take it off the route</button></div>').join('');
+  }
+
   // A stop that sits on an alternate (the same course added to the trip) says so
   // in the stops list too, so the entry below the map is never mistakable for a
   // plain destination.
@@ -3224,6 +3242,7 @@ function handleGhostListClick(e){
 }
 $('ghostList').addEventListener('click', handleGhostListClick);
 $('ghostRouteList').addEventListener('click', handleGhostListClick);
+$('altNotice').addEventListener('click', handleGhostListClick);
 
 function clearGolfPin(){
   golfPin = null;
