@@ -2992,13 +2992,10 @@ function paintGhosts(){
   if (notice) {
     const rows = ghostList().map(g => {
       const stop = stopForCourse(g);
-      const near = stop ? null : stopNear(g);
-      if (!stop && !near) return '';
-      const named = stop ? stop : near.stop;
-      return '<div class="alt-notice-row"><span>⚠️ “' + esc(g.name) + '” is still on your route as “' + esc(named.name) + '”'
-        + (stop ? ' (stop ' + (state.stops.indexOf(stop) + 1) + ')' : ' (' + near.mi.toFixed(1) + ' mi away)')
-        + ' — the drive still goes there.</span>'
-        + '<button type="button" class="alt-notice-btn" data-ghost-off="' + esc(named.id) + '">Take it off the route</button></div>';
+      if (!stop) return '';
+      return '<div class="alt-notice-row"><span>⚠️ “' + esc(g.name) + '” is still stop ' + (state.stops.indexOf(stop) + 1)
+        + ' on your route (“' + esc(stop.name) + '”) — the drive still goes there.</span>'
+        + '<button type="button" class="alt-notice-btn" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></div>';
     }).filter(Boolean);
     notice.hidden = !rows.length;
     notice.innerHTML = rows.join('');
@@ -3038,19 +3035,15 @@ function paintGhostToggles(){
 }
 
 function ghostRowsHTML(list){
-  return list.map((g, i) => {
-    const stop = stopForCourse(g);
-    return '<div class="ghost-item">'
+  return list.map((g, i) =>
+    '<div class="ghost-item">'
       + '<button type="button" class="ghost-open" data-ghost-show="' + i + '">'
       + '<span>' + esc(g.name) + '<span class="tag ghost-tag">alternate</span></span>'
-      + '<span class="ghost-dist">' + (stop
-        ? 'Also stop ' + (state.stops.indexOf(stop) + 1) + ' on your route'
-        : 'Tap to find its alternate pin on the route map') + '</span>'
+      + '<span class="ghost-dist">Tap to find its alternate pin on the route map</span>'
       + '</button>'
       + '<button type="button" class="ghost-del" data-ghost-del="' + i + '" aria-label="Remove ' + esc(g.name) + ' from alternates">✕</button>'
       + stopStillOnRouteHTML(g)
-      + '</div>';
-  }).join('');
+      + '</div>').join('');
 }
 
 // The same rows are painted in the golf panel and again under the route's own
@@ -3090,13 +3083,23 @@ function showGhostOnMap(g){
 // their names are the same once punctuation and city suffixes are ignored. The
 // radius is deliberately loose: a course picked from search and the same course
 // typed in by hand rarely carry identical coordinates.
+function normPlaceName(s){ return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+
 function samePlace(a, b){
   if (!a || !b) return false;
-  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   if (Math.abs(+a.lat - +b.lat) < 0.05 && Math.abs(+a.lng - +b.lng) < 0.05) return true;
-  const x = norm(a.name), y = norm(b.name);
+  const x = normPlaceName(a.name), y = normPlaceName(b.name);
   if (!x || !y) return false;
   return x === y || (Math.min(x.length, y.length) >= 8 && (x.includes(y) || y.includes(x)));
+}
+
+// Certain enough to act on without asking: the same name, or pins a couple of
+// hundred metres apart. Anything looser only ever offers, never removes.
+function sameExactPlace(a, b){
+  if (!a || !b) return false;
+  const x = normPlaceName(a.name), y = normPlaceName(b.name);
+  if (x && x === y) return true;
+  return Math.abs(+a.lat - +b.lat) < 0.002 && Math.abs(+a.lng - +b.lng) < 0.002;
 }
 
 function stopForCourse(course){
@@ -3104,34 +3107,21 @@ function stopForCourse(course){
   return state.stops.find(s => samePlace(s, course)) || null;
 }
 
-// A search result and a hand-typed stop for the same course rarely carry the
-// same name or coordinates, so when nothing matches exactly the nearest stop is
-// offered by name and distance instead. Nothing is removed until it is tapped.
-function stopNear(place, maxMi){
+// The same place beyond doubt — the only kind a tick may take off the route on
+// its own, without a stop disappearing from under someone else's trip.
+function exactStopForCourse(course){
   if (typeof state === 'undefined' || !state || !Array.isArray(state.stops)) return null;
-  if (!Number.isFinite(+place.lat) || !Number.isFinite(+place.lng)) return null;
-  let best = null;
-  state.stops.forEach(s => {
-    if (!Number.isFinite(+s.lat) || !Number.isFinite(+s.lng)) return;
-    const mi = legMi(s, place);
-    if (!Number.isFinite(mi)) return;
-    if (!best || mi < best.mi) best = { stop: s, mi };
-  });
-  return best && best.mi <= (maxMi || 20) ? best : null;
+  return state.stops.find(s => sameExactPlace(s, course)) || null;
 }
 
-// One line under the map and one under each alternate, so a place that is both
-// a stop and an alternate always has a way off the route right next to it.
+// An alternate that is also a stop says so in its own row and in the line under
+// the map, with the single action that settles it. A stop that merely sits near
+// an alternate is an ordinary stop and keeps its own ✕ in the stop list.
 function stopStillOnRouteHTML(place){
   const stop = stopForCourse(place);
-  if (stop) {
-    return '<span class="ghost-onroute">Still stop ' + (state.stops.indexOf(stop) + 1) + ' on the route (“' + esc(stop.name) + '”)'
-      + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></span>';
-  }
-  const near = stopNear(place);
-  if (!near) return '';
-  return '<span class="ghost-onroute">The route still goes to “' + esc(near.stop.name) + '”, ' + near.mi.toFixed(1) + ' mi away — looks like the same place?'
-    + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(near.stop.id) + '">Take it off the route</button></span>';
+  if (!stop) return '';
+  return '<span class="ghost-onroute">Still stop ' + (state.stops.indexOf(stop) + 1) + ' on the route (“' + esc(stop.name) + '”)'
+    + '<button type="button" class="ghost-offroute" data-ghost-off="' + esc(stop.id) + '">Take it off the route</button></span>';
 }
 
 // The one thing that can put an alternate on the driving path is a stop at the
@@ -3152,11 +3142,11 @@ async function toggleGhost(course){
   const key = ghostKey(course);
   const before = ghostList().slice();
   const on = !before.some(g => ghostKey(g) === key);
-  // Alternate means not a destination. Ticking it on a place that is already a
-  // stop takes that stop off the route in the same tap, so the marker is the only
-  // thing left on the map — no confirm in between, no trip that still drives
-  // there. Unticking only drops the marker; the stop is not put back.
-  const demote = on ? stopForCourse(course) : null;
+  // Alternate means not a destination. A stop at the very same place is taken
+  // off the route in the same tap, so the marker is the only thing left on the
+  // map. Anything less certain is only offered, from the row or the line under
+  // the map, because that deletes a stop for everyone on the trip.
+  const demote = on ? exactStopForCourse(course) : null;
   extra.ghosts = on
     ? before.concat([{ id: 'g' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: course.name, lat: +course.lat, lng: +course.lng, at: Date.now() }])
     : before.filter(g => ghostKey(g) !== key);
