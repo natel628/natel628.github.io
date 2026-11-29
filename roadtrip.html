@@ -3047,11 +3047,34 @@ function showGhostOnMap(g){
   if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+// The course a row refers to may already be a stop — added earlier from "Add to
+// trip", or by someone else on the trip. That is the only way an alternate can
+// end up on the driving path, so it is found by name or by being close enough to
+// be the same place.
+function stopForCourse(course){
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const near = (a, b) => Math.abs(+a.lat - +b.lat) < 0.005 && Math.abs(+a.lng - +b.lng) < 0.005;
+  const want = norm(course.name);
+  return (state.stops || []).find(s => near(s, course) || (want && norm(s.name) === want)) || null;
+}
+
 async function toggleGhost(course){
   if (!extra) { golfMsg('The shared plan is still loading — try again in a moment.'); return; }
   const key = ghostKey(course);
   const before = ghostList().slice();
   const on = !before.some(g => ghostKey(g) === key);
+  // Keeping a marker must not keep a detour: offer to take the same place off
+  // the route, so it shows up and nothing else changes.
+  let demote = null;
+  if (on) {
+    const twin = stopForCourse(course);
+    if (twin) {
+      const at = state.stops.indexOf(twin) + 1;
+      if (confirm('“' + twin.name + '” is already stop ' + at + ' on your route.\n\nRemove it from the route so it only shows as an alternate marker?\n\nThe drive, mileage, days and budget are recalculated without it, for everyone on the trip.')) {
+        demote = twin;
+      }
+    }
+  }
   extra.ghosts = on
     ? before.concat([{ id: 'g' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name: course.name, lat: +course.lat, lng: +course.lng, at: Date.now() }])
     : before.filter(g => ghostKey(g) !== key);
@@ -3063,6 +3086,13 @@ async function toggleGhost(course){
     extra.ghosts = before;
     paintGhosts();
     golfMsg('Could not save the alternate list — nothing was changed.');
+    return;
+  }
+  if (demote) {
+    const gone = await write('DELETE', '/api/stops/' + encodeURIComponent(demote.id));
+    golfMsg(gone
+      ? '“' + course.name + '” is only an alternate marker now — it is off the route.'
+      : 'Alternate saved, but the stop could not be removed — use the ✕ on that stop.');
   }
 }
 
