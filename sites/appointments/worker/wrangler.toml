@@ -1,0 +1,10 @@
+name = "appointments-api"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ORG_NAME = "Appointments"
+# The page's own origin(s). Add your GitHub Pages URL and any local dev server.
+ALLOWED_ORIGINS = "https://natel628.github.io,http://localhost:3000"
+# "twilio" or "textbelt"
+PROVIDER = "twilio"

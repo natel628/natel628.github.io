@@ -1,0 +1,57 @@
+# Appointments
+
+A weekly appointment calendar with hourly slots from 10 AM to 5 PM. Picking a slot asks
+for a mobile number and texts a six-digit one-time code that is valid from ten minutes
+before the slot until ten minutes after it starts. There is no code entry or check-in
+step — the code arriving is the whole flow.
+
+- `index.html` — the page. Vanilla HTML/CSS/JS, no build step, works on GitHub Pages.
+- `worker/` — optional Cloudflare Worker that actually sends the SMS, so no Twilio
+  credentials ever reach the browser. It stores nothing: no database, no KV namespace.
+
+## Demo mode (default)
+
+`API_BASE` inside `index.html` is empty, so the page simulates the flow: it shows the
+code on screen and books the slot in `localStorage`. No text is sent, no keys needed.
+
+## Sending real texts
+
+Deploy the worker — three commands, no storage to create first:
+
+```bash
+cd sites/appointments/worker
+
+npx wrangler deploy                      # deploy the worker
+
+npx wrangler secret put TWILIO_ACCOUNT_SID
+npx wrangler secret put TWILIO_AUTH_TOKEN
+npx wrangler secret put TWILIO_FROM      # your Twilio number, e.g. +15551234567
+```
+
+Rules from `wrangler.toml` are applied on the next `wrangler deploy`. Check
+`ALLOWED_ORIGINS` matches the page's origin (`https://natel628.github.io` and
+`http://localhost:3000` are already listed).
+
+Then set `API_BASE = 'https://appointments-api.<subdomain>.workers.dev'` in `index.html`.
+
+### Twilio trial limits (important)
+
+- Trial accounts can only text numbers verified in the Twilio console, max 5 of them.
+  Verify the phone you plan to test with under Phone Numbers → Verified Caller IDs.
+- 100 free SMS for 30 days, then the trial expires.
+- US A2P 10DLC registration requires a paid account, and a US long code needs it before
+  carriers reliably deliver. A verified toll-free number avoids 10DLC but needs its own
+  toll-free verification. For a quick test, verify your own number and use the trial
+  sender.
+
+### Free-ish alternative: Textbelt
+
+Textbelt's public key sends one free text per day, or buy prepaid credits. Set
+`PROVIDER = "textbelt"` and `TEXTBELT_KEY` (use `textbelt` for the free key) instead of
+the Twilio secrets. Same worker, same page.
+
+## What this does not do
+
+Bookings live in the browser's `localStorage`, so a slot taken on one device still looks
+open on another, and the server does not reserve slots. That is fine for a one-person
+test; add D1 or KV-backed slot records if two people must not collide.
