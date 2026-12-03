@@ -90,10 +90,14 @@ async function requestCode(request, env, body, corsHeaders) {
     return json({ ok: false, error: 'A code was just sent to that number. Give it a minute.' }, 429, corsHeaders);
   }
 
-  const windowStart = new Date(slot.getTime() - WINDOW_MIN * 60000);
-  const windowEnd = new Date(slot.getTime() + WINDOW_MIN * 60000);
-  const code = randomCode();
-  const message =
+  const provider = providerOf(env);
+  // Twilio Verify makes and owns the code, and it expires 10 minutes after it is
+  // sent, so the window is "now + 10" rather than relative to the slot.
+  const usesVerify = provider === 'twilio-verify' || provider === 'verify';
+  const windowStart = usesVerify ? new Date(now) : new Date(slot.getTime() - WINDOW_MIN * 60000);
+  const windowEnd = usesVerify ? new Date(now + 10 * 60000) : new Date(slot.getTime() + WINDOW_MIN * 60000);
+  const code = usesVerify ? null : randomCode();
+  const message = usesVerify ? '' :
     'Your one time code is ' + code +
     '. It will work between ' + formatTime(windowStart, tz) +
     ' and ' + formatTime(windowEnd, tz) + '. - ' + org;
@@ -117,7 +121,29 @@ async function requestCode(request, env, body, corsHeaders) {
 }
 
 async function sendSms(env, to, text) {
-  const provider = (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
+  const provider = providerOf(env);
+
+  if (provider === 'twilio-verify' || provider === 'verify') {
+    const sid = env.TWILIO_ACCOUNT_SID;
+    const token = env.TWILIO_AUTH_TOKEN;
+    const service = env.TWILIO_VERIFY_SERVICE_SID;
+    if (!sid || !token || !service) {
+      throw new Error('Verify is not configured: set TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN and TWILIO_VERIFY_SERVICE_SID.');
+    }
+    const res = await fetch('https://verify.twilio.com/v2/Services/' + service + '/Verifications', {
+      method: 'POST',
+      headers: {
+        authorization: 'Basic ' + btoa(sid + ':' + token),
+        'content-type': 'application/x-www-form-urlencoded'
+      },
+      body: new URLSearchParams({ To: to, Channel: 'sms' })
+    });
+    if (!res.ok) {
+      const detail = await res.text().catch(() => '');
+      throw new Error('Verify HTTP ' + res.status + ': ' + detail.slice(0, 300));
+    }
+    return;
+  }
 
   if (provider === 'textbelt') {
     const form = new URLSearchParams({
@@ -157,10 +183,17 @@ async function sendSms(env, to, text) {
   }
 }
 
+function providerOf(env) {
+  return (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
+}
+
 function publicSendHint(env) {
-  const provider = (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
+  const provider = providerOf(env);
+  if (provider === 'twilio-verify' || provider === 'verify') {
+    return 'Verify only sends to numbers verified in the console during trial; check the service SID too.';
+  }
   return provider === 'twilio'
-    ? 'Twilio only sends to numbers verified in the console while the account is on trial.'
+    ? 'Twilio trial accounts reject custom message bodies (error 572006) and only send to verified numbers.'
     : 'Check the Textbelt key and remaining quota.';
 }
 

@@ -8,12 +8,19 @@ compatibility_date = "2026-11-01"
 ORG_NAME = "Appointments"
 ALLOWED_ORIGINS = "https://natel628.github.io,http://localhost:3000"
 
-# "textbelt" uses the free public key (1 text/day). Change to "twilio" once the
-# Twilio account is upgraded, and set TWILIO_FROM below.
-PROVIDER = "textbelt"
+# "twilio-verify" sends a real code on a trial account (Twilio owns the text and
+# the 10-minute expiry). "twilio" sends our custom body but needs an upgraded
+# account. "textbelt" is blocked for US numbers on the free key.
+PROVIDER = "twilio-verify"
 
 # Only read when PROVIDER = "twilio".
 TWILIO_FROM = "+17372324091"
+
+# Secrets this deployment needs:
+#   TWILIO_ACCOUNT_SID        (twilio / twilio-verify)
+#   TWILIO_AUTH_TOKEN         (twilio / twilio-verify)
+#   TWILIO_VERIFY_SERVICE_SID (twilio-verify, starts with VA)
+#   TEXTBELT_KEY              (textbelt)
 
 [observability.logs]
 enabled = true

@@ -49,9 +49,27 @@ Then set `API_BASE = 'https://appointments-api.<subdomain>.workers.dev'` in `ind
   carriers reliably deliver. A verified toll-free number avoids 10DLC but needs its own
   toll-free verification.
 
+### Twilio Verify (works on a trial account, no card)
+
+Verify is the one Twilio product that delivers a real code without upgrading: 40 free
+verifications on trial, max 35 SMS per day, to verified numbers only. Set
+`PROVIDER = "twilio-verify"`, create a Verify Service in the console
+(Identity → Verify → Services, the SID starts with `VA`), and store it:
+
+```bash
+npx wrangler secret put TWILIO_VERIFY_SERVICE_SID
+```
+
+Trade-offs: the message text is Twilio's ("SAMPLE TEST: your verification code is
+123456") rather than ours, and the code expires 10 minutes after sending instead of
+running around the appointment slot. Upgrading the account is the only way to send the
+custom body.
+
 ### Free-ish alternative: Textbelt
 
-Textbelt's public key sends one free text per day, or buy prepaid credits. Set
+Textbelt's public key claims one free text per day, but it currently refuses US numbers
+("free SMS are disabled for this country due to abuse"), so it is not a working option
+for a US test. Prepaid credit or an upgraded Twilio account is. Set
 `PROVIDER = "textbelt"` and `TEXTBELT_KEY` (use `textbelt` for the free key) instead of
 the Twilio secrets. Same worker, same page.
 
