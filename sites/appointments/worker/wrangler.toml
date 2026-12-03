@@ -7,7 +7,12 @@ compatibility_date = "2026-11-01"
 [vars]
 ORG_NAME = "Appointments"
 ALLOWED_ORIGINS = "https://natel628.github.io,http://localhost:3000"
-PROVIDER = "twilio"
+
+# "textbelt" uses the free public key (1 text/day). Change to "twilio" once the
+# Twilio account is upgraded, and set TWILIO_FROM below.
+PROVIDER = "textbelt"
+
+# Only read when PROVIDER = "twilio".
 TWILIO_FROM = "+17372324091"
 
 [observability.logs]
