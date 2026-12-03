@@ -6,92 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Asheville\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Asheville\, NC.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70Ubz@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
-SUMMARY:Elf the Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70Ubz\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Ubz
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afubbf@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Canyonland\, Michelle Malone & The Hot Toddies
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/canyonland-michelle-malone-the-the-premier-
- tickets/14358614\\n\\nRefreshed daily from live listings.
-LOCATION:The Premier\, Hickory
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/canyonland-michelle-malone-the-the-pre
- mier-tickets/14358614
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_4mL8DCb@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Smokies Winter Wonderland Light Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-light-show-knoxville
- -tennessee-12-02-2026/event/1B00655B9F43B398\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
- ville-tennessee-12-02-2026/event/1B00655B9F43B398
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_pCuEJ73@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Smokies Winter Wonderland Train Ride
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knoxville
- -tennessee-12-02-2026/event/1B0065638D9E6112\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
- ville-tennessee-12-02-2026/event/1B0065638D9E6112
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAJo0@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Davidson College Wildcats Mens Basketball vs. Dartmouth Big Green 
- Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAJo0\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John M. Belk Arena\, Davidson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJo0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZwx_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Ricky Skaggs
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZwx_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Appalachian Theatre\, Boone
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZwx_
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70Uby@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T140000
 DTEND:20261203T163000
 SUMMARY:Elf the Musical
@@ -104,7 +20,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Uby
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_9xZGAZu@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T163000
 DTEND:20261203T190000
 SUMMARY:NCAA Volleyball Championship- Round 1- Knoxville
@@ -122,7 +38,7 @@ URL:https://www.ticketmaster.com/ncaa-volleyball-championship-round-1-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_4mLoDCE@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T180000
 DTEND:20261203T203000
 SUMMARY:Smokies Winter Wonderland Light Show
@@ -137,7 +53,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pCuIU7p@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T180000
 DTEND:20261203T203000
 SUMMARY:Smokies Winter Wonderland Train Ride
@@ -152,7 +68,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4vAjd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:SOLD OUT! Steven Curtis Chapman: The Music of Christmas Tour - Gre
@@ -172,7 +88,7 @@ URL:https://www.ticketweb.com/event/sold-out-steven-curtis-chapman-first-p
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KEQ1PIM@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Get the Led Out
@@ -186,7 +102,7 @@ URL:https://www.ticketmaster.com/get-the-led-out-asheville-north-carolina-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_622cQ3e@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Leanne Morgan: THE TIME OF OUR LIVES TOUR
@@ -201,7 +117,7 @@ URL:https://www.ticketmaster.com/leanne-morgan-the-time-of-our-charlotte-n
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_f6xAur0@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Warren Miller's "Days Off"
@@ -219,7 +135,7 @@ URL:https://www.ticketmaster.com/warren-millers-days-off-knoxville-tenness
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7J4GI@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Million Dollar Quartet Christmas
@@ -232,7 +148,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J4GI
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7PpO7@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Clint Coley
@@ -245,7 +161,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PpO7
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZapd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:White Christmas
@@ -258,7 +174,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZapd
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_5KZVmhs@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:A Christmas Carol (CBT)
@@ -276,7 +192,7 @@ URL:https://www.ticketmaster.com/a-christmas-carol-cbt-knoxville-tennessee
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_Z@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Elf the Musical
@@ -289,7 +205,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8nrWy9c@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Montell Fish - The Nest Tour
@@ -306,8 +222,56 @@ URL:https://www.ticketmaster.com/montell-fish-the-nest-tour-charlotte-nort
  h-carolina-12-03-2026/event/2D00650A9EF795ED
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-G5viZ_4mLK5CB@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T180000
+DTEND:20261204T203000
+SUMMARY:Smokies Winter Wonderland Light Show
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/smokies-winter-wonderland-light-show-knoxville
+ -tennessee-12-04-2026/event/1B00655B9F4CB3BA\\n\\nRefreshed daily from li
+ ve listings.
+LOCATION:Covenant Health Park\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
+ ville-tennessee-12-04-2026/event/1B00655B9F4CB3BA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_pCunp7I@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T180000
+DTEND:20261204T203000
+SUMMARY:Smokies Winter Wonderland Train Ride
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knoxville
+ -tennessee-12-04-2026/event/1B0065638DA96128\\n\\nRefreshed daily from li
+ ve listings.
+LOCATION:Covenant Health Park\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
+ ville-tennessee-12-04-2026/event/1B0065638DA96128
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_9xZugZ3@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T183000
+DTEND:20261204T210000
+SUMMARY:NCAA Volleyball Championship- Round 2- Knoxville
+DESCRIPTION:All tickets for Tennessee Athletics events are digital tickets
+ . Fans should add each ticket to Apple Wallet or Google Pay to allow for 
+ easier entry into the venue. NOTE: SCREENSHOTS OF TICKETS WILL NOT SCAN A
+ T THE GATE & WILL NOT GRANT ENTRY! University policies and state & federa
+ l laws will be in e\\n\\nhttps://www.ticketmaster.com/ncaa-volleyball-cha
+ mpionship-round-2-knoxville-knoxville-tennessee-12-04-2026/event/1B006578
+ 80375012\\n\\nRefreshed daily from live listings.
+LOCATION:Food City Center\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/ncaa-volleyball-championship-round-2-knox
+ ville-knoxville-tennessee-12-04-2026/event/1B00657880375012
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-rZ7HnEZ1Af1aFV@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Black Glass
@@ -321,7 +285,7 @@ URL:https://www.ticketweb.com/event/black-glass-the-premier-tickets/142892
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_fLZuewD@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Cage Fury Fighting Championships
@@ -339,7 +303,7 @@ URL:https://www.ticketmaster.com/cage-fury-fighting-championships-bristol-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2Tb_Hzm@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190500
 DTEND:20261204T213500
 SUMMARY:Greenville Swamp Rabbits vs. Savannah Ghost Pirates
@@ -355,7 +319,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-savannah-ghos
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70P84@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190500
 DTEND:20261204T213500
 SUMMARY:Greenville Swamp Rabbits vs. Savannah Ghost Pirates
@@ -368,7 +332,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70P84
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7J4Gt@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T193000
 DTEND:20261204T220000
 SUMMARY:Million Dollar Quartet Christmas
@@ -378,5 +342,58 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Centre Stage -SC\, Greenville
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J4Gt
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZa4U@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193000
+DTEND:20261204T220000
+SUMMARY:White Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZa4U\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cain Center For The Arts\, Cornelius
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZa4U
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70U_v@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193000
+DTEND:20261204T220000
+SUMMARY:Elf the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U_v\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barter Theatre\, Abingdon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_v
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7-k4@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T200000
+DTEND:20261204T223000
+SUMMARY:Machinedrum & Sam Binga - 21+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7-k4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Third Room\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7-k4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_KS7fWyf@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261205T120000
+DTEND:20261205T143000
+SUMMARY:The Big Crafty
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/the-big-crafty-asheville-north-carolina-12-05-
+ 2026/event/2D00653CC453DE54\\n\\nRefreshed daily from live listings.
+LOCATION:Harrah's Cherokee Center - Asheville\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-big-crafty-asheville-north-carolina-1
+ 2-05-2026/event/2D00653CC453DE54
 END:VEVENT
 END:VCALENDAR

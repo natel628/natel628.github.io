@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Sports
 X-WR-CALDESC:Upcoming sports.
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB34@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T100000
-DTEND:20261202T123000
+UID:tm-LvZ18QlT2_nUFcSRWrB3h@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T100000
+DTEND:20261203T123000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -20,177 +20,84 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vv1AkZk49GkeSIqEz@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T100000
-DTEND:20261202T123000
-SUMMARY:2026 NAIA WOMEN'S VOLLEYBALL - WEDNESDAY POOL PLAY
+UID:tm-vv1AkZk49GkeSSWt-@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T100000
+DTEND:20261203T123000
+SUMMARY:2026 NAIA WOMEN'S VOLLEYBALL - THURSDAY POOL PLAY
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/2026-naia-womens-volleyball-wednesday-pool-sio
- ux-city-iowa-12-02-2026/event/06006557B3A1D9F8\\n\\nRefreshed daily from 
- live listings.
+ tps://www.ticketmaster.com/2026-naia-womens-volleyball-thursday-pool-siou
+ x-city-iowa-12-03-2026/event/06006557B3CFDA61\\n\\nRefreshed daily from l
+ ive listings.
 LOCATION:Tyson Events Center\, Sioux City
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/2026-naia-womens-volleyball-wednesday-poo
- l-sioux-city-iowa-12-02-2026/event/06006557B3A1D9F8
+URL:https://www.ticketmaster.com/2026-naia-womens-volleyball-thursday-pool
+ -sioux-city-iowa-12-03-2026/event/06006557B3CFDA61
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_G2QKe4d@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T103000
-DTEND:20261202T130000
-SUMMARY:Atlanta Gladiators vs. South Carolina Stingrays
-DESCRIPTION:Ages 2 and older require a ticket. No Refunds . No Exchanges. 
- Pricing\, line up\, and production setup may change without notice. Ticke
- t purchases exceeding the posted ticket limit\, either within a single or
- der or across multiple orders\, may be subject to order(s) being voided w
- ithout notice. Las edad\\n\\nhttps://www.ticketmaster.com/atlanta-gladiat
- ors-vs-south-carolina-stingrays-duluth-georgia-12-02-2026/event/0E0064C3D
- A4C2543\\n\\nRefreshed daily from live listings.
-LOCATION:Gas South Arena\, Duluth
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/atlanta-gladiators-vs-south-carolina-stin
- grays-duluth-georgia-12-02-2026/event/0E0064C3DA4C2543
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70N-v@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T103500
-DTEND:20261202T130500
-SUMMARY:Toledo Walleye vs. Fort Wayne Komets
+UID:tm-vvG1YZ_2S6kGkL@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T100000
+DTEND:20261203T123000
+SUMMARY:Allen Americans vs Kansas City Mavericks - School Day Game
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70N-v\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/allen-americans-vs-kansas-city-mavericks-allen
+ -texas-12-03-2026/event/0C0064FCC718C19F\\n\\nRefreshed daily from live l
+ istings.
+LOCATION:Credit Union of Texas Event Center\, Allen
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/allen-americans-vs-kansas-city-mavericks-
+ allen-texas-12-03-2026/event/0C0064FCC718C19F
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_4dOSil0@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T103000
+DTEND:20261203T130000
+SUMMARY:Middle Tennessee State Univ Blue Raiders Womens Basketball vs. Sou
+ thern Indiana Women's Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/middle-tennessee-state-univ-blue-raiders-murfr
+ eesboro-tennessee-12-03-2026/event/1B006550E0CECAE4\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:Murphy Center\, Murfreesboro
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/middle-tennessee-state-univ-blue-raiders-
+ murfreesboro-tennessee-12-03-2026/event/1B006550E0CECAE4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70yZt@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T103000
+DTEND:20261203T130000
+SUMMARY:Allen Americans vs. Kansas City Mavericks
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70yZt\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Huntington Center\, Toledo
+LOCATION:Credit Union of Texas Event Center (formerly Allen\, Allen
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70N-v
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70yZt
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_oRbQISq@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:College Park Skyhawks vs. Maine Celtics
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/college-park-skyhawks-vs-maine-celtics-college
- -park-georgia-12-02-2026/event/0E00651BD86A8CDD\\n\\nRefreshed daily from
-  live listings.
-LOCATION:Gateway Center Arena\, College Park
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/college-park-skyhawks-vs-maine-celtics-co
- llege-park-georgia-12-02-2026/event/0E00651BD86A8CDD
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1ApZk46GkdaqyBO@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:Cincinnati Bearcats Women's Basketball vs. Bellarmine University K
- nights Womens Basketball
-DESCRIPTION:Fifth Third Arena follows a clear bag policy. For more informa
- tion\, visit GoBearcats.com. Fifth Third Arena has a no re-entry policy.\
- \n\\nhttps://www.ticketmaster.com/cincinnati-bearcats-womens-basketball-v
- s-bellarmine-cincinnati-ohio-12-02-2026/event/16006547C9779EA0\\n\\nRefre
- shed daily from live listings.
-LOCATION:Fifth Third Arena At Shoemaker Center\, Cincinnati
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/cincinnati-bearcats-womens-basketball-vs-
- bellarmine-cincinnati-ohio-12-02-2026/event/16006547C9779EA0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB3p@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:The Sports Museum Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
- icketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Sports Museum\, Boston
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
- ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7OuU@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:Army Black Knights Mens Basketball vs. UMBC Retrievers Mens Basket
- ball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7OuU\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Christl Arena\, West Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7OuU
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1AAZk4AGkdft1Zy@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:Indiana State Sycamores Womens Basketball vs. Siu-Edwardsville Cou
- gars Womens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/indiana-state-sycamores-womens-basketball-vs-t
- erre-haute-indiana-12-02-2026/event/05006545D4A4A039\\n\\nRefreshed daily
-  from live listings.
-LOCATION:Hulman Center\, Terre Haute
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/indiana-state-sycamores-womens-basketball
- -vs-terre-haute-indiana-12-02-2026/event/05006545D4A4A039
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe6uE@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:Memphis Tigers Mens Basketball vs. Jackson State Tigers Mens Baske
- tball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe6uE\\n\\nRefreshed daily from 
- live listings.
-LOCATION:FedExForum\, Memphis
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe6uE
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAefAN@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:Rio Grande Valley Vipers vs. Oklahoma City Blue
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAefAN\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Bert Ogden Arena\, Edinburg
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAefAN
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1A6ZkfYGkdRXIi5@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T113000
-DTEND:20261202T140000
-SUMMARY:Wisconsin Herd vs. Cleveland Charge
-DESCRIPTION:The Fiserv Forum Ticket Office is open on event days from 12:0
- 0PM (or 3 hours prior to event\, whichever is earliest) until approximate
- ly 1 hour into the event\, and on Saturdays from 12:00PM until 4:00PM. Th
- e Ticket Office is closed on non-event weekdays and Sundays.\\n\\nhttps:/
- /www.ticketmaster.com/wisconsin-herd-vs-cleveland-charge-milwaukee-wiscon
- sin-12-02-2026/event/07006530EFFA8B0B\\n\\nRefreshed daily from live list
+UID:tm-k7vGF_fXkbUoN@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T110000
+DTEND:20261203T133000
+SUMMARY:Belmont Park - General Admission
+DESCRIPTION:General admission access only. No access to dining areas.\\n\\
+ nhttps://www.ticketmaster.com/belmont-park-general-admission-elmont-new-y
+ ork-12-03-2026/event/0000654F86636463\\n\\nRefreshed daily from live list
  ings.
-LOCATION:Fiserv Forum\, Milwaukee
+LOCATION:Belmont Park\, Elmont
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/wisconsin-herd-vs-cleveland-charge-milwau
- kee-wisconsin-12-02-2026/event/07006530EFFA8B0B
+URL:https://www.ticketmaster.com/belmont-park-general-admission-elmont-new
+ -york-12-03-2026/event/0000654F86636463
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB39@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T120000
-DTEND:20261202T143000
+UID:tm-LvZ18QlT2_nUFcSRWrB3j@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T110000
+DTEND:20261203T133000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -201,55 +108,117 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB3b@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T130000
-DTEND:20261202T153000
-SUMMARY:The Sports Museum Tour
+UID:tm-Z7r9jZ1AA7E8_@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T110000
+DTEND:20261203T133000
+SUMMARY:Houston Cougars Womens Basketball vs. Texas Southern Tigers Womens
+  Basketball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
- icketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Sports Museum\, Boston
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
- ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAva1v@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T130000
-DTEND:20261202T153000
-SUMMARY:2026 Concacaf W Championship Play-In Rounds
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAva1v\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7E8_\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Texas Health Mansfield Stadium\, Mansfield
+LOCATION:Fertitta Center\, Houston
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAva1v
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7E8_
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_ok4hk3K@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
+UID:tm-vv17bZ_KGkMa6WCE@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T110000
+DTEND:20261203T133000
+SUMMARY:DII Women's Volleyball Championship Quarterfinal
+DESCRIPTION:Quarterfinal 1 - 11AM Quarterfinal 2 - 1:30PM Quarterfinal 3 -
+  4:30PM Quarterfinal 4 - 7PM\\n\\nhttps://www.ticketmaster.com/dii-womens
+ -volleyball-championship-quarterfinal-kansas-city-missouri-12-03-2026/eve
+ nt/0600653DC91FD3A7\\n\\nRefreshed daily from live listings.
+LOCATION:Municipal Auditorium\, Kansas City
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/dii-womens-volleyball-championship-quarte
+ rfinal-kansas-city-missouri-12-03-2026/event/0600653DC91FD3A7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv1kbZ_fk8G7yIZ6@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T110000
+DTEND:20261203T133000
+SUMMARY:DII Women's Volleyball Championship All Tournament 
+DESCRIPTION:Thursday\, December 3 Quarterfinal 1 - 11AM Quarterfinal 2 - 1
+ :30PM Quarterfinal 3 - 4:30PM Quarterfinal 4 - 7PM Friday\, December 4 Se
+ mifinal 1 - 4PM Semifinal 2 - 7PM Saturday\, December 5 National Champion
+ ship - 2PM\\n\\nhttps://www.ticketmaster.com/dii-womens-volleyball-champi
+ onship-all-tournament-kansas-city-missouri-12-03-2026/event/0600654190E68
+ 007\\n\\nRefreshed daily from live listings.
+LOCATION:Municipal Auditorium\, Kansas City
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/dii-womens-volleyball-championship-all-to
+ urnament-kansas-city-missouri-12-03-2026/event/0600654190E68007
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlT2_nUFcSRWrB3q@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T120000
+DTEND:20261203T143000
+SUMMARY:The Sports Museum Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
+ icketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Sports Museum\, Boston
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
+ ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_omjf5L1@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T125500
+DTEND:20261203T152500
+SUMMARY:Live Thoroughbred Horse Racing
+DESCRIPTION:Regarding dining reservations\, please visit our website for m
+ ore information.\\n\\nhttps://www.ticketmaster.com/live-thoroughbred-hors
+ e-racing-new-orleans-louisiana-12-03-2026/event/1B00651B9C50B7CA\\n\\nRef
+ reshed daily from live listings.
+LOCATION:Fair Grounds Race Course\, New Orleans
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/live-thoroughbred-horse-racing-new-orlean
+ s-louisiana-12-03-2026/event/1B00651B9C50B7CA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlT2_nUFcSRWrB3r@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T130000
+DTEND:20261203T153000
+SUMMARY:The Sports Museum Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
+ icketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Sports Museum\, Boston
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
+ ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_ok4jk30@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T140000
+DTEND:20261203T163000
 SUMMARY:Tours: Truist Park
 DESCRIPTION:Tours begin based on the following schedule: In-Season (April-
  September/Playoffs) Monday - Saturday : 10:00am\, 11:00am\, Noon\, 1:00pm
  \, 2:00pm Sundays: 1:00pm\, 3:00pm Off-Season (Oct-Mar) Mon-Sat: 10:00am\
  , 12:00pm\, 2:00pm Tours are 90 minutes in length. No Tours are given if 
  a day game is being played\\n\\nhttps://www.ticketmaster.com/tours-truist
- -park-atlanta-georgia-12-02-2026/event/0E006511956C6493\\n\\nRefreshed da
+ -park-atlanta-georgia-12-03-2026/event/0E006511957064A4\\n\\nRefreshed da
  ily from live listings.
 LOCATION:Truist Park\, Atlanta
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-02-2
- 026/event/0E006511956C6493
+URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-03-2
+ 026/event/0E006511957064A4
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB3_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
+UID:tm-LvZ18QlT2_nUFcSRWrB3L@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T140000
+DTEND:20261203T163000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -260,10 +229,10 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrB3Q@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T150000
-DTEND:20261202T173000
+UID:tm-LvZ18QlT2_nUFcSRWrB3O@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T150000
+DTEND:20261203T173000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -274,694 +243,70 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1AeFZ_KGkSq3JGE@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T170000
-DTEND:20261202T193000
-SUMMARY:Florida Gators Women's Basketball vs. Miami Hurricanes Women's Bas
- ketball
-DESCRIPTION:Gates open 1 hour prior to tip-off. All ages need a ticket for
-  entry.\\n\\nhttps://www.ticketmaster.com/florida-gators-womens-basketbal
- l-vs-miami-gainesville-florida-12-02-2026/event/2200653CDD4A6327\\n\\nRef
- reshed daily from live listings.
-LOCATION:Tower Hill Arena\, Gainesville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/florida-gators-womens-basketball-vs-miami
- -gainesville-florida-12-02-2026/event/2200653CDD4A6327
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIdJDtvFwMiLUxrm@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
-SUMMARY:SPLASH BASH BIRTHDAY PACKAGE
+UID:tm-vv17fZ_4GklRfBh7@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T150000
+DTEND:20261203T173000
+SUMMARY:NCAA Divison III Soccer - Women's Semifinals
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9
- ?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Treasure Island Resort & Casino\, Welch
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/splash-bash-birthday-package-tickets-Y
- D1TV9?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIdiVrvyMcjP-QcK@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
-SUMMARY:21+ RESERVED LUXURY SEATING
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Treasure Island Resort & Casino\, Welch
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV
- 451?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIdmaSnmBnFXWL4Y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
-SUMMARY:ACTIVITY POOL RESERVED LUXURY SEATING
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/activity-pool-reserved-luxury-seating-ticke
- ts-4RJ82Z?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Treasure Island Resort & Casino\, Welch
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/activity-pool-reserved-luxury-seating-
- tickets-4RJ82Z?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIeITF5E_To_5I61@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
-SUMMARY:CABANA SEATING
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmas
- ter\\n\\nRefreshed daily from live listings.
-LOCATION:Treasure Island Resort & Casino\, Welch
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=tick
- etmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1A4Zk4AGkeD1z1I@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:George Washington Womens Basketball vs. Duquesne Womens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/george-washington-womens-basketball-vs-duquesn
- e-washington-district-of-columbia-12-02-2026/event/15006545BB2B82A8\\n\\n
- Refreshed daily from live listings.
-LOCATION:Charles E. Smith Center\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/george-washington-womens-basketball-vs-du
- quesne-washington-district-of-columbia-12-02-2026/event/15006545BB2B82A8
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Jooy@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Cleveland Monsters vs. Rochester Americans
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Jooy\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Rocket Arena\, Cleveland
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Jooy
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-k7vGF_KdZ4etG@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Canisius University Women's Basketball vs. Buffalo
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/canisius-university-womens-basketball-vs-buffa
- lo-buffalo-new-york-12-02-2026/event/00006530C0542A4C\\n\\nRefreshed dail
- y from live listings.
-LOCATION:Koessler Athletic Center At Canisius University\, Buffalo
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/canisius-university-womens-basketball-vs-
- buffalo-buffalo-new-york-12-02-2026/event/00006530C0542A4C
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1AeZk4pGkeJln8A@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Penn State Lady Lion Basketball vs. James Madison
-DESCRIPTION:The Bryce Jordan Center opens 60 minutes prior to event time. 
- All fans\, including infants\, are required to have a ticket for admittan
- ce. No re-entry. Clear Bag Policy: https://gopsusports.com/university-bag
- -policy\\n\\nhttps://www.ticketmaster.com/penn-state-lady-lion-basketball
- -vs-university-park-pennsylvania-12-02-2026/event/02006556A6AEA405\\n\\nR
- efreshed daily from live listings.
-LOCATION:Bryce Jordan Center\, University Park
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/penn-state-lady-lion-basketball-vs-univer
- sity-park-pennsylvania-12-02-2026/event/02006556A6AEA405
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-16eFZ_KpvG7lsRC@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:UCF Knights Womens Basketball vs. Tulane University Womens Basketb
- all
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/ucf-knights-womens-basketball-vs-tulane-orland
- o-florida-12-02-2026/event/2200653581AF1BCE\\n\\nRefreshed daily from liv
+ tps://www.ticketmaster.com/ncaa-divison-iii-soccer-womens-semifinals-colu
+ mbus-ohio-12-03-2026/event/0500655AEF53A6C4\\n\\nRefreshed daily from liv
  e listings.
-LOCATION:Addition Financial Arena\, Orlando
+LOCATION:Historic Crew Stadium\, Columbus
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/ucf-knights-womens-basketball-vs-tulane-o
- rlando-florida-12-02-2026/event/2200653581AF1BCE
+URL:https://www.ticketmaster.com/ncaa-divison-iii-soccer-womens-semifinals
+ -columbus-ohio-12-03-2026/event/0500655AEF53A6C4
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-17A8v0G62BhfJJQ@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:Georgetown Hoyas Men's Basketball v UMass Lowell
-DESCRIPTION:Children under the age of 3 do not need a ticket provided they
-  sit on the lap of an adult.\\n\\nhttps://www.ticketmaster.com/georgetown
- -hoyas-mens-basketball-v-umass-washington-district-of-columbia-12-02-2026
- /event/150064FE9B52699A\\n\\nRefreshed daily from live listings.
-LOCATION:Capital One Arena\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/georgetown-hoyas-mens-basketball-v-umass-
- washington-district-of-columbia-12-02-2026/event/150064FE9B52699A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7-8s@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:Eastern Michigan Eagles Mens Basketball vs. UMass Boston Beacons M
- ens Basketball
+UID:tm-vv1AkZkCeGkeTIi4Y@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T150000
+DTEND:20261203T173000
+SUMMARY:Gateway Dirt Nationals Thursday
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7-8s\\n\\nRefreshed daily from 
- live listings.
-LOCATION:George Gervin GameAbove Center\, Ypsilanti
+ tps://www.ticketmaster.com/gateway-dirt-nationals-thursday-saint-louis-mi
+ ssouri-12-03-2026/event/06006382BFA2C570\\n\\nRefreshed daily from live l
+ istings.
+LOCATION:The Dome at America's Center\, Saint Louis
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7-8s
+URL:https://www.ticketmaster.com/gateway-dirt-nationals-thursday-saint-lou
+ is-missouri-12-03-2026/event/06006382BFA2C570
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvM7y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:UConn Huskies Womens Basketball vs. UNLV Rebels Womens Basketball
+UID:tm-vvG1VZ_fL0cREg@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T160000
+DTEND:20261203T183000
+SUMMARY:PPL Miami - The Finals - Preliminary Round
+DESCRIPTION:*NO BAG POLICY. Exceptions will be made for bags smaller than 
+ 10" x 7" x 2". All bags are subject to inspection by our security team up
+ on entry. *CAUTION: Strobes Lights and Intense Lighting may present a ris
+ k for people with Epilepsy and other light sensitivities.\\n\\nhttps://ww
+ w.ticketmaster.com/ppl-miami-the-finals-preliminary-round-miami-florida-1
+ 2-03-2026/event/0D006547E4B6F9F5\\n\\nRefreshed daily from live listings.
+LOCATION:James L Knight Center\, Miami
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/ppl-miami-the-finals-preliminary-round-mi
+ ami-florida-12-03-2026/event/0D006547E4B6F9F5
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1av0Z_9e_0SZdCvA@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T160000
+DTEND:20261203T183000
+SUMMARY:2026 NCAA DI Womens Volleyball Championship - First Round - Tempe
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvM7y\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Gampel Pavilion\, Storrs Mansfield
+ tps://www.ticketmaster.com/2026-ncaa-di-womens-volleyball-championship-te
+ mpe-arizona-12-03-2026/event/1900657099933D04\\n\\nRefreshed daily from l
+ ive listings.
+LOCATION:Desert Financial Arena\, Tempe
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvM7y
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvgjx@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:Michigan State Spartans Mens Basketball vs. Minnesota Gophers Mens
-  Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvgjx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Jack Breslin Arena\, East Lansing
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvgjx
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv17fZ_KGkDezlBB@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:IU Indianapolis Jaguars Men's Basketball vs. Robert Morris
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/iu-indianapolis-jaguars-mens-basketball-vs-ind
- ianapolis-indiana-12-02-2026/event/0500653EC2E2BEBA\\n\\nRefreshed daily 
- from live listings.
-LOCATION:James T. Morris Arena\, Indianapolis
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/iu-indianapolis-jaguars-mens-basketball-v
- s-indianapolis-indiana-12-02-2026/event/0500653EC2E2BEBA
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1AvZkf-Gkd9TtqO@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:Maine Mariners vs Trenton Ironhawks
-DESCRIPTION:This event is all ages\; children under 2 do not require a tic
- ket. Prices are subject to change at any time without notice. Some specia
- l offers may not be available in person. No refunds or exchanges. All sal
- es are final. Purchase tickets (free of service charges) in person at the
-  Hammond Lumber Box \\n\\nhttps://www.ticketmaster.com/maine-mariners-vs-
- trenton-ironhawks-portland-maine-12-02-2026/event/01006521D7FE9760\\n\\nR
- efreshed daily from live listings.
-LOCATION:Cross Insurance Arena \, Portland
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/maine-mariners-vs-trenton-ironhawks-portl
- and-maine-12-02-2026/event/01006521D7FE9760
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1kv8vP3oGAuxr4Y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
-SUMMARY:Ohio State Buckeyes Womens Basketball vs. Akron Zips Womens Basket
- ball
-DESCRIPTION:Doors open 1 hour prior to tipoff. Bags are generally NOT perm
- itted with the exceptions for medical bags\, diaper bags OR clutches no l
- arger than 8x5x1. Bags will be screened via a designated line at entry. C
- hildren under 2 are admitted for FREE when sitting on an adult's lap. Ohi
- o State Students are\\n\\nhttps://www.ticketmaster.com/ohio-state-buckeye
- s-womens-basketball-vs-columbus-ohio-12-02-2026/event/050065491D89E570\\n
- \\nRefreshed daily from live listings.
-LOCATION:Schottenstein Center\, Columbus
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/ohio-state-buckeyes-womens-basketball-vs-
- columbus-ohio-12-02-2026/event/050065491D89E570
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAJo0@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Davidson College Wildcats Mens Basketball vs. Dartmouth Big Green 
- Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAJo0\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John M. Belk Arena\, Davidson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJo0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Pv83@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:High Point Panthers Mens Basketball vs. George Mason Patriots Mens
-  Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Pv83\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Qubein Center\, High Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pv83
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dIZ_8rH6W1Q@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:San Antonio Spurs vs. Toronto Raptors
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/san-antonio-spurs-vs-toronto-raptors-san-anton
- io-texas-12-02-2026/event/3A006507BC1FD29A\\n\\nRefreshed daily from live
-  listings.
-LOCATION:Frost Bank Center\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/san-antonio-spurs-vs-toronto-raptors-san-
- antonio-texas-12-02-2026/event/3A006507BC1FD29A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvMk4@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:St. Louis Billikens Mens Basketball vs. Arkansas Pine Bluff Golden
-  Lions Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvMk4\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Chaifetz Arena\, Saint Louis
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvMk4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-11GZvP19aOk4vC@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:World Team Tennis
-DESCRIPTION:Tickets are not available at the box office on the first day o
- f the public on sale. Visit Barclays Center's [A-Z Center Info Guide](htt
- ps://www.barclayscenter.com/center-info/a-z-guide) for venue information 
- and frequently asked questions.\\n\\nhttps://www.ticketmaster.com/world-t
- eam-tennis-brooklyn-new-york-12-02-2026/event/300065297260195D\\n\\nRefre
- shed daily from live listings.
-LOCATION:Barclays Center\, Brooklyn
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/world-team-tennis-brooklyn-new-york-12-02
- -2026/event/300065297260195D
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-16vfZ_fx9G7UPXd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Towson University Tigers Mens Basketball vs. Penn State York Men's
-  Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/towson-university-tigers-mens-basketball-vs-to
- wson-maryland-12-02-2026/event/1500654897DA5F83\\n\\nRefreshed daily from
-  live listings.
-LOCATION:SECU Arena\, Towson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/towson-university-tigers-mens-basketball-
- vs-towson-maryland-12-02-2026/event/1500654897DA5F83
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AdZZ_8GkwECfbS@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Philadelphia 76ers vs. Denver Nuggets
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/philadelphia-76ers-vs-denver-nuggets-philadelp
- hia-pennsylvania-12-02-2026/event/3000650CA7394633\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Xfinity Mobile Arena\, Philadelphia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/philadelphia-76ers-vs-denver-nuggets-phil
- adelphia-pennsylvania-12-02-2026/event/3000650CA7394633
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AvbZ_KGkBOsp5f@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Dayton Flyers Men's Basketball v. Loyola (Md.)
-DESCRIPTION:Children age 2 and under are admitted free.\\n\\nhttps://www.t
- icketmaster.com/dayton-flyers-mens-basketball-v-loyola-dayton-ohio-12-02-
- 2026/event/1600653EA0C562D4\\n\\nRefreshed daily from live listings.
-LOCATION:University of Dayton Arena\, Dayton
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/dayton-flyers-mens-basketball-v-loyola-da
- yton-ohio-12-02-2026/event/1600653EA0C562D4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1kAOvP3bGA1cSpF@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Cincinnati Bearcats Mens Basketball vs. Monmouth Hawks Men's Baske
- tball
-DESCRIPTION:Fifth Third Arena follows a clear bag policy. For more informa
- tion\, visit GoBearcats.com. Fifth Third Arena has a no re-entry policy.\
- \n\\nhttps://www.ticketmaster.com/cincinnati-bearcats-mens-basketball-vs-
- monmouth-cincinnati-ohio-12-02-2026/event/160065498AB73588\\n\\nRefreshed
-  daily from live listings.
-LOCATION:Fifth Third Arena At Shoemaker Center\, Cincinnati
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/cincinnati-bearcats-mens-basketball-vs-mo
- nmouth-cincinnati-ohio-12-02-2026/event/160065498AB73588
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1kFOvPFIGA2AxKL@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Orlando Solar Bears vs. Savannah Ghost Pirates
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/orlando-solar-bears-vs-savannah-ghost-orlando-
- florida-12-02-2026/event/220065228F1624DF\\n\\nRefreshed daily from live 
- listings.
-LOCATION:Kia Center\, Orlando
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/orlando-solar-bears-vs-savannah-ghost-orl
- ando-florida-12-02-2026/event/220065228F1624DF
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A700Ot@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Maine Mariners vs. Trenton Ironhawks
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A700Ot\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cross Insurance Arena\, Portland
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A700Ot
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7J33v@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Grand Rapids Griffins vs. Manitoba Moose
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7J33v\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Van Andel Arena\, Grand Rapids
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J33v
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA74ap@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Miami of Ohio Redhawks Mens Basketball vs. Central Michigan Chippe
- was Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA74ap\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Millett Hall\, Oxford
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA74ap
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7Kof@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Kent State Golden Flashes Mens Basketball vs. Bowling Green Falcon
- s Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7Kof\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Memorial Athletic and Convocation Center\, Kent
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Kof
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7Vp9@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Eastern Kentucky Colonels Mens Basketball vs. Tennessee Martin Sky
- hawks Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7Vp9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Baptist Health Arena & Alumni Coliseum\, Richmond
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Vp9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7vxb@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Rutgers Scarlet Knights Womens Basketball vs. Saint Peters Peacock
- s Womens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7vxb\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Jersey Mike's Arena\, Piscataway
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7vxb
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAFaw@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:South Carolina State Bulldogs Mens Basketball vs. Winthrop Eagles 
- Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAFaw\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Smith-Hammond-Middleton Memorial Center\, Orangeburg
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAFaw
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ7J7@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Utica Comets vs. Hamilton Hammers
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ7J7\\n\\nRefreshed daily from 
- live listings.
-LOCATION:NBT Bank Arena\, Utica
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ7J7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ94d@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Maryland Terrapins Mens Basketball vs. American University Eagles 
- Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ94d\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Xfinity Center - MD\, College Park
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ94d
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZsFI@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Akron Zips Mens Basketball vs. Ball State Cardinals Mens Basketbal
- l
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZsFI\\n\\nRefreshed daily from 
- live listings.
-LOCATION:James Rhodes Arena\, Akron
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZsFI
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZtae@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Ohio Bobcats Mens Basketball vs. Toledo Rockets Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZtae\\n\\nRefreshed daily from 
- live listings.
-LOCATION:OU Convocation Center\, Athens
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZtae
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe9jA@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Delaware Blue Hens Mens Basketball vs. Bucknell Bison Mens Basketb
- all
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe9jA\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Bob Carpenter Center\, Newark
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe9jA
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAeK8U@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Xavier Musketeers Mens Basketball vs. Texas Southern Tigers Mens B
- asketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAeK8U\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cintas Center\, Cincinnati
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeK8U
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvFoS@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Indiana Hoosiers Womens Basketball vs. Boston College Eagles Women
- s Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvFoS\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Simon Skjodt Assembly Hall\, Bloomington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvFoS
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvdOx@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Seton Hall Pirates Womens Basketball vs. Princeton Tigers Womens B
- asketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvdOx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Walsh Gymnasium\, South Orange
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvdOx
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvv8O@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Western Michigan Broncos Mens Basketball vs. Buffalo Bulls Mens Ba
- sketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvv8O\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Read Fieldhouse - University Arena\, Kalamazoo
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvv8O
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1HZ_2Q0Ul2S@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190500
-DTEND:20261202T213500
-SUMMARY:Everett Silvertips vs. Spokane Chiefs
-DESCRIPTION:No re-entries & no outside food or drinks. Fans ages 3 and up 
- require a ticket. Clear Bag Policy In Effect: All personal items must be 
- contained in a clear bag for entry to the venue. No Refunds or Exchanges.
- \\n\\nhttps://www.ticketmaster.com/everett-silvertips-vs-spokane-chiefs-e
- verett-washington-12-02-2026/event/0F0064F6A4DAB3F3\\n\\nRefreshed daily 
- from live listings.
-LOCATION:Angel Of The Winds Arena\, Everett
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/everett-silvertips-vs-spokane-chiefs-ever
- ett-washington-12-02-2026/event/0F0064F6A4DAB3F3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7UZU@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T200000
-DTEND:20261202T223000
-SUMMARY:UNC Charlotte 49ers Mens Basketball vs. College of Charleston Coug
- ars Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7UZU\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Halton Arena\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7UZU
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Por_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T201500
-DTEND:20261202T224500
-SUMMARY:Texas Longhorns Womens Basketball vs. Louisville Cardinals Womens 
- Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Por_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Moody Center ATX\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Por_
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PoJd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T201500
-DTEND:20261202T224500
-SUMMARY:Texas A&M Aggies Mens Basketball vs. Stanford Cardinal Mens Basket
- ball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PoJd\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Reed Arena\, College Station
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PoJd
+URL:https://www.ticketmaster.com/2026-ncaa-di-womens-volleyball-championsh
+ ip-tempe-arizona-12-03-2026/event/1900657099933D04
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_9xZGAZu@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T163000
 DTEND:20261203T190000
 SUMMARY:NCAA Volleyball Championship- Round 1- Knoxville
@@ -978,8 +323,202 @@ URL:https://www.ticketmaster.com/ncaa-volleyball-championship-round-1-knox
  ville-knoxville-tennessee-12-03-2026/event/1B0065788030500D
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAEuv@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T163000
+DTEND:20261203T190000
+SUMMARY:2026 NCAA Division 1 Women's Volleyball Tournament: First Round (S
+ outh Dakota State vs. Miami\, Nebraska vs. FDU)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuv\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Bob Devaney Sports Center\, Lincoln
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuv
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv1A8vPfOGA2UInw@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
+SUMMARY:VSU Women's Basketball vs Shaw University
+DESCRIPTION:Multipurpose Center operates as a cashless venue\; we accept a
+ ll major credit cards. Multipurpose Center has a Clear Bag Policy. Bags m
+ ust be clear plastic\, vinyl\, or PVC and cannot exceed 12 x 6 x 12. Mult
+ ipurpose Center will allow small clutch bags/wallets no larger than 4.5 x
+  6.5. Any bags/purses \\n\\nhttps://www.ticketmaster.com/vsu-womens-baske
+ tball-vs-shaw-university-petersburg-virginia-12-03-2026/event/010065520FD
+ A8AB2\\n\\nRefreshed daily from live listings.
+LOCATION:VSU Multi-Purpose Center\, Petersburg
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/vsu-womens-basketball-vs-shaw-university-
+ petersburg-virginia-12-03-2026/event/010065520FDA8AB2
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QIdJDtvFwMiLUxrR@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
+SUMMARY:SPLASH BASH BIRTHDAY PACKAGE
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9
+ ?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Treasure Island Resort & Casino\, Welch
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/splash-bash-birthday-package-tickets-Y
+ D1TV9?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QIdiVrvyMcjP-Qcf@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
+SUMMARY:21+ RESERVED LUXURY SEATING
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Treasure Island Resort & Casino\, Welch
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV
+ 451?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QIdmaSnmBnFXWL4s@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
+SUMMARY:ACTIVITY POOL RESERVED LUXURY SEATING
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/activity-pool-reserved-luxury-seating-ticke
+ ts-4RJ82Z?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Treasure Island Resort & Casino\, Welch
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/activity-pool-reserved-luxury-seating-
+ tickets-4RJ82Z?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QIeITF5E_To_5I65@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
+SUMMARY:CABANA SEATING
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmas
+ ter\\n\\nRefreshed daily from live listings.
+LOCATION:Treasure Island Resort & Casino\, Welch
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=tick
+ etmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1AvbZ_KGkM1-HCu@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
+SUMMARY:Robert Morris University Women's Basketball vs. Green Bay
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/robert-morris-university-womens-basketball-vs-
+ moon-township-pennsylvania-12-03-2026/event/1600653DCA87C38D\\n\\nRefresh
+ ed daily from live listings.
+LOCATION:UPMC Events Center\, Moon Township
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/robert-morris-university-womens-basketbal
+ l-vs-moon-township-pennsylvania-12-03-2026/event/1600653DCA87C38D
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvt0Y@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
+SUMMARY:Indiana Hoosiers Mens Basketball vs. Western Illinois Leathernecks
+  Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvt0Y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Simon Skjodt Assembly Hall\, Bloomington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvt0Y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17fZ_4GkUamN5v@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
+SUMMARY:High School Hockey Night Pres. by Hamilton County Sports Authority
+DESCRIPTION:All individuals entering the venue for this event require a ti
+ cket\, regardless of age. Doors open at 5:30pm. Fishers Event Center is c
+ ashless and accepts only card and mobile payments. For the fastest entry\
+ , please avoid bringing bags. Clear bags up to 12x6x12 inches are allowed
+ \, as well as non-clea\\n\\nhttps://www.ticketmaster.com/high-school-hock
+ ey-night-pres-by-fishers-indiana-12-03-2026/event/0500655D89BA32C1\\n\\nR
+ efreshed daily from live listings.
+LOCATION:Fishers Event Center\, Fishers
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/high-school-hockey-night-pres-by-fishers-
+ indiana-12-03-2026/event/0500655D89BA32C1
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_fh1oK_S@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
+SUMMARY:Austin Peay Women's Basketball v Kansas City
+DESCRIPTION:This venue has a CLEAR BAG Policy and is CASHLESS. Please visi
+ t venue website for additional information: https://www.myfmbankarena.com
+ /plan-your-visit\\n\\nhttps://www.ticketmaster.com/austin-peay-womens-bas
+ ketball-v-kansas-clarksville-tennessee-12-03-2026/event/1B006546CA453673\
+ \n\\nRefreshed daily from live listings.
+LOCATION:F&M Bank Arena\, Clarksville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/austin-peay-womens-basketball-v-kansas-cl
+ arksville-tennessee-12-03-2026/event/1B006546CA453673
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Po-7@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
+SUMMARY:Alabama Crimson Tide Womens Basketball vs. Georgia Tech Yellow Jac
+ kets Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Po-7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Coleman Coliseum\, Tuscaloosa
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Po-7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAeZvN@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T183000
+DTEND:20261203T210000
+SUMMARY:Michigan State Spartans Womens Basketball vs. Maine Black Bears Wo
+ mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAeZvN\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Jack Breslin Arena\, East Lansing
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeZvN
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17fZ_KGkD0no8c@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T183000
+DTEND:20261203T210000
+SUMMARY:IU Indianapolis Jaguars Women's Basketball vs. Purdue Fort Wayne
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/iu-indianapolis-jaguars-womens-basketball-vs-i
+ ndianapolis-indiana-12-03-2026/event/0500653EE4A9142D\\n\\nRefreshed dail
+ y from live listings.
+LOCATION:James T. Morris Arena\, Indianapolis
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/iu-indianapolis-jaguars-womens-basketball
+ -vs-indianapolis-indiana-12-03-2026/event/0500653EE4A9142D
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-vvG1HZ_G3OOn5F@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Seattle Kraken vs. Dallas Stars
@@ -993,8 +532,175 @@ URL:https://www.ticketmaster.com/seattle-kraken-vs-dallas-stars-seattle-wa
  shington-12-03-2026/event/0F0064C4A082A2C8
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7OO46@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:National Finals Rodeo
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7OO46\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Thomas & Mack Center\, Las Vegas
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7OO46
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1A4Zk4AGkddxFXh@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Capital City Go-Go vs. Long Island Nets
+DESCRIPTION:Will Call may be picked up at the Box Office as early as 5pm t
+ he night of the show.\\n\\nhttps://www.ticketmaster.com/capital-city-gogo
+ -vs-long-island-washington-district-of-columbia-12-03-2026/event/15006545
+ C3888F9B\\n\\nRefreshed daily from live listings.
+LOCATION:CareFirst Arena\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/capital-city-gogo-vs-long-island-washingt
+ on-district-of-columbia-12-03-2026/event/15006545C3888F9B
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1ApZk4MGkd8JMKl@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:2026 NCAA Division I Women's Volleyball Championship - First Round
+DESCRIPTION:The clear bag policy (UKathletics.com/ClearBag) is in place at
+  Memorial Coliseum. No re-entry. Children 2 and under will be admitted fr
+ ee\, provided they sit on the lap of a ticketed adult.\\n\\nhttps://www.t
+ icketmaster.com/2026-ncaa-division-i-womens-volleyball-lexington-kentucky
+ -12-03-2026/event/16006577D09B74EB\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Memorial Coliseum\, Lexington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/2026-ncaa-division-i-womens-volleyball-le
+ xington-kentucky-12-03-2026/event/16006577D09B74EB
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1ApZk4aGkdF5tN5@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Wright State Raiders Women's Basketball vs. University of Detroit 
+ Mercy Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/wright-state-raiders-womens-basketball-vs-dayt
+ on-ohio-12-03-2026/event/16006549C82E98CB\\n\\nRefreshed daily from live 
+ listings.
+LOCATION:Wright State University Nutter Center\, Dayton
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/wright-state-raiders-womens-basketball-vs
+ -dayton-ohio-12-03-2026/event/16006549C82E98CB
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1AvbZ_fGkSR-BKh@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Kentucky Wildcats Womens Basketball vs. Clemson University Tigers 
+ Women's Basketball
+DESCRIPTION:The clear bag policy (UKathletics.com/ClearBag) is in place at
+  Rupp Arena. Children 2 and under will be admitted free\, provided they s
+ it on the lap of an adult.\\n\\nhttps://www.ticketmaster.com/kentucky-wil
+ dcats-womens-basketball-vs-clemson-lexington-kentucky-12-03-2026/event/16
+ 00654CEF87A4DB\\n\\nRefreshed daily from live listings.
+LOCATION:Rupp Arena\, Lexington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/kentucky-wildcats-womens-basketball-vs-cl
+ emson-lexington-kentucky-12-03-2026/event/1600654CEF87A4DB
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5diZ_2ksM0o0@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:New York Rangers vs. San Jose Sharks
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/new-york-rangers-vs-san-jose-new-york-new-york
+ -12-03-2026/event/3B0064F1B1DE4464\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Madison Square Garden\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/new-york-rangers-vs-san-jose-new-york-new
+ -york-12-03-2026/event/3B0064F1B1DE4464
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_23Wru6y@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Carolina Hurricanes vs. Columbus Blue Jackets
+DESCRIPTION:Please adhere to the published ticket limits. If you exceed th
+ e ticket limit\, you may have any or all of your orders and tickets cance
+ led without notice.\\n\\nhttps://www.ticketmaster.com/carolina-hurricanes
+ -vs-columbus-blue-jackets-raleigh-north-carolina-12-03-2026/event/2D0064F
+ 4BD78D1F9\\n\\nRefreshed daily from live listings.
+LOCATION:Lenovo Center\, Raleigh
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/carolina-hurricanes-vs-columbus-blue-jack
+ ets-raleigh-north-carolina-12-03-2026/event/2D0064F4BD78D1F9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5vVZ_fLRrzTl@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Sacred Heart Pioneers Women's Basketball vs. Central Connecticut S
+ tate Blue Devils Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/sacred-heart-pioneers-womens-basketball-vs-fai
+ rfield-connecticut-12-03-2026/event/1D006547EF7B8FEB\\n\\nRefreshed daily
+  from live listings.
+LOCATION:William H. Pitt Center\, Fairfield
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/sacred-heart-pioneers-womens-basketball-v
+ s-fairfield-connecticut-12-03-2026/event/1D006547EF7B8FEB
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Poqw@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Duke Blue Devils Womens Basketball vs. South Carolina Gamecocks Wo
+ mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Poqw\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cameron Indoor Stadium\, Durham
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Poqw
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA774S@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:West Virginia Mountaineers Womens Basketball vs. Mount St. Mary's 
+ Mountaineers Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA774S\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Hope Coliseum\, Morgantown
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA774S
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7bA6@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Villanova Wildcats Womens Basketball vs. DePaul Blue Demons Womens
+  Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7bA6\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Finneran Pavilion\, Villanova
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7bA6
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7-t-Y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Extreme Dwarfanator Wrestling
@@ -1007,7 +713,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-t-Y
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7Pax9@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T210000
 DTEND:20261203T233000
 SUMMARY:Virginia Tech Hokies Womens Basketball vs. Tennessee Vols Womens B
@@ -1020,8 +726,26 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pax9
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-G5viZ_9xZugZ3@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T183000
+DTEND:20261204T210000
+SUMMARY:NCAA Volleyball Championship- Round 2- Knoxville
+DESCRIPTION:All tickets for Tennessee Athletics events are digital tickets
+ . Fans should add each ticket to Apple Wallet or Google Pay to allow for 
+ easier entry into the venue. NOTE: SCREENSHOTS OF TICKETS WILL NOT SCAN A
+ T THE GATE & WILL NOT GRANT ENTRY! University policies and state & federa
+ l laws will be in e\\n\\nhttps://www.ticketmaster.com/ncaa-volleyball-cha
+ mpionship-round-2-knoxville-knoxville-tennessee-12-04-2026/event/1B006578
+ 80375012\\n\\nRefreshed daily from live listings.
+LOCATION:Food City Center\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/ncaa-volleyball-championship-round-2-knox
+ ville-knoxville-tennessee-12-04-2026/event/1B00657880375012
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_oC3sz1O@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Charlotte Checkers vs. Colorado Eagles
@@ -1038,8 +762,37 @@ URL:https://www.ticketmaster.com/charlotte-checkers-vs-colorado-eagles-cha
  rlotte-north-carolina-12-04-2026/event/2D00651392C782A0
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAEuN@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T190000
+DTEND:20261204T213000
+SUMMARY:High Point Panthers Mens Basketball vs. Wagner College Seahawks Me
+ ns Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuN\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Qubein Center\, High Point
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuN
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_oPDS7xa@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T190000
+DTEND:20261204T213000
+SUMMARY:Greensboro Swarm vs. Delaware Blue Coats
+DESCRIPTION:Children 2 and Under DO NOT Require Ticket For Entry.\\n\\nhtt
+ ps://www.ticketmaster.com/greensboro-swarm-vs-delaware-blue-coats-greensb
+ oro-north-carolina-12-04-2026/event/2D0065197BCC4889\\n\\nRefreshed daily
+  from live listings.
+LOCATION:Novant Health Fieldhouse at the Greensboro Complex\, Greensboro
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/greensboro-swarm-vs-delaware-blue-coats-g
+ reensboro-north-carolina-12-04-2026/event/2D0065197BCC4889
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5viZ_fLZuewD@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Cage Fury Fighting Championships
@@ -1056,22 +809,8 @@ URL:https://www.ticketmaster.com/cage-fury-fighting-championships-bristol-
  virginia-12-04-2026/event/1B006547C0342CBB
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAEuN@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261204T190000
-DTEND:20261204T213000
-SUMMARY:High Point Panthers Mens Basketball vs. Wagner College Seahawks Me
- ns Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuN\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Qubein Center\, High Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuN
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-G5eVZ_2Tb_Hzm@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190500
 DTEND:20261204T213500
 SUMMARY:Greenville Swamp Rabbits vs. Savannah Ghost Pirates
@@ -1087,7 +826,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-savannah-ghos
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70P84@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190500
 DTEND:20261204T213500
 SUMMARY:Greenville Swamp Rabbits vs. Savannah Ghost Pirates
@@ -1097,5 +836,33 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Bon Secours Wellness Arena\, Greenville
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70P84
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PyP7@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T190500
+DTEND:20261204T213500
+SUMMARY:Seattle Thunderbirds vs. Kelowna Rockets
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PyP7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:accesso ShoWare Center\, Kent
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PyP7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_ol5W3AF@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193500
+DTEND:20261204T220500
+SUMMARY:Twin City Thunderbirds Vs Columbus River Dragons
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/twin-city-thunderbirds-vs-columbus-river-winst
+ on-salem-north-carolina-12-04-2026/event/2D00651ACBF52148\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Winston-Salem Fairgrounds\, Winston Salem
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/twin-city-thunderbirds-vs-columbus-river-
+ winston-salem-north-carolina-12-04-2026/event/2D00651ACBF52148
 END:VEVENT
 END:VCALENDAR

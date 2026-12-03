@@ -6,43 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Atlanta\, GA
 X-WR-CALDESC:Upcoming events within 100 miles of Atlanta\, GA.
 BEGIN:VEVENT
-UID:tm-vvG1zZ_G2QKe4d@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T103000
-DTEND:20261202T130000
-SUMMARY:Atlanta Gladiators vs. South Carolina Stingrays
-DESCRIPTION:Ages 2 and older require a ticket. No Refunds . No Exchanges. 
- Pricing\, line up\, and production setup may change without notice. Ticke
- t purchases exceeding the posted ticket limit\, either within a single or
- der or across multiple orders\, may be subject to order(s) being voided w
- ithout notice. Las edad\\n\\nhttps://www.ticketmaster.com/atlanta-gladiat
- ors-vs-south-carolina-stingrays-duluth-georgia-12-02-2026/event/0E0064C3D
- A4C2543\\n\\nRefreshed daily from live listings.
-LOCATION:Gas South Arena\, Duluth
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/atlanta-gladiators-vs-south-carolina-stin
- grays-duluth-georgia-12-02-2026/event/0E0064C3DA4C2543
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1zZ_oRbQISq@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T110000
-DTEND:20261202T133000
-SUMMARY:College Park Skyhawks vs. Maine Celtics
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/college-park-skyhawks-vs-maine-celtics-college
- -park-georgia-12-02-2026/event/0E00651BD86A8CDD\\n\\nRefreshed daily from
-  live listings.
-LOCATION:Gateway Center Arena\, College Park
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/college-park-skyhawks-vs-maine-celtics-co
- llege-park-georgia-12-02-2026/event/0E00651BD86A8CDD
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2k@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T120000
-DTEND:20261202T143000
+UID:tm-LvZ18QlHzfb43T2F_MI24@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T120000
+DTEND:20261203T143000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -54,10 +21,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI26@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T123000
-DTEND:20261202T150000
+UID:tm-LvZ18QlHzfb43T2F_MI2p@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T123000
+DTEND:20261203T150000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -69,10 +36,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2F@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T130000
-DTEND:20261202T153000
+UID:tm-LvZ18QlHzfb43T2F_MI29@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T130000
+DTEND:20261203T153000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -84,10 +51,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5F@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T133000
-DTEND:20261202T160000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5C@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T133000
+DTEND:20261203T160000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -99,10 +66,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2a@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T133000
-DTEND:20261202T160000
+UID:tm-LvZ18QlHzfb43T2F_MI2b@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T133000
+DTEND:20261203T160000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -114,28 +81,28 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_ok4hk3K@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
+UID:tm-vvG1zZ_ok4jk30@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T140000
+DTEND:20261203T163000
 SUMMARY:Tours: Truist Park
 DESCRIPTION:Tours begin based on the following schedule: In-Season (April-
  September/Playoffs) Monday - Saturday : 10:00am\, 11:00am\, Noon\, 1:00pm
  \, 2:00pm Sundays: 1:00pm\, 3:00pm Off-Season (Oct-Mar) Mon-Sat: 10:00am\
  , 12:00pm\, 2:00pm Tours are 90 minutes in length. No Tours are given if 
  a day game is being played\\n\\nhttps://www.ticketmaster.com/tours-truist
- -park-atlanta-georgia-12-02-2026/event/0E006511956C6493\\n\\nRefreshed da
+ -park-atlanta-georgia-12-03-2026/event/0E006511957064A4\\n\\nRefreshed da
  ily from live listings.
 LOCATION:Truist Park\, Atlanta
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-02-2
- 026/event/0E006511956C6493
+URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-03-2
+ 026/event/0E006511957064A4
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI21@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
+UID:tm-LvZ18QlHzfb43T2F_MI2_@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T140000
+DTEND:20261203T163000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -147,10 +114,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5a@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T143000
-DTEND:20261202T170000
+UID:tm-LvZ18QlHz8JW9Gw3KXf52@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T143000
+DTEND:20261203T170000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -162,10 +129,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI25@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T143000
-DTEND:20261202T170000
+UID:tm-LvZ18QlHzfb43T2F_MI2Q@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T143000
+DTEND:20261203T170000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -177,10 +144,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2G@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T150000
-DTEND:20261202T173000
+UID:tm-LvZ18QlHzfb43T2F_MI2h@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T150000
+DTEND:20261203T173000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -192,10 +159,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf51@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T153000
-DTEND:20261202T180000
+UID:tm-LvZ18QlHz8JW9Gw3KXf58@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T153000
+DTEND:20261203T180000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -207,10 +174,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2u@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T153000
-DTEND:20261202T180000
+UID:tm-LvZ18QlHzfb43T2F_MI2j@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T153000
+DTEND:20261203T180000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -222,10 +189,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2C@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T160000
-DTEND:20261202T183000
+UID:tm-LvZ18QlHzfb43T2F_MI2q@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T160000
+DTEND:20261203T183000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -237,10 +204,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf55@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T163000
-DTEND:20261202T190000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5o@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T163000
+DTEND:20261203T190000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -252,10 +219,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI22@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T163000
-DTEND:20261202T190000
+UID:tm-LvZ18QlHzfb43T2F_MI2r@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T163000
+DTEND:20261203T190000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -267,10 +234,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI28@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T170000
-DTEND:20261202T193000
+UID:tm-LvZ18QlHzfb43T2F_MI2L@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T170000
+DTEND:20261203T193000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -282,10 +249,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5G@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
+UID:tm-LvZ18QlHz8JW9Gw3KXf53@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -297,10 +264,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2o@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T173000
-DTEND:20261202T200000
+UID:tm-LvZ18QlHzfb43T2F_MI2O@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T173000
+DTEND:20261203T200000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -312,10 +279,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI23@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
+UID:tm-LvZ18QlHzfb43T2F_MI2-@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T180000
+DTEND:20261203T203000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -327,10 +294,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5u@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5K@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T183000
+DTEND:20261203T210000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -342,10 +309,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2K@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T183000
-DTEND:20261202T210000
+UID:tm-LvZ18QlHzfb43T2F_MI2x@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T183000
+DTEND:20261203T210000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -357,10 +324,25 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI2f@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
+UID:tm-vvG1zZ_aS7kz1z@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T184500
+DTEND:20261203T211500
+SUMMARY:Up Tempo Teen Night - French Opera Night
+DESCRIPTION:Schedule: Doors open at 6:30 pm | Program 6:45 pm | ASO Concer
+ t 8:00 pm Includes UpTempo Event and Concert\\n\\nhttps://www.ticketmaste
+ r.com/up-tempo-teen-night-french-opera-atlanta-georgia-12-03-2026/event/0
+ E00649CC41B82B8\\n\\nRefreshed daily from live listings.
+LOCATION:Woodruff Arts Center\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/up-tempo-teen-night-french-opera-atlanta-
+ georgia-12-03-2026/event/0E00649CC41B82B8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzfb43T2F_MI2N@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -372,30 +354,16 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4vb4K@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:AD Lab
+UID:tm-Z7r9jZ1AA7-ON@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T190000
+DTEND:20261203T213000
+SUMMARY:Disney's Frozen the Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/ad-lab-black-box-theater-tickets/15058553\\
- n\\nRefreshed daily from live listings.
-LOCATION:Black Box Theater\,  Atlanta
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/ad-lab-black-box-theater-tickets/15058
- 553
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7_vp@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T193000
-DTEND:20261202T220000
-SUMMARY:Pi'erre Bourne
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7_vp\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7-ON\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Georgia Theatre\, Athens
+LOCATION:Emily Woodruff Hall at Springer Opera House\, Columbus
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7_vp
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7-ON
 END:VEVENT
 END:VCALENDAR

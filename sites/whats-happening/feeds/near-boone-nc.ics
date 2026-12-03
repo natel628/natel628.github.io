@@ -6,90 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Boone\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Boone\, NC.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70Ubz@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T140000
-DTEND:20261202T163000
-SUMMARY:Elf the Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70Ubz\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Ubz
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afubbf@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T180000
-DTEND:20261202T203000
-SUMMARY:Canyonland\, Michelle Malone & The Hot Toddies
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/canyonland-michelle-malone-the-the-premier-
- tickets/14358614\\n\\nRefreshed daily from live listings.
-LOCATION:The Premier\, Hickory
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/canyonland-michelle-malone-the-the-pre
- mier-tickets/14358614
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAJo0@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Davidson College Wildcats Mens Basketball vs. Dartmouth Big Green 
- Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAJo0\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John M. Belk Arena\, Davidson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJo0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Pv83@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:High Point Panthers Mens Basketball vs. George Mason Patriots Mens
-  Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Pv83\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Qubein Center\, High Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pv83
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZwx_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:Ricky Skaggs
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZwx_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Appalachian Theatre\, Boone
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZwx_
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7UZU@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T200000
-DTEND:20261202T223000
-SUMMARY:UNC Charlotte 49ers Mens Basketball vs. College of Charleston Coug
- ars Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7UZU\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Halton Arena\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7UZU
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70Uby@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T140000
 DTEND:20261203T163000
 SUMMARY:Elf the Musical
@@ -102,7 +20,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Uby
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KEQ1PIM@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Get the Led Out
@@ -116,7 +34,7 @@ URL:https://www.ticketmaster.com/get-the-led-out-asheville-north-carolina-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_622cQ3e@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Leanne Morgan: THE TIME OF OUR LIVES TOUR
@@ -131,7 +49,7 @@ URL:https://www.ticketmaster.com/leanne-morgan-the-time-of-our-charlotte-n
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7PpO7@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Clint Coley
@@ -144,7 +62,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PpO7
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZapd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:White Christmas
@@ -157,7 +75,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZapd
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_Z@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Elf the Musical
@@ -170,7 +88,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8nrWy9c@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Montell Fish - The Nest Tour
@@ -188,7 +106,7 @@ URL:https://www.ticketmaster.com/montell-fish-the-nest-tour-charlotte-nort
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2Eo69Q5@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Silvestre Dangond - El Baile de Todos
@@ -206,7 +124,7 @@ URL:https://www.ticketmaster.com/silvestre-dangond-el-baile-de-todos-charl
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_uDvPQwl@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Eddie And The Getaway: The Over Caffeinated & Under Stimulated Tou
@@ -223,7 +141,7 @@ URL:https://www.ticketmaster.com/eddie-and-the-getaway-the-over-charlotte-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7Pax9@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T210000
 DTEND:20261203T233000
 SUMMARY:Virginia Tech Hokies Womens Basketball vs. Tennessee Vols Womens B
@@ -237,7 +155,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pax9
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1Af1aFV@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Black Glass
@@ -251,7 +169,7 @@ URL:https://www.ticketweb.com/event/black-glass-the-premier-tickets/142892
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_oC3sz1O@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Charlotte Checkers vs. Colorado Eagles
@@ -268,8 +186,22 @@ URL:https://www.ticketmaster.com/charlotte-checkers-vs-colorado-eagles-cha
  rlotte-north-carolina-12-04-2026/event/2D00651392C782A0
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAEuN@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T190000
+DTEND:20261204T213000
+SUMMARY:High Point Panthers Mens Basketball vs. Wagner College Seahawks Me
+ ns Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuN\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Qubein Center\, High Point
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuN
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5viZ_fLZuewD@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261204T190000
 DTEND:20261204T213000
 SUMMARY:Cage Fury Fighting Championships
@@ -286,17 +218,87 @@ URL:https://www.ticketmaster.com/cage-fury-fighting-championships-bristol-
  virginia-12-04-2026/event/1B006547C0342CBB
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAEuN@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261204T190000
-DTEND:20261204T213000
-SUMMARY:High Point Panthers Mens Basketball vs. Wagner College Seahawks Me
- ns Basketball
+UID:tm-Z7r9jZ1AAZa4U@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193000
+DTEND:20261204T220000
+SUMMARY:White Christmas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuN\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZa4U\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Qubein Center\, High Point
+LOCATION:Cain Center For The Arts\, Cornelius
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuN
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZa4U
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70U_v@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193000
+DTEND:20261204T220000
+SUMMARY:Elf the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U_v\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barter Theatre\, Abingdon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_v
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_ol5W3AF@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T193500
+DTEND:20261204T220500
+SUMMARY:Twin City Thunderbirds Vs Columbus River Dragons
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/twin-city-thunderbirds-vs-columbus-river-winst
+ on-salem-north-carolina-12-04-2026/event/2D00651ACBF52148\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Winston-Salem Fairgrounds\, Winston Salem
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/twin-city-thunderbirds-vs-columbus-river-
+ winston-salem-north-carolina-12-04-2026/event/2D00651ACBF52148
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7-k4@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T200000
+DTEND:20261204T223000
+SUMMARY:Machinedrum & Sam Binga - 21+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7-k4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Third Room\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7-k4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_fMwtRKd@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T200000
+DTEND:20261204T223000
+SUMMARY:Yule Y'all! 10: A Decade of Decking Your Halls (18+)
+DESCRIPTION:Age Policy: 18+\; valid ID required for entry into venue (Acce
+ pted forms of ID: state-issued ID or Driver's License\, Military ID\, Pas
+ sport). // The balcony is restricted to ages 21+.\\n\\nhttps://www.ticket
+ master.com/yule-yall-10-a-decade-of-charlotte-north-carolina-12-04-2026/e
+ vent/2D00654DF2A6F4C3\\n\\nRefreshed daily from live listings.
+LOCATION:Neighborhood Theatre Main Room\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/yule-yall-10-a-decade-of-charlotte-north-
+ carolina-12-04-2026/event/2D00654DF2A6F4C3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_KS7fWyf@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261205T120000
+DTEND:20261205T143000
+SUMMARY:The Big Crafty
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/the-big-crafty-asheville-north-carolina-12-05-
+ 2026/event/2D00653CC453DE54\\n\\nRefreshed daily from live listings.
+LOCATION:Harrah's Cherokee Center - Asheville\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-big-crafty-asheville-north-carolina-1
+ 2-05-2026/event/2D00653CC453DE54
 END:VEVENT
 END:VCALENDAR

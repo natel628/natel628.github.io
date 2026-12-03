@@ -6,104 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Austin\, TX
 X-WR-CALDESC:Upcoming events within 100 miles of Austin\, TX.
 BEGIN:VEVENT
-UID:tm-G5dIZ_8rH6W1Q@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T190000
-DTEND:20261202T213000
-SUMMARY:San Antonio Spurs vs. Toronto Raptors
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/san-antonio-spurs-vs-toronto-raptors-san-anton
- io-texas-12-02-2026/event/3A006507BC1FD29A\\n\\nRefreshed daily from live
-  listings.
-LOCATION:Frost Bank Center\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/san-antonio-spurs-vs-toronto-raptors-san-
- antonio-texas-12-02-2026/event/3A006507BC1FD29A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-07o@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T193000
-DTEND:20261202T220000
-SUMMARY:Buena Vista Social Club (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-07o\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Bass Concert Hall\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-07o
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dIZ_3nFHkQ9@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T200000
-DTEND:20261202T223000
-SUMMARY:Victoria Monét - Frequency Of Love Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.axs.com/events/1595745/victoria-monet-tickets?skin=acllive\\n\\
- nRefreshed daily from live listings.
-LOCATION:Austin City Limits Live at The Moody Theater\, Austin
-STATUS:CONFIRMED
-URL:https://www.axs.com/events/1595745/victoria-monet-tickets?skin=acllive
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvPbs@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T200000
-DTEND:20261202T223000
-SUMMARY:Victoria Monet - Frequency Of Love Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvPbs\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Austin City Limits Live at The Moody Theater\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvPbs
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAebQp@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T200000
-DTEND:20261202T223000
-SUMMARY:Koe Wetzel and Parker McCollum (17 and Under Admitted with Parent 
- or Guardian Only)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAebQp\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John T Floore Country Store\, Helotes
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAebQp
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Por_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T201500
-DTEND:20261202T224500
-SUMMARY:Texas Longhorns Womens Basketball vs. Louisville Cardinals Womens 
- Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Por_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Moody Center ATX\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Por_
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PoJd@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
-DTSTART:20261202T201500
-DTEND:20261202T224500
-SUMMARY:Texas A&M Aggies Mens Basketball vs. Stanford Cardinal Mens Basket
- ball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PoJd\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Reed Arena\, College Station
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PoJd
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBN4g@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T160000
 DTEND:20261203T183000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -117,7 +21,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBN4U@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T170000
 DTEND:20261203T193000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -131,7 +35,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBN4M@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T180000
 DTEND:20261203T203000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -145,7 +49,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBN4z@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T190000
 DTEND:20261203T213000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -159,7 +63,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7-073@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Buena Vista Social Club (Touring)
@@ -172,7 +76,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-073
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe84_@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Steph Tolev
@@ -185,7 +89,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe84_
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1ae0Z_pfOv8Zd818@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:San Antonio Homegrown
@@ -200,7 +104,7 @@ URL:https://www.ticketweb.com/event/san-antonio-homegrown-laugh-out-loud-c
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_Cr0lkcJ@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T193000
 DTEND:20261203T220000
 SUMMARY:Las Nuevas Tamaleras
@@ -214,7 +118,7 @@ URL:https://www.ticketmaster.com/las-nuevas-tamaleras-san-antonio-texas-12
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZgaV@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Los Tucanes de Tijuana
@@ -227,7 +131,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZgaV
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAekGK@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Danny Brown - Mohawk 20th Anniversary
@@ -240,7 +144,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAekGK
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7-t-Y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Extreme Dwarfanator Wrestling
@@ -253,7 +157,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-t-Y
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7PS1F@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
 SUMMARY:Bo Johnson
@@ -266,9 +170,104 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PS1F
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBN4y@whats-happening.natel628.github.io
-DTSTAMP:20261202T030327Z
+DTSTAMP:20261203T074954Z
 DTSTART:20261203T200000
 DTEND:20261203T223000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7xAos@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T200000
+DTEND:20261203T223000
+SUMMARY:Fred Eaglesmith (18+ Event)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7xAos\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Sam's Burger Joint\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xAos
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvp1Z@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T210000
+DTEND:20261203T233000
+SUMMARY:Franky Rizardo presents FLOW (Extended Set) | Austin - Ages 21+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvp1Z\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Concourse Project\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvp1Z
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBN4B@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261203T210000
+DTEND:20261203T233000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBN4D@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T160000
+DTEND:20261204T183000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBN4H@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T170000
+DTEND:20261204T193000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZ3f-@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T180000
+DTEND:20261204T203000
+SUMMARY:Eyes Set To Kill
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ3f-\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Come and Take It Live\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ3f-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBN4W@whats-happening.natel628.github.io
+DTSTAMP:20261203T074954Z
+DTSTART:20261204T180000
+DTEND:20261204T203000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
