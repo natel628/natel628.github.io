@@ -36,13 +36,18 @@ Then set `API_BASE = 'https://appointments-api.<subdomain>.workers.dev'` in `ind
 
 ### Twilio trial limits (important)
 
+- **Custom message bodies are blocked on a trial account.** The `Body` parameter has to
+  be one of Twilio's predefined template names — `sms_2fa`,
+  `sms_appointment_reminders`, `sms_order_confirmation`, `sms_delivery_updates` — and
+  anything else fails with error `572006` "Invalid template name". Those templates carry
+  fixed text, so a one-time code cannot be delivered from a trial account. Upgrading
+  fixes it, and the upgrade includes another 100 free SMS; otherwise use Textbelt below.
 - Trial accounts can only text numbers verified in the Twilio console, max 5 of them.
   Verify the phone you plan to test with under Phone Numbers → Verified Caller IDs.
 - 100 free SMS for 30 days, then the trial expires.
 - US A2P 10DLC registration requires a paid account, and a US long code needs it before
   carriers reliably deliver. A verified toll-free number avoids 10DLC but needs its own
-  toll-free verification. For a quick test, verify your own number and use the trial
-  sender.
+  toll-free verification.
 
 ### Free-ish alternative: Textbelt
 
