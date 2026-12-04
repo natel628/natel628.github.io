@@ -4,9 +4,11 @@
  * It exists because a static GitHub Pages site cannot send SMS: Twilio's API
  * needs your credentials, and anything in a page's JavaScript is public.
  *
- * One route
+ * Routes
  *   POST /request-code  { phone, slotStart (ISO), tz, org }
  *     -> { ok, windowStart, windowEnd, message }
+ *   POST /verify        { phone, slotStart (ISO), tz, code }
+ *     -> { ok, expiresAt, area } | { ok:false, code, error }
  *
  * There is no verification step: the code is just texted to the number, which
  * is enough for a single-person test. Nothing is stored, so no database or KV
@@ -18,6 +20,7 @@
  *   TWILIO_VERIFY_SERVICE_SID                   (twilio-verify, starts with VA)
  *   TEXTBEE_API_KEY, TEXTBEE_DEVICE_ID          (textbee; device id is optional)
  *   TEXTBELT_KEY                                (textbelt)
+ *   OTP_SECRET                                  (required for POST /verify)
  *
  * Variables (wrangler.toml [vars])
  *   ORG_NAME, ALLOWED_ORIGINS (comma separated),
@@ -52,7 +55,8 @@ export default {
     }
 
     const { pathname } = new URL(request.url);
-    if (pathname.replace(/\/+$/, '') !== '/request-code') {
+    const route = pathname.replace(/\/+$/, '');
+    if (route !== '/request-code' && route !== '/verify') {
       return json({ ok: false, error: 'Not found.' }, 404, corsHeaders);
     }
 
@@ -64,6 +68,7 @@ export default {
     }
 
     try {
+      if (route === '/verify') return await verify(env, body, corsHeaders);
       return await requestCode(request, env, body, corsHeaders);
     } catch (err) {
       console.log('unhandled', err && err.stack ? err.stack : String(err));
@@ -100,7 +105,7 @@ async function requestCode(request, env, body, corsHeaders) {
   const usesVerify = provider === 'twilio-verify' || provider === 'verify';
   const windowStart = usesVerify ? new Date(now) : new Date(slot.getTime() - WINDOW_MIN * 60000);
   const windowEnd = usesVerify ? new Date(now + 10 * 60000) : new Date(slot.getTime() + WINDOW_MIN * 60000);
-  const code = usesVerify ? null : randomCode();
+  const code = usesVerify ? null : await makeCode(env, phone, slot);
   const message = usesVerify ? '' :
     'Your one time code is ' + code +
     '. It will work between ' + formatTime(windowStart, tz) +
@@ -206,6 +211,82 @@ async function sendSms(env, to, text) {
   }
 }
 
+/* --------------------------------------------------------------- verifying */
+
+// Returned only after a code checks out, so it never ships inside the page.
+const AREA = {
+  heading: 'Private area',
+  lines: [
+    'You are inside because a code for this slot was just checked and it is still inside its twenty-minute window.',
+    'This text comes from the Worker after /verify succeeds. The page itself ships without it, so viewing source gets you nothing.',
+    'When the countdown reaches zero the code stops working and the page locks itself again.'
+  ]
+};
+
+const verifyAttempts = new Map(); // phone -> { count, resetAt }
+
+async function verify(env, body, corsHeaders) {
+  if (!env.OTP_SECRET) {
+    return json({ ok: false, error: 'Verification is not set up: add an OTP_SECRET secret.' }, 500, corsHeaders);
+  }
+
+  const phone = toE164(body && body.phone);
+  const slot = parseSlot(body && body.slotStart);
+  const code = String((body && body.code) || '').trim();
+  const tz = safeTimeZone(body && body.tz);
+
+  if (!phone) return json({ ok: false, error: 'That phone number does not look right.' }, 400, corsHeaders);
+  if (!slot) return json({ ok: false, error: 'That appointment time does not look right.' }, 400, corsHeaders);
+  if (!/^\d{6}$/.test(code)) {
+    return json({ ok: false, error: 'Enter the six-digit code from the text.' }, 400, corsHeaders);
+  }
+
+  const now = Date.now();
+  const guard = verifyAttempts.get(phone) || { count: 0, resetAt: now + 600000 };
+  if (now > guard.resetAt) {
+    guard.count = 0;
+    guard.resetAt = now + 600000;
+  }
+  if (guard.count >= 10) {
+    return json({ ok: false, error: 'Too many wrong tries for that number. Wait ten minutes.' }, 429, corsHeaders);
+  }
+
+  const windowStart = new Date(slot.getTime() - WINDOW_MIN * 60000);
+  const windowEnd = new Date(slot.getTime() + WINDOW_MIN * 60000);
+  const windows = { windowStart: windowStart.toISOString(), windowEnd: windowEnd.toISOString() };
+
+  if (now < windowStart.getTime()) {
+    return json(Object.assign({
+      ok: false,
+      code: 'not_yet',
+      error: 'That code is not active yet. It starts at ' + formatTime(windowStart, tz) + '.'
+    }, windows), 409, corsHeaders);
+  }
+  if (now > windowEnd.getTime()) {
+    return json(Object.assign({
+      ok: false,
+      code: 'expired',
+      error: 'That code expired at ' + formatTime(windowEnd, tz) + '.'
+    }, windows), 410, corsHeaders);
+  }
+
+  const expected = await hmacCode(env.OTP_SECRET, phone + '|' + slot.toISOString());
+  if (!timingSafeEqual(expected, code)) {
+    guard.count += 1;
+    verifyAttempts.set(phone, guard);
+    return json({ ok: false, code: 'mismatch', error: 'That code does not match. Check the text again.' }, 401, corsHeaders);
+  }
+
+  verifyAttempts.delete(phone);
+  return json(Object.assign({
+    ok: true,
+    expiresAt: windowEnd.toISOString(),
+    area: AREA
+  }, windows), 200, corsHeaders);
+}
+
+/* ----------------------------------------------------------------- helpers */
+
 function providerOf(env) {
   return (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
 }
@@ -297,6 +378,35 @@ function formatTime(date, tz) {
     minute: '2-digit',
     hour12: true
   }).format(date);
+}
+
+// Deterministic when OTP_SECRET is set: the same phone and slot always derive the
+// same code, so /verify can check it without storing anything. That makes the code
+// forgettable by design and it stops working once the slot window passes.
+async function makeCode(env, phone, slot) {
+  if (!env.OTP_SECRET) return randomCode();
+  return hmacCode(env.OTP_SECRET, phone + '|' + slot.toISOString());
+}
+
+async function hmacCode(secret, data) {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    'raw',
+    encoder.encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign']
+  );
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, encoder.encode(data)));
+  const n = ((sig[0] << 24) | (sig[1] << 16) | (sig[2] << 8) | sig[3]) >>> 0;
+  return String(n % 1000000).padStart(6, '0');
+}
+
+function timingSafeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
 }
 
 function randomCode() {

@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking gate — book a slot to get in</title>
+<meta name="description" content="A page you can only open with a one-time code from a booked appointment slot. The code expires twenty minutes after the slot time.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M11 15v-3a5 5 0 0 1 10 0v3M9 15h14v11H9z' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --ink: #14181c; --ink-2: #4a5560; --ink-3: #77838f;
+    --paper: #f6f4ef; --card: #fff; --line: #e3ded4; --line-strong: #cfc7b8;
+    --accent: #2f6f5e; --accent-soft: #e8f1ee; --danger: #a63127;
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 44px 20px 72px; }
+  .eyebrow { margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+  h1 { margin: 0 0 12px; font-family: ui-serif, Georgia, "Times New Roman", serif; font-size: clamp(30px, 5vw, 44px); line-height: 1.05; font-weight: 600; letter-spacing: -.01em; }
+  h2 { margin: 0 0 8px; font-family: ui-serif, Georgia, serif; font-size: 24px; font-weight: 600; }
+  .lede { margin: 0; max-width: 58ch; color: var(--ink-2); font-size: 17px; }
+  .sub { margin: 0 0 18px; color: var(--ink-2); font-size: 14.5px; }
+
+  .btn {
+    appearance: none; border: 1px solid var(--accent); background: var(--accent); color: #fff;
+    font: inherit; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 10px; cursor: pointer;
+  }
+  .btn:hover { background: #275a4c; border-color: #275a4c; }
+  .btn:disabled { opacity: .55; cursor: default; }
+  .btn-ghost {
+    appearance: none; border: 1px solid var(--line-strong); background: transparent; color: var(--ink);
+    font: inherit; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 10px; cursor: pointer;
+  }
+  .btn-ghost:hover { border-color: var(--ink-2); background: #fff; }
+
+  /* calendar */
+  .weekbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 26px 0 4px; }
+  .weekbar .spacer { flex: 1 1 auto; }
+  .weeklabel { font-weight: 650; font-size: 16px; }
+  .weeksub { display: block; font-size: 13px; font-weight: 400; color: var(--ink-3); }
+  .calendar { overflow-x: auto; padding-bottom: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(7, minmax(128px, 1fr)); gap: 10px; min-width: 950px; margin-top: 16px; }
+  .day { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .day-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; padding: 2px 2px 8px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+  .day-name { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .day-date { font-family: ui-serif, Georgia, serif; font-size: 20px; font-weight: 600; }
+  .day.is-today { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+  .day.is-today .day-date, .day.is-today .day-name { color: var(--accent); }
+  .slot {
+    appearance: none; font: inherit; font-size: 13px; text-align: left; display: flex; align-items: center;
+    justify-content: space-between; gap: 6px; padding: 9px 10px; border-radius: 9px; border: 1px solid var(--line);
+    background: #fbfaf7; color: var(--ink); cursor: pointer;
+  }
+  .slot:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); color: #1d4a3e; }
+  .slot .tag { font-size: 10px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-3); }
+  .slot.is-booked { background: #f1efe9; border-style: dashed; color: var(--ink-3); cursor: default; }
+  .slot.is-past { background: #f4f2ec; color: #a9b1b8; cursor: default; }
+  .slot.is-selected { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent-soft); }
+
+  /* panels */
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px 22px; margin-top: 22px; max-width: 560px; }
+  .panel[hidden] { display: none; }
+  .panel label { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; }
+  .panel input {
+    width: 100%; font: inherit; font-size: 17px; padding: 12px 13px; border: 1px solid var(--line-strong);
+    border-radius: 10px; background: #fbfaf7; color: var(--ink);
+  }
+  .panel input:focus { outline: 2px solid var(--accent); outline-offset: 1px; background: #fff; }
+  .panel input.code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 22px; letter-spacing: .4em; text-align: center; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .actions .btn, .actions .btn-ghost { flex: 1 1 auto; }
+  .hint { margin: 8px 0 0; font-size: 12.5px; color: var(--ink-3); }
+  .msg { margin: 14px 0 0; font-size: 14px; line-height: 1.5; padding: 11px 12px; border-radius: 10px; }
+  .msg[hidden] { display: none; }
+  .msg.err { background: #fdeeea; color: var(--danger); border: 1px solid #f3cfc6; }
+  .msg.ok { background: var(--accent-soft); color: #1d4a3e; border: 1px solid #cfe3dc; }
+  .msg.info { background: #f5f2ea; color: var(--ink-2); border: 1px solid var(--line); }
+  .slot-line { margin: 0 0 16px; font-size: 15px; font-weight: 600; }
+  .window { margin: 14px 0 0; font-size: 14px; color: var(--ink-2); }
+  .window strong { color: var(--ink); }
+
+  /* unlocked area */
+  .area { background: var(--card); border: 1px solid var(--accent); border-radius: 16px; padding: 26px 24px; margin-top: 22px; max-width: 620px; box-shadow: 0 10px 30px rgba(47,111,94,.1); }
+  .area[hidden] { display: none; }
+  .conf { display: flex; align-items: center; gap: 10px; font-weight: 650; color: var(--accent); font-size: 15px; margin: 0 0 14px; }
+  .conf .tick { width: 24px; height: 24px; flex: none; border-radius: 999px; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 14px; }
+  .area p { margin: 0 0 10px; color: var(--ink-2); font-size: 15px; }
+  .lock-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .countdown { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); }
+  .foot { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+  .foot a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="eyebrow">Members area</p>
+    <h1>Book a slot to get in</h1>
+    <p class="lede">This page stays locked. Pick a slot below, get a one-time code by text, and type it in — the door stays open only while that code is valid.</p>
+  </header>
+
+  <div class="weekbar">
+    <button class="btn-ghost" type="button" id="prevWeek" aria-label="Previous week">← Prev</button>
+    <button class="btn-ghost" type="button" id="nextWeek" aria-label="Next week">Next →</button>
+    <div>
+      <span class="weeklabel" id="weekLabel">—</span>
+      <span class="weeksub" id="weekSub">Loading…</span>
+    </div>
+    <span class="spacer"></span>
+    <button class="btn-ghost" type="button" id="thisWeek">This week</button>
+  </div>
+
+  <div class="calendar">
+    <div class="grid" id="grid" aria-label="Weekly appointment slots"></div>
+  </div>
+
+  <section class="panel" id="bookPanel" hidden aria-live="polite">
+    <p class="slot-line" id="bookSlot">—</p>
+    <form id="phoneForm" novalidate>
+      <label for="phone">Mobile number</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-1234" required>
+      <p class="hint">10-digit US number, or +country for anywhere else.</p>
+      <div class="actions">
+        <button class="btn" type="submit" id="sendBtn">Text me the code</button>
+        <button class="btn-ghost" type="button" id="cancelBook">Cancel</button>
+      </div>
+      <p class="msg" id="bookMsg" role="status" hidden></p>
+    </form>
+  </section>
+
+  <section class="panel" id="codePanel" hidden>
+    <h2>Enter your code</h2>
+    <p class="sub" id="codeSub">Six digits, from the text we sent.</p>
+    <form id="codeForm" novalidate>
+      <label for="code">Six-digit code</label>
+      <input id="code" class="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000" required>
+      <div class="actions">
+        <button class="btn" type="submit" id="unlockBtn">Unlock</button>
+        <button class="btn-ghost" type="button" id="rebookBtn">Book another slot</button>
+      </div>
+      <p class="msg" id="codeMsg" role="status" hidden></p>
+    </form>
+  </section>
+
+  <section class="area" id="areaPanel" hidden aria-live="polite">
+    <p class="conf"><span class="tick">✓</span> Unlocked</p>
+    <h2 id="areaHeading">Private area</h2>
+    <div id="areaBody"></div>
+    <div class="lock-row">
+      <p class="window" style="margin:0">Locks in <strong class="countdown" id="countdown">--:--</strong></p>
+      <button class="btn-ghost" type="button" id="lockBtn">Lock now</button>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>Codes are checked by the Worker, not the page: the text you see after unlocking is sent only when a code matches and is still inside its window. <a href="./index.html">Back to the booking page</a></p>
+  </footer>
+</main>
+
+<script>
+var API_BASE = 'https://appointments-api.nategolfing.workers.dev';
+var ORG = 'Appointments';
+var WINDOW_MIN = 10;
+var HOURS = [10, 11, 12, 13, 14, 15, 16, 17];
+var STORE_KEY = 'appt.booked.v1';
+var BOOKING_KEY = 'gate.booking.v1';
+var UNLOCKED_KEY = 'gate.unlocked.v1';
+
+var grid = document.getElementById('grid');
+var weekLabel = document.getElementById('weekLabel');
+var weekSub = document.getElementById('weekSub');
+var bookPanel = document.getElementById('bookPanel');
+var codePanel = document.getElementById('codePanel');
+var areaPanel = document.getElementById('areaPanel');
+
+var booked = loadJSON(localStorage, STORE_KEY, {});
+var state = {
+  weekStart: startOfWeek(new Date()),
+  selected: null,
+  booking: loadJSON(sessionStorage, BOOKING_KEY, null),
+  unlocked: loadJSON(sessionStorage, UNLOCKED_KEY, null),
+  busy: false,
+  timer: null
+};
+
+/* ---------------- storage ---------------- */
+function loadJSON(store, key, fallback) {
+  try { return JSON.parse(store.getItem(key) || 'null') || fallback; } catch (e) { return fallback; }
+}
+function saveJSON(store, key, value) {
+  try { store.setItem(key, JSON.stringify(value)); } catch (e) {}
+}
+function drop(store, key) {
+  try { store.removeItem(key); } catch (e) {}
+}
+
+/* ---------------- dates ---------------- */
+function pad(n) { return String(n).padStart(2, '0'); }
+function startOfWeek(d) {
+  var x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  x.setDate(x.getDate() - ((x.getDay() + 6) % 7));
+  return x;
+}
+function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+function sameDay(a, b) {
+  return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
+}
+function slotKey(day, hour) {
+  return day.getFullYear() + '-' + pad(day.getMonth() + 1) + '-' + pad(day.getDate()) + 'T' + pad(hour) + ':00';
+}
+function timeLabel(date) {
+  return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(date);
+}
+function slotLabel(hour) {
+  return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(new Date(2020, 0, 1, hour, 0, 0));
+}
+function dayLabel(date) {
+  return new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(date);
+}
+function weekRangeLabel(start) {
+  var end = addDays(start, 6);
+  var m = new Intl.DateTimeFormat(undefined, { month: 'short' });
+  if (start.getFullYear() !== end.getFullYear()) {
+    return m.format(start) + ' ' + start.getDate() + ', ' + start.getFullYear() + ' – ' + m.format(end) + ' ' + end.getDate() + ', ' + end.getFullYear();
+  }
+  if (start.getMonth() === end.getMonth()) {
+    return m.format(start) + ' ' + start.getDate() + ' – ' + end.getDate() + ', ' + end.getFullYear();
+  }
+  return m.format(start) + ' ' + start.getDate() + ' – ' + m.format(end) + ' ' + end.getDate() + ', ' + end.getFullYear();
+}
+
+/* ---------------- calendar ---------------- */
+function render() {
+  weekLabel.textContent = weekRangeLabel(state.weekStart);
+  var now = new Date();
+  var open = 0;
+  grid.innerHTML = '';
+
+  for (var i = 0; i < 7; i++) {
+    var day = addDays(state.weekStart, i);
+    var col = document.createElement('div');
+    col.className = 'day' + (sameDay(day, now) ? ' is-today' : '');
+
+    var head = document.createElement('div');
+    head.className = 'day-head';
+    var name = document.createElement('span');
+    name.className = 'day-name';
+    name.textContent = new Intl.DateTimeFormat(undefined, { weekday: 'short' }).format(day).toUpperCase() + (sameDay(day, now) ? ' · Today' : '');
+    var date = document.createElement('span');
+    date.className = 'day-date';
+    date.textContent = day.getDate();
+    head.appendChild(name);
+    head.appendChild(date);
+    col.appendChild(head);
+
+    for (var h = 0; h < HOURS.length; h++) {
+      var hour = HOURS[h];
+      var key = slotKey(day, hour);
+      var start = new Date(key);
+      var end = new Date(start.getTime() + 3600000);
+      var isPast = end.getTime() <= now.getTime();
+      var isBooked = Object.prototype.hasOwnProperty.call(booked, key);
+      var isSelected = state.selected && state.selected.key === key;
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'slot' + (isPast ? ' is-past' : isBooked ? ' is-booked' : isSelected ? ' is-selected' : '');
+      btn.disabled = isPast || isBooked;
+
+      var time = document.createElement('span');
+      time.textContent = slotLabel(hour);
+      var tag = document.createElement('span');
+      tag.className = 'tag';
+      tag.textContent = isPast ? 'Past' : isBooked ? 'Booked' : '';
+      btn.appendChild(time);
+      btn.appendChild(tag);
+      btn.setAttribute('aria-label', (isPast ? 'Past: ' : isBooked ? 'Booked: ' : 'Book ') + slotLabel(hour) + ' on ' + dayLabel(start));
+
+      if (!isPast && !isBooked) {
+        open++;
+        (function (slotStart) {
+          btn.addEventListener('click', function () { selectSlot(slotStart); });
+        })(start);
+      }
+      col.appendChild(btn);
+    }
+    grid.appendChild(col);
+  }
+
+  weekSub.textContent = open + ' open slot' + (open === 1 ? '' : 's') + ' · all times local';
+}
+
+document.getElementById('prevWeek').addEventListener('click', function () { state.weekStart = addDays(state.weekStart, -7); render(); });
+document.getElementById('nextWeek').addEventListener('click', function () { state.weekStart = addDays(state.weekStart, 7); render(); });
+document.getElementById('thisWeek').addEventListener('click', function () { state.weekStart = startOfWeek(new Date()); render(); });
+
+/* ---------------- panels ---------------- */
+function show(el) {
+  [bookPanel, codePanel, areaPanel].forEach(function (p) { p.hidden = p !== el; });
+}
+function showMsg(el, text, kind) {
+  if (!text) { el.hidden = true; el.textContent = ''; return; }
+  el.hidden = false;
+  el.className = 'msg ' + (kind || 'info');
+  el.textContent = text;
+}
+
+function selectSlot(start) {
+  state.selected = { key: slotKey(start, start.getHours()), start: start };
+  var winStart = new Date(start.getTime() - WINDOW_MIN * 60000);
+  var winEnd = new Date(start.getTime() + WINDOW_MIN * 60000);
+  document.getElementById('bookSlot').textContent = dayLabel(start) + ' · ' + slotLabel(start.getHours()) + '–' + slotLabel(start.getHours() + 1);
+  showMsg(document.getElementById('bookMsg'), 'Your code will work ' + timeLabel(winStart) + '–' + timeLabel(winEnd) + '.', 'info');
+  render();
+  show(bookPanel);
+  document.getElementById('phone').focus();
+}
+
+document.getElementById('cancelBook').addEventListener('click', function () {
+  state.selected = null;
+  bookPanel.hidden = true;
+  render();
+});
+
+/* ---------------- booking ---------------- */
+document.getElementById('phone').addEventListener('input', function (e) {
+  var input = e.target;
+  if (input.value.trim().charAt(0) === '+') return;
+  var d = input.value.replace(/\D/g, '').slice(0, 10);
+  if (d.length > 6) input.value = '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + '-' + d.slice(6);
+  else if (d.length > 3) input.value = '(' + d.slice(0, 3) + ') ' + d.slice(3);
+  else if (d.length > 0) input.value = '(' + d;
+});
+
+function isValidPhone(v) {
+  v = v.trim();
+  if (v.charAt(0) === '+') return /^\+[1-9]\d{7,14}$/.test(v.replace(/[\s().-]/g, ''));
+  return v.replace(/\D/g, '').length === 10;
+}
+
+function maskPhone(v) {
+  var d = v.replace(/\D/g, '');
+  return d.length < 4 ? '•••' : '(' + d.slice(0, 3) + ') •••-' + d.slice(-4);
+}
+
+document.getElementById('phoneForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (state.busy || !state.selected) return;
+  var msg = document.getElementById('bookMsg');
+  var input = document.getElementById('phone');
+  var btn = document.getElementById('sendBtn');
+  var phone = input.value.trim();
+
+  if (!isValidPhone(phone)) {
+    showMsg(msg, 'Enter a 10-digit number, or a full number starting with +.', 'err');
+    input.focus();
+    return;
+  }
+
+  state.busy = true;
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+
+  post('/request-code', {
+    phone: phone,
+    slotStart: state.selected.start.toISOString(),
+    tz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
+    org: ORG
+  }).then(function (data) {
+    state.busy = false;
+    btn.disabled = false;
+    btn.textContent = 'Text me the code';
+
+    booked[state.selected.key] = { phone: maskPhone(phone), at: new Date().toISOString() };
+    saveJSON(localStorage, STORE_KEY, booked);
+
+    state.booking = {
+      phone: phone,
+      slotKey: state.selected.key,
+      slotStart: state.selected.start.toISOString(),
+      windowStart: data.windowStart,
+      windowEnd: data.windowEnd
+    };
+    saveJSON(sessionStorage, BOOKING_KEY, state.booking);
+
+    showCodePanel('Code sent to ' + maskPhone(phone) + '.');
+    render();
+  }).catch(function (err) {
+    state.busy = false;
+    btn.disabled = false;
+    btn.textContent = 'Text me the code';
+    showMsg(msg, err.message || 'Could not send the code.', 'err');
+  });
+});
+
+function showCodePanel(note) {
+  var b = state.booking;
+  var line = document.getElementById('codeSub');
+  var windowText = '';
+  if (b && b.windowStart && b.windowEnd) {
+    windowText = ' Works ' + timeLabel(new Date(b.windowStart)) + '–' + timeLabel(new Date(b.windowEnd)) + '.';
+  }
+  var when = b ? dayLabel(new Date(b.slotStart)) + ' at ' + slotLabel(new Date(b.slotStart).getHours()) : '';
+  line.textContent = (note || 'Enter the six-digit code from your text.') + (when ? ' Slot: ' + when + '.' : '') + windowText;
+  showMsg(document.getElementById('codeMsg'), '', 'info');
+  show(codePanel);
+  var input = document.getElementById('code');
+  input.value = '';
+  input.focus();
+}
+
+document.getElementById('rebookBtn').addEventListener('click', function () {
+  codePanel.hidden = true;
+  state.selected = null;
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ---------------- unlocking ---------------- */
+document.getElementById('code').addEventListener('input', function (e) {
+  e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6);
+});
+
+document.getElementById('codeForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (state.busy) return;
+  var msg = document.getElementById('codeMsg');
+  var btn = document.getElementById('unlockBtn');
+  var code = document.getElementById('code').value.trim();
+
+  if (!state.booking) {
+    showMsg(msg, 'Book a slot first — the code belongs to a slot.', 'err');
+    return;
+  }
+  if (code.length !== 6) {
+    showMsg(msg, 'The code is six digits.', 'err');
+    return;
+  }
+
+  state.busy = true;
+  btn.disabled = true;
+  btn.textContent = 'Checking…';
+
+  post('/verify', {
+    phone: state.booking.phone,
+    slotStart: state.booking.slotStart,
+    tz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
+    code: code
+  }).then(function (data) {
+    state.busy = false;
+    btn.disabled = false;
+    btn.textContent = 'Unlock';
+
+    state.unlocked = { expiresAt: data.expiresAt, area: data.area, slotStart: state.booking.slotStart };
+    saveJSON(sessionStorage, UNLOCKED_KEY, state.unlocked);
+    showArea();
+  }).catch(function (err) {
+    state.busy = false;
+    btn.disabled = false;
+    btn.textContent = 'Unlock';
+    showMsg(msg, err.message || 'That code did not work.', 'err');
+    document.getElementById('code').select();
+  });
+});
+
+function showArea() {
+  var u = state.unlocked;
+  if (!u) return;
+  document.getElementById('areaHeading').textContent = u.area.heading || 'Private area';
+  var body = document.getElementById('areaBody');
+  body.innerHTML = '';
+  (u.area.lines || []).forEach(function (line) {
+    var p = document.createElement('p');
+    p.textContent = line;
+    body.appendChild(p);
+  });
+  show(areaPanel);
+  tick();
+  if (state.timer) clearInterval(state.timer);
+  state.timer = setInterval(tick, 1000);
+}
+
+function tick() {
+  var u = state.unlocked;
+  if (!u) return;
+  var remaining = Date.parse(u.expiresAt) - Date.now();
+  var el = document.getElementById('countdown');
+  if (remaining <= 0) {
+    el.textContent = '0:00';
+    lock('Your code expired. Book again, or wait for a new slot window.');
+    return;
+  }
+  var total = Math.floor(remaining / 1000);
+  el.textContent = Math.floor(total / 60) + ':' + pad(total % 60);
+}
+
+function lock(note) {
+  if (state.timer) clearInterval(state.timer);
+  state.timer = null;
+  state.unlocked = null;
+  drop(sessionStorage, UNLOCKED_KEY);
+  areaPanel.hidden = true;
+  if (state.booking) {
+    showCodePanel('The page is locked again.');
+    if (note) showMsg(document.getElementById('codeMsg'), note, 'err');
+  } else {
+    show(bookPanel);
+  }
+}
+
+document.getElementById('lockBtn').addEventListener('click', function () {
+  lock('Locked. Your code still works until its window ends.');
+});
+
+/* ---------------- networking ---------------- */
+function apiUrl(path) { return API_BASE.replace(/\/+$/, '') + path; }
+
+function post(path, payload) {
+  if (!API_BASE) {
+    return Promise.reject(new Error('API_BASE is not configured, so there is nothing to send codes from.'));
+  }
+  return fetch(apiUrl(path), {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  }).then(function (res) {
+    return res.json().catch(function () { return {}; }).then(function (data) {
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || ('Request failed (HTTP ' + res.status + ').'));
+      }
+      return data;
+    });
+  });
+}
+
+/* ---------------- boot ---------------- */
+render();
+if (state.unlocked && Date.parse(state.unlocked.expiresAt) > Date.now()) {
+  showArea();
+} else if (state.unlocked) {
+  drop(sessionStorage, UNLOCKED_KEY);
+  state.unlocked = null;
+  if (state.booking) showCodePanel('Your last code expired.');
+}
+if (!state.unlocked && state.booking) showCodePanel('Enter the code to unlock this page.');
+</script>
+</body>
+</html>

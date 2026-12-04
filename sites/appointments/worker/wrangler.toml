@@ -17,6 +17,7 @@ TWILIO_FROM = "+17372324091"
 
 # Secrets this deployment needs:
 #   TEXTBEE_API_KEY   (textbee, required)   TEXTBEE_DEVICE_ID (textbee, optional)
+#   OTP_SECRET        (gate.html: signs the codes so /verify can check them)
 #   TWILIO_ACCOUNT_SID + TWILIO_AUTH_TOKEN  (twilio / twilio-verify)
 #   TWILIO_VERIFY_SERVICE_SID               (twilio-verify)
 #   TEXTBELT_KEY                            (textbelt)

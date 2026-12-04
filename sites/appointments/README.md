@@ -89,6 +89,36 @@ for a US test. Prepaid credit or an upgraded Twilio account is. Set
 `PROVIDER = "textbelt"` and `TEXTBELT_KEY` (use `textbelt` for the free key) instead of
 the Twilio secrets. Same worker, same page.
 
+## Gate page (`gate.html`)
+
+A second page that behaves like a members area: pick a slot, get a code by text, type it
+in, and the content unlocks until that code's window closes. Booking is the same calendar
+as `index.html` and shares its booked-slots store.
+
+The gate is enforced by the Worker, not the page:
+
+- `POST /verify` takes `{ phone, slotStart, code }`, checks the clock against the slot's
+  ±10 minute window, and only then returns `area` — the text of the private section. That
+  text is not in `gate.html`, so viewing source only ever shows the lock screen.
+- Codes are derived with HMAC-SHA256 over `OTP_SECRET` + phone + slot, so a booking always
+  produces the same code and `/verify` can check it without a database.
+- Ten wrong tries per number per ten minutes, and the page locks itself when the countdown
+  hits zero.
+
+Add the secret and deploy:
+
+```bash
+npx wrangler secret put OTP_SECRET      # any long random string
+npx wrangler deploy
+```
+
+Without `OTP_SECRET` the worker still sends codes (random ones), but `/verify` refuses with
+a 500 instead of letting anyone through.
+
+Caveat: this gates the *content*, not the site. Anything committed to the repo is public,
+and a copied response body stays copied. Real access control needs sessions and
+server-side routing.
+
 ## What this does not do
 
 Bookings live in the browser's `localStorage`, so a slot taken on one device still looks
