@@ -179,7 +179,7 @@
   </ul>
 
   <footer class="note">
-    <p><strong>Slots run 10 AM to 5 PM, one hour each, local time.</strong> A code is valid from ten minutes before your slot until ten minutes after it starts — a 10 AM booking works 9:50–10:10 AM.</p>
+    <p><strong>Slots run 10 AM to 5 PM, one hour each, local time.</strong> A code is good for one minute after it's texted, so have your phone in hand when you book.</p>
     <p id="modeNote">Checking how this page is wired up…</p>
   </footer>
 </main>
@@ -256,6 +256,9 @@ function slotLabel(hour) {
 }
 function timeLabel(date) {
   return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(date);
+}
+function clockLabel(date) {
+  return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', second: '2-digit' }).format(date);
 }
 function dayLabel(date) {
   return new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(date);
@@ -397,7 +400,7 @@ function openSlot(start, btn) {
   openOverlay(
     '<h2 id="sheetTitle">' + dayLabel(start) + '</h2>' +
     '<p class="sub">' + slotLabel(start.getHours()) + '–' + slotLabel(start.getHours() + 1) +
-      ' · code works ' + timeLabel(winStart) + '–' + timeLabel(winEnd) + '</p>' +
+      ' · code good for one minute after we text it</p>' +
     '<form id="phoneForm" novalidate>' +
       '<label for="phone">Mobile number</label>' +
       '<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-1234" required>' +
@@ -486,10 +489,11 @@ function apiUrl(path) {
   return API_BASE.replace(/\/+$/, '') + path;
 }
 
-function localWindow(start) {
+function localWindow() {
+  var now = Date.now();
   return {
-    windowStart: new Date(start.getTime() - WINDOW_MIN * 60000).toISOString(),
-    windowEnd: new Date(start.getTime() + WINDOW_MIN * 60000).toISOString()
+    windowStart: new Date(now).toISOString(),
+    windowEnd: new Date(now + 60000).toISOString()
   };
 }
 
@@ -504,13 +508,13 @@ function requestCode(phone) {
   if (!API_BASE) {
     return new Promise(function (resolve) {
       var code = randomCode();
-      var win = localWindow(state.active.start);
+      var win = localWindow();
       setTimeout(function () {
         resolve({
           demo: true,
           id: 'demo-' + Date.now(),
           code: code,
-          message: messageFor(code, state.active.start),
+          message: messageFor(code),
           windowStart: win.windowStart,
           windowEnd: win.windowEnd
         });
@@ -539,11 +543,9 @@ function randomCode() {
   return String(buf[0] % 1000000).padStart(6, '0');
 }
 
-function messageFor(code, start) {
-  var winStart = new Date(start.getTime() - WINDOW_MIN * 60000);
-  var winEnd = new Date(start.getTime() + WINDOW_MIN * 60000);
-  return 'Your one time code is ' + code + '. It will work between ' +
-    timeLabel(winStart) + ' and ' + timeLabel(winEnd) + '. - ' + ORG;
+function messageFor(code) {
+  return 'Your one time code is ' + code + '. It works for one minute, until ' +
+    clockLabel(new Date(Date.now() + 60000)) + '. - ' + ORG;
 }
 
 /* ---------- step 2: code sent ---------- */
@@ -551,7 +553,7 @@ function showSentStep(phone) {
   var start = state.active.start;
   var winStart = state.active.winStart;
   var winEnd = state.active.winEnd;
-  var smsText = state.demoCode ? messageFor(state.demoCode, start) : (state.req.message || '');
+  var smsText = state.demoCode ? messageFor(state.demoCode) : (state.req.message || '');
 
   var demoNote = state.demoCode
     ? '<p class="msg info">Demo mode — no text was sent. Your code is <b>' + state.demoCode + '</b>. ' +
@@ -563,7 +565,7 @@ function showSentStep(phone) {
     '<p class="sub">' + slotLabel(start.getHours()) + '–' + slotLabel(start.getHours() + 1) +
       ' · confirmation text sent to <span class="masked">' + maskPhone(phone) + '</span></p>' +
     '<div class="sms">' + (smsText ? escapeHtml(smsText) : 'Your one time code is on its way.') + '</div>' +
-    '<p class="window">Code active <strong>' + timeLabel(winStart) + ' – ' + timeLabel(winEnd) + '</strong></p>' +
+    '<p class="window">Code active until <strong>' + clockLabel(winEnd) + '</strong></p>' +
     demoNote +
     '<p class="conf"><span class="tick">✓</span> Slot held for you</p>' +
     '<div class="actions">' +

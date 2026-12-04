@@ -6,13 +6,13 @@
  *
  * Routes
  *   POST /request-code  { phone, slotStart (ISO), tz, org }
- *     -> { ok, windowStart, windowEnd, message }
- *   POST /verify        { phone, slotStart (ISO), tz, code }
+ *     -> { ok, ticket, expiresAt, windowStart, windowEnd, message }
+ *   POST /verify        { ticket, tz, code }
  *     -> { ok, expiresAt, area } | { ok:false, code, error }
  *
- * There is no verification step: the code is just texted to the number, which
- * is enough for a single-person test. Nothing is stored, so no database or KV
- * namespace is needed.
+ * A code is good for CODE_TTL_MS after it is texted. The issue time travels back
+ * to the page inside `ticket`, signed with OTP_SECRET, so /verify can trust it:
+ * the page cannot extend its own deadline, and nothing has to be stored.
  *
  * Secrets (wrangler secret put ...)
  *   TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN       (twilio / twilio-verify)
@@ -20,7 +20,7 @@
  *   TWILIO_VERIFY_SERVICE_SID                   (twilio-verify, starts with VA)
  *   TEXTBEE_API_KEY, TEXTBEE_DEVICE_ID          (textbee; device id is optional)
  *   TEXTBELT_KEY                                (textbelt)
- *   OTP_SECRET                                  (required for POST /verify)
+ *   OTP_SECRET                                  (signs tickets and codes)
  *
  * Variables (wrangler.toml [vars])
  *   ORG_NAME, ALLOWED_ORIGINS (comma separated),
@@ -32,13 +32,25 @@ const JSON_HEADERS = {
   'cache-control': 'no-store'
 };
 
-const WINDOW_MIN = 10;
+const CODE_TTL_MS = 60 * 1000;
 const MAX_DAYS_AHEAD = 120;
 const MAX_PER_PHONE_PER_MIN = 1; // guards against a double-click costing you a second SMS
+const MAX_VERIFY_TRIES = 10; // per phone per 10 minutes
 
 // Per-isolate only: Cloudflare may serve this from a fresh isolate at any time,
 // so treat it as a courtesy limit rather than a security control.
 const recentSends = new Map();
+const verifyAttempts = new Map();
+
+// Returned only after a code checks out, so it never ships inside the page.
+const AREA = {
+  heading: 'Private area',
+  lines: [
+    'You are inside because a code was just checked against its one-minute deadline and it had not run out.',
+    'This text comes from the Worker after /verify succeeds. The page itself ships without it, so viewing source gets you nothing.',
+    'When the countdown reaches zero the code stops working and the page locks itself again.'
+  ]
+};
 
 export default {
   async fetch(request, env) {
@@ -100,16 +112,19 @@ async function requestCode(request, env, body, corsHeaders) {
   }
 
   const provider = providerOf(env);
-  // Twilio Verify makes and owns the code, and it expires 10 minutes after it is
-  // sent, so the window is "now + 10" rather than relative to the slot.
   const usesVerify = provider === 'twilio-verify' || provider === 'verify';
-  const windowStart = usesVerify ? new Date(now) : new Date(slot.getTime() - WINDOW_MIN * 60000);
-  const windowEnd = usesVerify ? new Date(now + 10 * 60000) : new Date(slot.getTime() + WINDOW_MIN * 60000);
-  const code = usesVerify ? null : await makeCode(env, phone, slot);
+  const expiresAt = new Date(now + CODE_TTL_MS);
+
+  // Twilio Verify makes and owns the code, so there is nothing for us to sign or
+  // check. Every other provider sends a code we can verify ourselves.
+  const code = usesVerify ? null : await makeCode(env, phone, slot, now);
+  const ticket = usesVerify || !env.OTP_SECRET
+    ? null
+    : await makeTicket(env.OTP_SECRET, { p: phone, s: slot.toISOString(), i: now });
+
   const message = usesVerify ? '' :
     'Your one time code is ' + code +
-    '. It will work between ' + formatTime(windowStart, tz) +
-    ' and ' + formatTime(windowEnd, tz) + '. - ' + org;
+    '. It works for one minute, until ' + formatClock(expiresAt, tz) + '. - ' + org;
 
   try {
     await sendSms(env, phone, message);
@@ -123,8 +138,10 @@ async function requestCode(request, env, body, corsHeaders) {
 
   return json({
     ok: true,
-    windowStart: windowStart.toISOString(),
-    windowEnd: windowEnd.toISOString(),
+    ticket,
+    expiresAt: expiresAt.toISOString(),
+    windowStart: new Date(now).toISOString(),
+    windowEnd: expiresAt.toISOString(),
     message
   }, 200, corsHeaders);
 }
@@ -213,98 +230,126 @@ async function sendSms(env, to, text) {
 
 /* --------------------------------------------------------------- verifying */
 
-// Returned only after a code checks out, so it never ships inside the page.
-const AREA = {
-  heading: 'Private area',
-  lines: [
-    'You are inside because a code for this slot was just checked and it is still inside its twenty-minute window.',
-    'This text comes from the Worker after /verify succeeds. The page itself ships without it, so viewing source gets you nothing.',
-    'When the countdown reaches zero the code stops working and the page locks itself again.'
-  ]
-};
-
-const verifyAttempts = new Map(); // phone -> { count, resetAt }
-
 async function verify(env, body, corsHeaders) {
   if (!env.OTP_SECRET) {
     return json({ ok: false, error: 'Verification is not set up: add an OTP_SECRET secret.' }, 500, corsHeaders);
   }
 
-  const phone = toE164(body && body.phone);
-  const slot = parseSlot(body && body.slotStart);
   const code = String((body && body.code) || '').trim();
   const tz = safeTimeZone(body && body.tz);
 
-  if (!phone) return json({ ok: false, error: 'That phone number does not look right.' }, 400, corsHeaders);
-  if (!slot) return json({ ok: false, error: 'That appointment time does not look right.' }, 400, corsHeaders);
   if (!/^\d{6}$/.test(code)) {
     return json({ ok: false, error: 'Enter the six-digit code from the text.' }, 400, corsHeaders);
   }
 
+  const claim = await readTicket(env.OTP_SECRET, String((body && body.ticket) || ''));
+  if (!claim) {
+    return json({ ok: false, error: 'That booking could not be read. Book the slot again.' }, 400, corsHeaders);
+  }
+
   const now = Date.now();
-  const guard = verifyAttempts.get(phone) || { count: 0, resetAt: now + 600000 };
+  const expiresAt = claim.i + CODE_TTL_MS;
+  const deadline = { expiresAt: new Date(expiresAt).toISOString() };
+
+  const guard = verifyAttempts.get(claim.p) || { count: 0, resetAt: now + 600000 };
   if (now > guard.resetAt) {
     guard.count = 0;
     guard.resetAt = now + 600000;
   }
-  if (guard.count >= 10) {
+  if (guard.count >= MAX_VERIFY_TRIES) {
     return json({ ok: false, error: 'Too many wrong tries for that number. Wait ten minutes.' }, 429, corsHeaders);
   }
 
-  const windowStart = new Date(slot.getTime() - WINDOW_MIN * 60000);
-  const windowEnd = new Date(slot.getTime() + WINDOW_MIN * 60000);
-  const windows = { windowStart: windowStart.toISOString(), windowEnd: windowEnd.toISOString() };
-
-  if (now < windowStart.getTime()) {
-    return json(Object.assign({
-      ok: false,
-      code: 'not_yet',
-      error: 'That code is not active yet. It starts at ' + formatTime(windowStart, tz) + '.'
-    }, windows), 409, corsHeaders);
-  }
-  if (now > windowEnd.getTime()) {
+  if (now > expiresAt) {
     return json(Object.assign({
       ok: false,
       code: 'expired',
-      error: 'That code expired at ' + formatTime(windowEnd, tz) + '.'
-    }, windows), 410, corsHeaders);
+      error: 'That code expired at ' + formatClock(new Date(expiresAt), tz) + '. Text yourself a new one.'
+    }, deadline), 410, corsHeaders);
   }
 
-  const expected = await hmacCode(env.OTP_SECRET, phone + '|' + slot.toISOString());
+  const expected = await hmacCode(env.OTP_SECRET, claimKey(claim.p, claim.s, claim.i));
   if (!timingSafeEqual(expected, code)) {
     guard.count += 1;
-    verifyAttempts.set(phone, guard);
+    verifyAttempts.set(claim.p, guard);
     return json({ ok: false, code: 'mismatch', error: 'That code does not match. Check the text again.' }, 401, corsHeaders);
   }
 
-  verifyAttempts.delete(phone);
-  return json(Object.assign({
-    ok: true,
-    expiresAt: windowEnd.toISOString(),
-    area: AREA
-  }, windows), 200, corsHeaders);
+  verifyAttempts.delete(claim.p);
+  return json(Object.assign({ ok: true, area: AREA }, deadline), 200, corsHeaders);
 }
 
 /* ----------------------------------------------------------------- helpers */
 
-function providerOf(env) {
-  return (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
+function claimKey(phone, slotIso, issuedAt) {
+  return phone + '|' + slotIso + '|' + issuedAt;
 }
 
-function publicSendHint(env) {
-  const provider = providerOf(env);
-  if (provider === 'twilio-verify' || provider === 'verify') {
-    return 'Verify only sends to numbers verified in the console during trial; check the service SID too.';
-  }
-  if (provider === 'textbee') {
-    return 'Check that the Android device is connected and the API key is right.';
-  }
-  return provider === 'twilio'
-    ? 'Twilio trial accounts reject custom message bodies (error 572006) and only send to verified numbers.'
-    : 'Check the Textbelt key and remaining quota.';
+async function makeCode(env, phone, slot, issuedAt) {
+  if (!env.OTP_SECRET) return randomCode();
+  return hmacCode(env.OTP_SECRET, claimKey(phone, slot.toISOString(), issuedAt));
 }
 
-/* ----------------------------------------------------------------- helpers */
+async function makeTicket(secret, claim) {
+  const payload = b64url(new TextEncoder().encode(JSON.stringify(claim)));
+  return payload + '.' + b64url(await hmacBytes(secret, payload));
+}
+
+async function readTicket(secret, ticket) {
+  const parts = String(ticket).split('.');
+  if (parts.length !== 2 || !parts[0] || !parts[1]) return null;
+
+  const expected = b64url(await hmacBytes(secret, parts[0]));
+  if (!timingSafeEqual(expected, parts[1])) return null;
+
+  try {
+    const claim = JSON.parse(new TextDecoder().decode(b64urlDecode(parts[0])));
+    if (!claim || typeof claim.p !== 'string' || typeof claim.s !== 'string' || typeof claim.i !== 'number') {
+      return null;
+    }
+    return claim;
+  } catch (err) {
+    return null;
+  }
+}
+
+async function hmacBytes(secret, data) {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    'raw', encoder.encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign']
+  );
+  return new Uint8Array(await crypto.subtle.sign('HMAC', key, encoder.encode(data)));
+}
+
+async function hmacCode(secret, data) {
+  const sig = await hmacBytes(secret, data);
+  const n = ((sig[0] << 24) | (sig[1] << 16) | (sig[2] << 8) | sig[3]) >>> 0;
+  return String(n % 1000000).padStart(6, '0');
+}
+
+function timingSafeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+function b64url(bytes) {
+  let s = '';
+  for (let i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]);
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function b64urlDecode(str) {
+  const pad = str.length % 4 ? '='.repeat(4 - (str.length % 4)) : '';
+  const s = atob(str.replace(/-/g, '+').replace(/_/g, '/') + pad);
+  const out = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i);
+  return out;
+}
 
 function json(payload, status, corsHeaders) {
   return new Response(JSON.stringify(payload), {
@@ -371,42 +416,31 @@ function safeTimeZone(raw) {
   }
 }
 
-function formatTime(date, tz) {
+function formatClock(date, tz) {
   return new Intl.DateTimeFormat('en-US', {
     timeZone: safeTimeZone(tz),
     hour: 'numeric',
     minute: '2-digit',
+    second: '2-digit',
     hour12: true
   }).format(date);
 }
 
-// Deterministic when OTP_SECRET is set: the same phone and slot always derive the
-// same code, so /verify can check it without storing anything. That makes the code
-// forgettable by design and it stops working once the slot window passes.
-async function makeCode(env, phone, slot) {
-  if (!env.OTP_SECRET) return randomCode();
-  return hmacCode(env.OTP_SECRET, phone + '|' + slot.toISOString());
+function providerOf(env) {
+  return (env.PROVIDER || (env.TEXTBELT_KEY ? 'textbelt' : 'twilio')).toLowerCase();
 }
 
-async function hmacCode(secret, data) {
-  const encoder = new TextEncoder();
-  const key = await crypto.subtle.importKey(
-    'raw',
-    encoder.encode(secret),
-    { name: 'HMAC', hash: 'SHA-256' },
-    false,
-    ['sign']
-  );
-  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, encoder.encode(data)));
-  const n = ((sig[0] << 24) | (sig[1] << 16) | (sig[2] << 8) | sig[3]) >>> 0;
-  return String(n % 1000000).padStart(6, '0');
-}
-
-function timingSafeEqual(a, b) {
-  if (a.length !== b.length) return false;
-  let diff = 0;
-  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return diff === 0;
+function publicSendHint(env) {
+  const provider = providerOf(env);
+  if (provider === 'twilio-verify' || provider === 'verify') {
+    return 'Verify only sends to numbers verified in the console during trial; check the service SID too.';
+  }
+  if (provider === 'textbee') {
+    return 'Check that the Android device is connected and the API key is right.';
+  }
+  return provider === 'twilio'
+    ? 'Twilio trial accounts reject custom message bodies (error 572006) and only send to verified numbers.'
+    : 'Check the Textbelt key and remaining quota.';
 }
 
 function randomCode() {

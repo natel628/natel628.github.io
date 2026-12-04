@@ -219,6 +219,9 @@ function timeLabel(date) {
 function slotLabel(hour) {
   return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(new Date(2020, 0, 1, hour, 0, 0));
 }
+function clockLabel(date) {
+  return new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', second: '2-digit' }).format(date);
+}
 function dayLabel(date) {
   return new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(date);
 }
@@ -315,7 +318,7 @@ function selectSlot(start) {
   var winStart = new Date(start.getTime() - WINDOW_MIN * 60000);
   var winEnd = new Date(start.getTime() + WINDOW_MIN * 60000);
   document.getElementById('bookSlot').textContent = dayLabel(start) + ' · ' + slotLabel(start.getHours()) + '–' + slotLabel(start.getHours() + 1);
-  showMsg(document.getElementById('bookMsg'), 'Your code will work ' + timeLabel(winStart) + '–' + timeLabel(winEnd) + '.', 'info');
+  showMsg(document.getElementById('bookMsg'), 'The code is good for one minute after it is texted.', 'info');
   render();
   show(bookPanel);
   document.getElementById('phone').focus();
@@ -383,8 +386,8 @@ document.getElementById('phoneForm').addEventListener('submit', function (e) {
       phone: phone,
       slotKey: state.selected.key,
       slotStart: state.selected.start.toISOString(),
-      windowStart: data.windowStart,
-      windowEnd: data.windowEnd
+      ticket: data.ticket,
+      expiresAt: data.expiresAt
     };
     saveJSON(sessionStorage, BOOKING_KEY, state.booking);
 
@@ -402,8 +405,8 @@ function showCodePanel(note) {
   var b = state.booking;
   var line = document.getElementById('codeSub');
   var windowText = '';
-  if (b && b.windowStart && b.windowEnd) {
-    windowText = ' Works ' + timeLabel(new Date(b.windowStart)) + '–' + timeLabel(new Date(b.windowEnd)) + '.';
+  if (b && b.expiresAt) {
+    windowText = ' It works until ' + clockLabel(new Date(b.expiresAt)) + '.';
   }
   var when = b ? dayLabel(new Date(b.slotStart)) + ' at ' + slotLabel(new Date(b.slotStart).getHours()) : '';
   line.textContent = (note || 'Enter the six-digit code from your text.') + (when ? ' Slot: ' + when + '.' : '') + windowText;
@@ -447,8 +450,7 @@ document.getElementById('codeForm').addEventListener('submit', function (e) {
   btn.textContent = 'Checking…';
 
   post('/verify', {
-    phone: state.booking.phone,
-    slotStart: state.booking.slotStart,
+    ticket: state.booking.ticket,
     tz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
     code: code
   }).then(function (data) {

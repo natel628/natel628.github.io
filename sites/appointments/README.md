@@ -1,9 +1,8 @@
 # Appointments
 
 A weekly appointment calendar with hourly slots from 10 AM to 5 PM. Picking a slot asks
-for a mobile number and texts a six-digit one-time code that is valid from ten minutes
-before the slot until ten minutes after it starts. There is no code entry or check-in
-step — the code arriving is the whole flow.
+for a mobile number and texts a six-digit one-time code that is good for **60 seconds**
+after it is sent. `index.html` just books; `gate.html` uses the code to unlock a page.
 
 - `index.html` — the page. Vanilla HTML/CSS/JS, no build step, works on GitHub Pages.
 - `worker/` — optional Cloudflare Worker that actually sends the SMS, so no Twilio
@@ -97,11 +96,13 @@ as `index.html` and shares its booked-slots store.
 
 The gate is enforced by the Worker, not the page:
 
-- `POST /verify` takes `{ phone, slotStart, code }`, checks the clock against the slot's
-  ±10 minute window, and only then returns `area` — the text of the private section. That
-  text is not in `gate.html`, so viewing source only ever shows the lock screen.
-- Codes are derived with HMAC-SHA256 over `OTP_SECRET` + phone + slot, so a booking always
-  produces the same code and `/verify` can check it without a database.
+- `POST /verify` takes `{ ticket, code }`, checks the signed issue time is under 60 seconds
+  old, and only then returns `area` — the text of the private section. That text is not in
+  `gate.html`, so viewing source only ever shows the lock screen.
+- `/request-code` returns a `ticket`: base64 payload `{ phone, slot, issuedAt }` plus an
+  HMAC-SHA256 signature from `OTP_SECRET`. The page cannot edit its own deadline, and the
+  worker needs no storage. The code itself is `HMAC(OTP_SECRET, phone|slot|issuedAt)`
+  reduced to six digits, so it is bound to that phone and that send.
 - Ten wrong tries per number per ten minutes, and the page locks itself when the countdown
   hits zero.
 
