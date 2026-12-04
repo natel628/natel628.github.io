@@ -13,11 +13,15 @@
  * namespace is needed.
  *
  * Secrets (wrangler secret put ...)
- *   TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN, TWILIO_FROM   (E.164 sender)
- *   TEXTBELT_KEY                                         (optional, free tier)
+ *   TWILIO_ACCOUNT_SID, TWILIO_AUTH_TOKEN       (twilio / twilio-verify)
+ *   TWILIO_FROM                                 (twilio, E.164 sender)
+ *   TWILIO_VERIFY_SERVICE_SID                   (twilio-verify, starts with VA)
+ *   TEXTBEE_API_KEY, TEXTBEE_DEVICE_ID          (textbee; device id is optional)
+ *   TEXTBELT_KEY                                (textbelt)
  *
  * Variables (wrangler.toml [vars])
- *   ORG_NAME, ALLOWED_ORIGINS (comma separated), PROVIDER ("twilio" | "textbelt")
+ *   ORG_NAME, ALLOWED_ORIGINS (comma separated),
+ *   PROVIDER ("twilio" | "twilio-verify" | "textbee" | "textbelt")
  */
 
 const JSON_HEADERS = {
@@ -145,6 +149,25 @@ async function sendSms(env, to, text) {
     return;
   }
 
+  if (provider === 'textbee') {
+    const key = env.TEXTBEE_API_KEY;
+    if (!key) {
+      throw new Error('Textbee is not configured: set TEXTBEE_API_KEY.');
+    }
+    const payload = { recipients: [to], message: text };
+    if (env.TEXTBEE_DEVICE_ID) payload.deviceId = env.TEXTBEE_DEVICE_ID;
+    const res = await fetch('https://api.textbee.dev/api/v1/gateway/send-sms', {
+      method: 'POST',
+      headers: { 'x-api-key': key, 'content-type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if (!res.ok) {
+      const detail = await res.text().catch(() => '');
+      throw new Error('Textbee HTTP ' + res.status + ': ' + detail.slice(0, 300));
+    }
+    return;
+  }
+
   if (provider === 'textbelt') {
     const form = new URLSearchParams({
       phone: to,
@@ -191,6 +214,9 @@ function publicSendHint(env) {
   const provider = providerOf(env);
   if (provider === 'twilio-verify' || provider === 'verify') {
     return 'Verify only sends to numbers verified in the console during trial; check the service SID too.';
+  }
+  if (provider === 'textbee') {
+    return 'Check that the Android device is connected and the API key is right.';
   }
   return provider === 'twilio'
     ? 'Twilio trial accounts reject custom message bodies (error 572006) and only send to verified numbers.'

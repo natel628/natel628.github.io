@@ -65,6 +65,22 @@ Trade-offs: the message text is Twilio's ("SAMPLE TEST: your verification code i
 running around the appointment slot. Upgrading the account is the only way to send the
 custom body.
 
+### Textbee (free, sends through your own Android phone)
+
+Textbee turns an Android phone into an SMS gateway: your Worker posts the message, the
+phone sends it from its own SIM. No account tier, no 10DLC, and the body is ours.
+
+1. Create an account at textbee.dev, verify the email, install the APK (not on Play)
+   and connect the phone (Connect this phone → Sign in with textbee → approve the code
+   in the dashboard).
+2. Dashboard → API Keys → Generate API Key.
+3. `npx wrangler secret put TEXTBEE_API_KEY`, set `PROVIDER = "textbee"`, deploy.
+   `TEXTBEE_DEVICE_ID` is optional and picks the phone when you have more than one.
+
+Limits: the phone must be online with signal, and the message goes out on that SIM's
+plan. The sender is the phone's own number, so texting that same phone may not arrive —
+test with a second handset if you can.
+
 ### Free-ish alternative: Textbelt
 
 Textbelt's public key claims one free text per day, but it currently refuses US numbers
