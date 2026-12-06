@@ -6,55 +6,93 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Concerts
 X-WR-CALDESC:Upcoming concerts and music.
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8sDP4A-3Crd5@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T133000
-DTEND:20261205T160000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZeP7@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T133000
-DTEND:20261205T160000
+UID:tm-Z7r9jZ1AAZe0S@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
 SUMMARY:The Wizard of Oz - Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZeP7\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZe0S\\n\\nRefreshed daily from 
  live listings.
 LOCATION:5th Avenue Theatre\, Seattle
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZeP7
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZe0S
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afuerf@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T133000
-DTEND:20261205T160000
-SUMMARY:New York Holiday Swing with Svetlana & The New York Collective
+UID:tm-Z7r9jZ1A7P_oJ@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
+SUMMARY:CATS: The Jellicle Ball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P_oJ\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Broadhurst Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P_oJ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1AfaJqf@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
+SUMMARY:The World Famous Harlem Gospel Choir
 DESCRIPTION:We do not offer any refunds\, exchanges\, or transfers on any 
  ticket purchases. All sales are final. We do not have any liability or in
  fluence on tickets purchased through a ticket reselling or 3rd party site
  . Official ticket purchases are run through TicketWeb.com only.\\n\\nhttp
- s://www.ticketweb.com/event/new-york-holiday-swing-with-blue-note-jazz-cl
- ub-tickets/14342794\\n\\nRefreshed daily from live listings.
+ s://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz
+ -club-tickets/14266754\\n\\nRefreshed daily from live listings.
 LOCATION:Blue Note Jazz Club\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/new-york-holiday-swing-with-blue-note-
- jazz-club-tickets/14342794
+URL:https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-no
+ te-jazz-club-tickets/14266754
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHtCT@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T134500
-DTEND:20261205T161500
+UID:tm-Z7r9jZ1AAZdvY@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
+SUMMARY:The Night Shift Before Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZdvY\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Alley Theatre-Neuhaus Stage\, Houston
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZdvY
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1AfJ3oS@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
+SUMMARY:Brains On! LIVE: Your Brain is Magic! (Late)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/brains-on-live-your-brain-space-tickets/149
+ 92473\\n\\nRefreshed daily from live listings.
+LOCATION:SPACE\, Evanston
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/brains-on-live-your-brain-space-ticket
+ s/14992473
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZP0A@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Greenville Symphony Orchestra - Holiday at Peace
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZP0A\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Peace Center\, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZP0A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzfObxQCASIYxk@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -66,874 +104,304 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_d@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Elf the Musical
+UID:tm-LvZ18QlHzoCm1vsFts8sd@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_d\\n\\nRefreshed daily from 
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_4Se77xE@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Bobby Stone Film Series: Meet Me in St. Louis
+DESCRIPTION:No refunds or exchanges. Event date & time subject to change T
+ ickets subject to cancellation if suspected of scalping or violating tick
+ et limits for all events For the safety & security of all patrons\, all p
+ ersons & items entering the Tivoli Theatre\, Memorial Auditorium and Walk
+ er Theatre are subjec\\n\\nhttps://www.ticketmaster.com/bobby-stone-film-
+ series-meet-me-chattanooga-tennessee-12-06-2026/event/1B00655CC21048A7\\n
+ \\nRefreshed daily from live listings.
+LOCATION:The Walker Theatre\, Chattanooga
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/bobby-stone-film-series-meet-me-chattanoo
+ ga-tennessee-12-06-2026/event/1B00655CC21048A7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7-s7b@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Yo Yo Ma w/ Emanuel Ax
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-s7b\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Barter Theatre\, Abingdon
+LOCATION:Marian Anderson Hall - Kimmel Center\, Philadelphia
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_d
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-s7b
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46ux@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Holidays at The Rock Skating Rink
+UID:tm-Z7r9jZ1A70KFO@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Love Actually in Concert
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv3jN@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:What a Glorious Feeling
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv3jN\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70KFO\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Galleria Theatre\, Denver
+LOCATION:Emerson Colonial Theatre\, Boston
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3jN
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70KFO
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70kaZ@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Buena Vista Social Club
+UID:tm-Z7r9jZ1A7PYPS@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Maybe Happy Ending
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70kaZ\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PYPS\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Gerald Schoenfeld Theatre\, New York
+LOCATION:Belasco Theatre - NY\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70kaZ
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PYPS
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70xZP@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Jamie Allan
+UID:tm-Z7r9jZ1AAA6-8@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Saint Peters Peacocks Mens Basketball vs. Sacred Heart Pioneers Me
+ ns Basketball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70xZP\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAA6-8\\n\\nRefreshed daily from 
  live listings.
-LOCATION:New World Stages - Stage 5\, New York
+LOCATION:Yanitelli Center\, Jersey City
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xZP
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA6-8
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Jobx@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:The Heart
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Jobx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Laura Pels Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Jobx
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P_o0@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:CATS: The Jellicle Ball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P_o0\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Broadhurst Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P_o0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAA8qA@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAA8q3@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:The Magi
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAA8qA\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAA8q3\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Capital Repertory Theatre\, Albany
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA8qA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA8q3
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAZqe@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAAPZY@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:TDAC: The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAPZY\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Performing Arts Center at Kent State Tuscarawas\, New Philadelphi
+ a
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAPZY
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAZqA@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:Operation Mincemeat: A New Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAZqe\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAZqA\\n\\nRefreshed daily from 
  live listings.
 LOCATION:John Golden Theatre\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZqe
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZqA
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAf3o@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Panthers Skating Academy Annual Holiday Show: Phoenix Rising: Fire
-  on Ice
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAf3o\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Amerant Bank Arena\, Sunrise
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAf3o
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZekA@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAZek7@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:Canton Ballet w/ The Nutcracker
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZekA\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZek7\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Canton Palace Theater\, Canton
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZekA
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZek7
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZfak@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAZfa6@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:2:22 - A Ghost Story
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZfak\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZfa6\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Lucille Lortel Theatre\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZfak
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZfa6
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv0ep@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Here There Are Blueberries
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv0ep\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barrymore Theatre-NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv0ep
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvP-f@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Schmigadoon!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvP-f\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Nederlander Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvP-f
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvaJk@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAvaJ6@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:The Twelve Dates Of Christmas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvaJk\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvaJ6\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Rosenthal Shelterhouse Theatre\, Cincinnati
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvaJk
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvaJ6
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvok_@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-Z7r9jZ1AAve7Y@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Naples Ballet w/ The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAve7Y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Artis-Naples\, Naples
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAve7Y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvoFZ@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:The Visitors
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvok_\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvoFZ\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Irene Diamond Stage at Signature Theatre\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvok_
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvoFZ
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvy4S@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Downstate
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvy4S\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Booth Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvy4S
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-k7vGF_8MYbU0U@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Trance\, Bro! Winter Festival (21+)
-DESCRIPTION:THIS EVENT IS 21+ Doors: 2:00pm Lineup: Bryan Kearney\, John O
- 'Callaghan\, Sander Van Doorn (producer set)\, Solarstone\, Billy Gillies
- \, Adam Scott\, TCos VIP ticket includes ticket includes: -Access to priv
- ate VIP bathrooms -Access to mezzanine VIP bar -Collectible laminated VIP
-  badge and lanyard -Dedic\\n\\nhttps://www.ticketmaster.com/trance-bro-wi
- nter-festival-21-brooklyn-new-york-12-05-2026/event/0000650DF0636936\\n\\
- nRefreshed daily from live listings.
-LOCATION:Warsaw\, Brooklyn
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/trance-bro-winter-festival-21-brooklyn-ne
- w-york-12-05-2026/event/0000650DF0636936
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1AfFAZf@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
+UID:tm-rZ7HnEZ1AfFAZ7@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
 SUMMARY:The Polar Express
 DESCRIPTION:1. If you want to sit together with another family\, you must 
  buy your tickets together. 2. We will make our best effort to seat you in
   the car class you chose\, but\, it is first come first served. 3. There 
  are no group discounts 4. Ticket fees are non-refundable under any circum
  stance. 5. Lapsitter t\\n\\nhttps://www.ticketweb.com/event/the-polar-exp
- ress-delaware-river-railroad-excursions-polar-tickets/14205014\\n\\nRefre
+ ress-delaware-river-railroad-excursions-polar-tickets/14205004\\n\\nRefre
  shed daily from live listings.
 LOCATION:Delaware River Railroad Excursions (Polar Express Train Ride)\, P
  hillipsburg
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/the-polar-express-delaware-river-railr
- oad-excursions-polar-tickets/14205014
+ oad-excursions-polar-tickets/14205004
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHt2Z@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T141500
-DTEND:20261205T164500
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+UID:tm-Z7r9jZ1A70w4S@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Dallas Symphony Orchestra Presents Disney's The Muppet Christmas C
+ arol in Concert Live to Film
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8sDP4A-3CrdG@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T143000
-DTEND:20261205T170000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Pbpe@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T143000
-DTEND:20261205T170000
-SUMMARY:Happy Holidays with the Lynchburg Symphony Orchestra
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Pbpe\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70w4S\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Academy Center of the Arts\, Lynchburg
+LOCATION:Morton Meyerson Symphony Center\, Dallas
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pbpe
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70w4S
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAApre@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T143000
-DTEND:20261205T170000
+UID:tm-Z7r9jZ1A7JfJA@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:A Christmas Carol - A Live Radio Play
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7JfJA\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Empire Arts Center\, Grand Forks
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7JfJA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHH9qE9uDxDAnzM@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T143000
+DTEND:20261206T170000
+SUMMARY:The Christmas Carnival at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
+ useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
+ ings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
+ ise-museum-tickets-7PQG9Y?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7VP0@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T143000
+DTEND:20261206T170000
+SUMMARY:Sarasota Orchestra
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7VP0\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Van Wezel Performing Arts Hall\, Sarasota
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7VP0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAApr7@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T143000
+DTEND:20261206T170000
 SUMMARY:The Hope Theory
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAApre\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAApr7\\n\\nRefreshed daily from 
  live listings.
 LOCATION:New York City Center\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAApre
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAApr7
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46uN@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T150000
-DTEND:20261205T173000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
+UID:tm-vvG1FZ_C6oMXym@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T143000
+DTEND:20261206T170000
+SUMMARY:Straight No Chaser: Making Spirits Bright Tour
+DESCRIPTION:All patrons regardless of age require a ticket. Hershey Theatr
+ e is a historic venue. There are no elevators to the Loge and Balcony sec
+ tions. Artist(s) subject to change. Due to security enhancements\, please
+  arrive at least 45-60 minutes prior to event time. Please only bring ess
+ ential items with yo\\n\\nhttps://www.ticketmaster.com/straight-no-chaser
+ -making-spirits-bright-hershey-pennsylvania-12-06-2026/event/020064E1D1DF
+ EE6E\\n\\nRefreshed daily from live listings.
+LOCATION:Hershey Theatre\, Hershey
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-17GZv0G6C6P8kVc@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T150000
-DTEND:20261205T173000
-SUMMARY:Jimmy Sturr Presents the Magic of Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/jimmy-sturr-presents-the-magic-of-middletown-n
- ew-york-12-05-2026/event/300064E1E5406D2D\\n\\nRefreshed daily from live 
- listings.
-LOCATION:The Paramount Theatre (Middletown\, NY)\, Middletown
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/jimmy-sturr-presents-the-magic-of-middlet
- own-new-york-12-05-2026/event/300064E1E5406D2D
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70tud@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T150000
-DTEND:20261205T173000
-SUMMARY:Straight No Chaser
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70tud\\n\\nRefreshed daily from 
- live listings.
-LOCATION:State Theatre- Easton\, Easton
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70tud
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7Nop@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T150000
-DTEND:20261205T173000
-SUMMARY:Soulection
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7Nop\\n\\nRefreshed daily from 
- live listings.
-LOCATION:ZeyZey Miami\, Miami
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Nop
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHt2v@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T151500
-DTEND:20261205T174500
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8sDP4A-3Crdu@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T153000
-DTEND:20261205T180000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHt2e@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T154500
-DTEND:20261205T181500
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46u0@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T160000
-DTEND:20261205T183000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHt2d@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T161500
-DTEND:20261205T184500
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8sDP4A-3CrdC@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T163000
-DTEND:20261205T190000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1HZbcnWOS9-@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T163000
-DTEND:20261205T190000
-SUMMARY:The Music of The Lord of The Rings\, The Hobbit & The Rings of Pow
- er
-DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
- nt. You don't need to do a thing. We'll issue a refund to the [original m
- ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
- 869009) used at time of purchase\, as soon as funds are received from the
-  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/the-music-of-the-
- lord-of-tacoma-washington-12-05-2026/event/0F0062DABD8335E1\\n\\nRefreshe
- d daily from live listings.
-LOCATION:Rialto Theater\, Tacoma
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-music-of-the-lord-of-tacoma-washingto
- n-12-05-2026/event/0F0062DABD8335E1
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzf3LA9EvNHt27@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T164500
-DTEND:20261205T191500
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46uP@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T170000
-DTEND:20261205T193000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_ae-L_oS@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T170000
-DTEND:20261205T193000
-SUMMARY:Decibel - Metal & Beer Festival: Day 2 Pass (12-05)
-DESCRIPTION:AGE RESTRICTIONS: 21+ WELCOME WITH VALID ID ONLY. NO EXCEPTION
- S FOR ANYONE UNDER THE AGE OF 21. This is a Single Day Pass for 12-05 onl
- y. Standard tickets are available or Metal with Beer Package. Once purcha
- sed you will not have the option to add the Beer Package later if not pur
- chased with your ti\\n\\nhttps://www.ticketmaster.com/decibel-metal-beer-
- festival-day-2-denver-colorado-12-05-2026/event/1E006490A17D9473\\n\\nRef
- reshed daily from live listings.
-LOCATION:Fillmore Auditorium (Denver)\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/decibel-metal-beer-festival-day-2-denver-
- colorado-12-05-2026/event/1E006490A17D9473
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAojx@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T170000
-DTEND:20261205T193000
-SUMMARY:Grapevine Groove - Ages 21+
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAojx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Nectar Lounge\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAojx
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afk_ff@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T173000
-DTEND:20261205T200000
-SUMMARY:25th Anniversary of musicforthemorningafter Pete Yorn solo acousti
- c
-DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/25th-anniversary-of-musicforthemor
- ningafter-pete-chop-suey-tickets/14199514\\n\\nRefreshed daily from live 
- listings.
-LOCATION:Chop Suey\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/25th-anniversary-of-musicforthemorning
- after-pete-chop-suey-tickets/14199514
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAFC8@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T180000
-DTEND:20261205T203000
-SUMMARY:A Christmas Evening with Natalie Grant
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAFC8\\n\\nRefreshed daily from 
- live listings.
-LOCATION:J.E. Broyhill Civic Center\, Lenoir
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAFC8
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAeb-N@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T180000
-DTEND:20261205T203000
-SUMMARY:Koe Wetzel and Parker McCollum: Naughty or Nice Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAeb-N\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Round Rock Amp\, Round Rock
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeb-N
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46uJ@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T180000
-DTEND:20261205T203000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_fkipto_@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T180000
-DTEND:20261205T203000
-SUMMARY:Colorado Hardcore Toy Drive Feat. All Out War
-DESCRIPTION:Doors: 6PM Show: 6:30PM This show is: ALL AGES All acts subjec
- t to change without notice\\n\\nhttps://www.ticketmaster.com/colorado-har
- dcore-toy-drive-feat-all-denver-colorado-12-05-2026/event/1E006541AC5A945
- 9\\n\\nRefreshed daily from live listings.
-LOCATION:Marquis\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/colorado-hardcore-toy-drive-feat-all-denv
- er-colorado-12-05-2026/event/1E006541AC5A9459
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P4G7@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Diva Royale Drag Queen Show (18+ Event)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P4G7\\n\\nRefreshed daily from 
- live listings.
-LOCATION:The Scorpio\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P4G7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_2T_Yqom@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Pentatonix: Christmas in the City Tour 
-DESCRIPTION:* Age Limit: Everyone requires a ticket\, regardless of age. *
-  Clear Bag Policy Applies * Ticketmaster seating charts reflect the gener
- al layout for the venue at this time. For some events\, the layout and sp
- ecific seat locations may vary without notice. * All tickets must be deli
- vered by Ticketmaster\\n\\nhttps://www.ticketmaster.com/pentatonix-christ
- mas-in-the-city-tour-columbia-south-carolina-12-05-2026/event/2D0064FFD9C
- 1D46E\\n\\nRefreshed daily from live listings.
-LOCATION:Colonial Life Arena\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-col
- umbia-south-carolina-12-05-2026/event/2D0064FFD9C1D46E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAeaJv@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Wild Rumours: A Fleetwood Mac Experience - Ages 21+
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAeaJv\\n\\nRefreshed daily from 
- live listings.
-LOCATION:The Showbox\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeaJv
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1HZ_2KdMu_r@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Tape B
-DESCRIPTION:This event offers standing-room-only access. All support acts 
- are subject to change without notice. Please ensure your ticket is pulled
-  up on your phone before arriving to the ticket scanning pedestal for an 
- easy scanning experience. All pedestals are self-scan. There are no re fu
- nds or exchanges. T\\n\\nhttps://www.ticketmaster.com/tape-b-seattle-wash
- ington-12-05-2026/event/0F0064F4C3DCD65E\\n\\nRefreshed daily from live l
- istings.
-LOCATION:WAMU Theater\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tape-b-seattle-washington-12-05-2026/even
- t/0F0064F4C3DCD65E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7J74-@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:New Constellations w/ Vox Rea
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7J74-\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Neumos\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J74-
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PKAe@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Whitechapel w/ Netherwalker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PKAe\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Showbox SODO\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PKAe
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvw0V@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T190000
-DTEND:20261205T213000
-SUMMARY:Unwrapped - An Acoustic Holiday
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvw0V\\n\\nRefreshed daily from 
- live listings.
-LOCATION:accesso ShoWare Center\, Kent
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvw0V
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_f5c9zyc@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T193000
-DTEND:20261205T220000
-SUMMARY:Braden Rumfelt
-DESCRIPTION:The venue reserves the right to implement security procedures 
- designed to protect the experience for all of our guests. ALL AGES SHOW. 
- Tickets cannot be presented as a screenshot\, as new ticket security meas
- ures are in place. Saving your ticket to your phone wallet [Apple Wallet 
- or Google Pay] will \\n\\nhttps://www.ticketmaster.com/braden-rumfelt-che
- rokee-north-carolina-12-05-2026/event/2D006542ED5F8E6D\\n\\nRefreshed dai
- ly from live listings.
-LOCATION:Harrah's Cherokee Resort Event Center\, Cherokee
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/braden-rumfelt-cherokee-north-carolina-12
- -05-2026/event/2D006542ED5F8E6D
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_e@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T193000
-DTEND:20261205T220000
-SUMMARY:Elf the Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_e\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_e
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70A8y@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T193000
-DTEND:20261205T220000
-SUMMARY:Colorado Symphony Orchestra presents A Classical Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70A8y\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Boettcher Hall\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70A8y
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PVOK@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T193000
-DTEND:20261205T220000
-SUMMARY:Magoo (16 and Over)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PVOK\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Ogden Theatre\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PVOK
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Jo_-@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T200000
-DTEND:20261205T223000
-SUMMARY:Southern Culture On the Skids
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Jo_-\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Radio Room\, Greenville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Jo_-
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_owkPI4A@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T200000
-DTEND:20261205T223000
-SUMMARY:DALVIN LA MELODIA - USA TOUR 2026
-DESCRIPTION:BAG POLICY: Any non-clear bag larger than 4.5" x 6.5" is not p
- ermitted. Parking is included in the ticket price. All purchase transacti
- ons will be cashless. Purchases can be made with a debit card or credit c
- ard\; matching ID required. Concessions will be available. All dates\, ac
- ts\, & ticket prices s\\n\\nhttps://www.ticketmaster.com/dalvin-la-melodi
- a-usa-tour-2026-charlotte-north-carolina-12-05-2026/event/2D00651C8696854
- 5\\n\\nRefreshed daily from live listings.
-LOCATION:Ovens Auditorium\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/dalvin-la-melodia-usa-tour-2026-charlotte
- -north-carolina-12-05-2026/event/2D00651C86968545
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_Kxryiki@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T200000
-DTEND:20261205T223000
-SUMMARY:Dailey & Vincent: Candy Canes & Coal Christmas Tour
-DESCRIPTION:Please note that balcony-level seating is accessible only by s
- tairs\; there is no elevator access to the balcony level. We reserve the 
- right to revoke tickets sold through brokers or unauthorized third partie
- s. If your ticket is revoked\, you will not be admitted and will not rece
- ive a refund. Event d\\n\\nhttps://www.ticketmaster.com/dailey-vincent-ca
- ndy-canes-coal-christmas-knoxville-tennessee-12-05-2026/event/1B0065389EE
- 6C1AC\\n\\nRefreshed daily from live listings.
-LOCATION:Bijou Theatre\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/dailey-vincent-candy-canes-coal-christmas
- -knoxville-tennessee-12-05-2026/event/1B0065389EE6C1AC
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_f5ZTy4P@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T203000
-DTEND:20261205T230000
-SUMMARY:Patrick Davis Toys 4 Tots
-DESCRIPTION:VIP M&G at 6:30 / Doors @ 7:30 Bag Policy: -Clear bag that doe
- s not exceed 12"x6"x12" -One gallon clear plastic bag -Small clutch bags 
- with a max size of 4.5"x6.5" -Fanny packs must be clear You must have a v
- alid physical ID to consume alcohol at The Senate. The Senate is now a ca
- shless venue\\n\\nhttps://www.ticketmaster.com/patrick-davis-toys-4-tots-
- columbia-south-carolina-12-05-2026/event/2D006542C0FF9565\\n\\nRefreshed 
- daily from live listings.
-LOCATION:The Senate\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/patrick-davis-toys-4-tots-columbia-south-
- carolina-12-05-2026/event/2D006542C0FF9565
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afu3bf@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T210000
-DTEND:20261205T233000
-SUMMARY:THE RESISTANCE - RISE OF THE SHADOWCELL TOUR
-DESCRIPTION:This event is 18 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 18 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/the-resistance-rise-the-808-ticket
- s/14352614\\n\\nRefreshed daily from live listings.
-LOCATION:The 808\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/the-resistance-rise-the-808-tickets/14
- 352614
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAFCF@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T220000
-DTEND:20261206T003000
-SUMMARY:Manic Focus - Ages 21+
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAFCF\\n\\nRefreshed daily from 
- live listings.
-LOCATION:The Rabbit Hole\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAFCF
+URL:https://www.ticketmaster.com/straight-no-chaser-making-spirits-bright-
+ hershey-pennsylvania-12-06-2026/event/020064E1D1DFEE6E
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_7@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
+DTSTAMP:20261206T154838Z
 DTSTART:20261206T150000
 DTEND:20261206T173000
 SUMMARY:Elf the Musical
@@ -943,5 +411,509 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Barter Theatre\, Abingdon
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzfObxQCASIYx6@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T150000
+DTEND:20261206T173000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzoCm1vsFts8s7@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T150000
+DTEND:20261206T173000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70kFt@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T150000
+DTEND:20261206T173000
+SUMMARY:Buena Vista Social Club
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70kFt\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Gerald Schoenfeld Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70kFt
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J31b@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T150000
+DTEND:20261206T173000
+SUMMARY:The Irish Tenors: A Family Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J31b\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Plymouth Memorial Hall\, Plymouth
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J31b
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Job0@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T150000
+DTEND:20261206T173000
+SUMMARY:The Heart
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Job0\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Laura Pels Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Job0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7e_V@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T160000
+DTEND:20261206T183000
+SUMMARY:Winter Jam
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7e_V\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Amos Southend\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7e_V
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzfObxQCASIYxF@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T160000
+DTEND:20261206T183000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzoCm1vsFts8sA@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T160000
+DTEND:20261206T183000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46um@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T160000
+DTEND:20261206T183000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZblSE2f72@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T163000
+DTEND:20261206T190000
+SUMMARY:The Music of The Lord of The Rings\, The Hobbit & The Rings of Pow
+ er
+DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
+ nt. You don't need to do a thing. We'll issue a refund to the [original m
+ ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
+ 869009) used at time of purchase\, as soon as funds are received from the
+  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/the-music-of-the-
+ lord-of-tacoma-washington-12-06-2026/event/0F0062BCE73D410F\\n\\nRefreshe
+ d daily from live listings.
+LOCATION:Rialto Theater\, Tacoma
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-music-of-the-lord-of-tacoma-washingto
+ n-12-06-2026/event/0F0062BCE73D410F
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46uR@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T170000
+DTEND:20261206T193000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1Af84Cf@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T173000
+DTEND:20261206T200000
+SUMMARY:summercoat\, Veradas\, Long Dark Moon\, Bøsque
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ .\\n\\nhttps://www.ticketweb.com/event/summercoat-veradas-long-dark-moon-
+ chop-suey-tickets/14415394\\n\\nRefreshed daily from live listings.
+LOCATION:Chop Suey\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/summercoat-veradas-long-dark-moon-chop
+ -suey-tickets/14415394
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_2TZnJD_@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T180000
+DTEND:20261206T203000
+SUMMARY:Pentatonix: Christmas in the City Tour 
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-greenvil
+ le-south-carolina-12-06-2026/event/2D0064FFC0AA6ED9\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:Bon Secours Wellness Arena \, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-gre
+ enville-south-carolina-12-06-2026/event/2D0064FFC0AA6ED9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46uY@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T180000
+DTEND:20261206T203000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1A4ZSCK@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T180000
+DTEND:20261206T203000
+SUMMARY:KEXP Presents! Sera Cahoone w/ Chris Pureka (Night Two)
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ . This ticket is for admission to a live music venue. It provides the hol
+ der to observe a mus\\n\\nhttps://www.ticketweb.com/event/kexp-presents-s
+ era-cahoone-w-tractor-tickets/15033393\\n\\nRefreshed daily from live lis
+ tings.
+LOCATION:Tractor\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/kexp-presents-sera-cahoone-w-tractor-t
+ ickets/15033393
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_fEirUET@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T183000
+DTEND:20261206T210000
+SUMMARY:Gad Elbaz: Live in Concert
+DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
+  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
+ . Note: the Carolina Theatre has the original\, historic stairs in the ba
+ lcony. Please take that into consideration when buying balcony tickets. C
+ ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/gad-elbaz-live-in-
+ concert-charlotte-north-carolina-12-06-2026/event/2D006549EC7B69FF\\n\\nR
+ efreshed daily from live listings.
+LOCATION:The Carolina\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/gad-elbaz-live-in-concert-charlotte-north
+ -carolina-12-06-2026/event/2D006549EC7B69FF
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1Afk3qV@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T183000
+DTEND:20261206T210000
+SUMMARY:Babe Haven\, Spaced\, Scarlet Demore\, Echos\, Summer Hoop
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-t
+ ake-it-live-tickets/14192774\\n\\nRefreshed daily from live listings.
+LOCATION:Come and Take It Live\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-
+ and-take-it-live-tickets/14192774
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAv3b9@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T183000
+DTEND:20261206T210000
+SUMMARY:What a Glorious Feeling
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv3b9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Galleria Theatre\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3b9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZMfp@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:The Queers
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZMfp\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Radio Room\, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZMfp
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_pMk5mPH@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:Lowlight: Masq Intern Showcase
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/lowlight-masq-intern-showcase-atlanta-georgia-
+ 12-06-2026/event/0E00656DC62EE97C\\n\\nRefreshed daily from live listings
+ .
+LOCATION:The Masquerade  - Altar\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/lowlight-masq-intern-showcase-atlanta-geo
+ rgia-12-06-2026/event/0E00656DC62EE97C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_8wOithS@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:YOSHI
+DESCRIPTION:The price you see is the price you pay! All fees are included 
+ in the price you see on Ticketmaster (excluding taxes). All sales are fin
+ al/non-refundable for this event. For ADA Accommodations\, email info@riv
+ alentertainment.com. For parking information and an FAQ\, visit us at cen
+ terstage-atlanta.com.\\n\\nhttps://www.ticketmaster.com/yoshi-atlanta-geo
+ rgia-12-06-2026/event/0E00650CA0B296F3\\n\\nRefreshed daily from live lis
+ tings.
+LOCATION:Vinyl\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/yoshi-atlanta-georgia-12-06-2026/event/0E
+ 00650CA0B296F3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZ44x@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:Dale Elliott Jr
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ44x\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cap City Comedy Club\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ44x
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46us@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAA38@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:Your Arms Are My Cocoon
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAA38\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Paper Tiger\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAA38
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1AfZg1f@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T190000
+DTEND:20261206T213000
+SUMMARY:SALSA & BACHATA SUNDAYS
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ .\\n\\nhttps://www.ticketweb.com/event/salsa-bachata-sundays-la-rumba-tic
+ kets/14035294\\n\\nRefreshed daily from live listings.
+LOCATION:La Rumba\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/salsa-bachata-sundays-la-rumba-tickets
+ /14035294
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_ahAaZUz@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T193000
+DTEND:20261206T220000
+SUMMARY:Jim Brickman: A Christmas Celebration
+DESCRIPTION:Please note that balcony-level seating is accessible only by s
+ tairs\; there is no elevator access to the balcony level. We reserve the 
+ right to revoke tickets sold through brokers or unauthorized third partie
+ s. If your ticket is revoked\, you will not be admitted and will not rece
+ ive a refund. Event d\\n\\nhttps://www.ticketmaster.com/jim-brickman-a-ch
+ ristmas-celebration-knoxville-tennessee-12-06-2026/event/1B006496C5240DB8
+ \\n\\nRefreshed daily from live listings.
+LOCATION:Bijou Theatre\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/jim-brickman-a-christmas-celebration-knox
+ ville-tennessee-12-06-2026/event/1B006496C5240DB8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe9a0@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T193000
+DTEND:20261206T220000
+SUMMARY:Echos w/ Summer Hoop
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe9a0\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:3TEN ACL Live\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe9a0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe8pZ@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T193000
+DTEND:20261206T220000
+SUMMARY:Jamie Wolf
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe8pZ\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cap City Comedy Club\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8pZ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_1QLq0mS@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T200000
+DTEND:20261206T223000
+SUMMARY:Shakey Graves
+DESCRIPTION:The Fillmore Is A General Admission Standing Room Only Venue U
+ nless Otherwise Noted. All Ages Welcome Doors: 7:00PM Show: 8:00PM Ticket
+  prices will increase the day of the show. All dates\, acts\, and ticket 
+ prices subject to change without notice. All tickets are subject to appli
+ cable service fees vi\\n\\nhttps://www.ticketmaster.com/shakey-graves-cha
+ rlotte-north-carolina-12-06-2026/event/2D0064A69F764BB3\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:The Fillmore Charlotte\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/shakey-graves-charlotte-north-carolina-12
+ -06-2026/event/2D0064A69F764BB3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_4hCpAJN@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T200000
+DTEND:20261206T223000
+SUMMARY:Jordi
+DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
+ nt. You don't need to do a thing. We'll issue a refund to the [original m
+ ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
+ 869009) used at time of purchase\, as soon as funds are received from the
+  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/jordi-charlotte-n
+ orth-carolina-12-06-2026/event/2D006556CE5859A3\\n\\nRefreshed daily from
+  live listings.
+LOCATION:The Underground\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/jordi-charlotte-north-carolina-12-06-2026
+ /event/2D006556CE5859A3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_1kMgmBF@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261207T193000
+DTEND:20261207T220000
+SUMMARY:Tommy Emmanuel\, CGP - Living In the Light Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadAr
+ ticle=Load&BOparam::WScontent::loadArticle::article_id=D34BAACC-905D-4D8A
+ -A9FF-C77F047EE75C\\n\\nRefreshed daily from live listings.
+LOCATION:Knight Theater\, Charlotte
+STATUS:CONFIRMED
+URL:https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::l
+ oadArticle=Load&BOparam::WScontent::loadArticle::article_id=D34BAACC-905D
+ -4D8A-A9FF-C77F047EE75C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70F-s@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261207T193000
+DTEND:20261207T220000
+SUMMARY:Tommy Emmanuel w/ Trey Hensley
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70F-s\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Knight Theater\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70F-s
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70U_A@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261208T140000
+DTEND:20261208T163000
+SUMMARY:Elf the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U_A\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barter Theatre\, Abingdon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70U_k@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261209T140000
+DTEND:20261209T163000
+SUMMARY:Elf the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U_k\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barter Theatre\, Abingdon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_k
 END:VEVENT
 END:VCALENDAR

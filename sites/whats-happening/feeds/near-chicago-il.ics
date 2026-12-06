@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Chicago\, IL
 X-WR-CALDESC:Upcoming events within 100 miles of Chicago\, IL.
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3RH@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T133000
-DTEND:20261205T160000
+UID:tm-LvZ18Qt6lwLx2C_m0H3Yo@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -21,10 +21,24 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3RW@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T134500
-DTEND:20261205T161500
+UID:tm-rZ7HnEZ1AfJ3oS@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T133000
+DTEND:20261206T160000
+SUMMARY:Brains On! LIVE: Your Brain is Magic! (Late)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/brains-on-live-your-brain-space-tickets/149
+ 92473\\n\\nRefreshed daily from live listings.
+LOCATION:SPACE\, Evanston
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/brains-on-live-your-brain-space-ticket
+ s/14992473
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3Y3@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T134500
+DTEND:20261206T161500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -36,45 +50,31 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7Ako@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Notre Dame Fighting Irish Mens Basketball vs. TCU Horned Frogs Men
- s Basketball
+UID:tm-LvZ18Qt6lwLx2C_m0H3YK@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7Ako\\n\\nRefreshed daily from 
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A700bJ@whats-happening.natel628.github.io
+DTSTAMP:20261206T154838Z
+DTSTART:20261206T140000
+DTEND:20261206T163000
+SUMMARY:A Midsummer Night's Dream
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A700bJ\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Purcell Pavilion\, Notre Dame
+LOCATION:Chicago Shakespeare Theater\, Chicago
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Ako
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3RX@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7A83@whats-happening.natel628.github.io
-DTSTAMP:20261205T154715Z
-DTSTART:20261205T140000
-DTEND:20261205T163000
-SUMMARY:Joffrey Ballet w/ The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7A83\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Civic Opera House\, Chicago
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7A83
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A700bJ
 END:VEVENT
 END:VCALENDAR
