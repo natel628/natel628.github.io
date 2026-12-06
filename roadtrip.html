@@ -42,8 +42,6 @@
   /* An author display rule beats the UA [hidden] rule, which used to leave the
      toggle on screen (and inert) when nothing was clipped. */
   .stops-toggle[hidden]{display:none;}
-  .stop-wx{margin-top:5px;padding:2px 9px;border-radius:999px;border:1px solid #334155;background:#0f172a;font-size:.78rem;line-height:1.5;}
-  .stop-wx[hidden]{display:none;}
   /* Budget line items */
   .bud-table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:4px;}
   .bud-table th{text-align:left;color:var(--muted);font-weight:600;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;padding:6px 8px;border-bottom:1px solid #334155;white-space:nowrap;}
@@ -163,7 +161,6 @@
   #golfMap, #foodMap, #barMap, #brewMap, #campMap, #hotelMap { display:none; }
   #golfMap.show, #foodMap.show, #barMap.show, #brewMap.show, #campMap.show, #hotelMap.show { display:block; }
   .day.long { border-left-color:#f59e0b; }
-  .day-weather { font-size:.8rem; font-weight:600; color:var(--muted); margin-left:6px; }
   .warn-text { color:#f59e0b; font-size:.8rem; margin-top:6px; }
   #foodList { display:grid; gap:8px; margin-top:12px; max-height:320px; overflow:auto; }
   .food-item { display:flex; gap:10px; align-items:center; justify-content:space-between; background:#0f172a; border:1px solid #334155; border-radius:8px; padding:8px 12px; }
@@ -237,31 +234,6 @@
   .side-foot { margin-top:auto; padding:14px 16px; border-top:1px solid #334155; color:var(--muted); text-decoration:none; font-size:.9rem; }
   #setOpen { position:fixed; right:12px; bottom:12px; z-index:1500; width:48px; height:48px; border-radius:50%; background:#0f172a; border:1px solid #475569; color:var(--text); font-size:22px; display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 6px 20px rgba(0,0,0,.5); }
 
-  .wx-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; margin:0 0 8px; }
-  .wx-head b { font-size:.98rem; }
-  .wx-head span { font-size:.82rem; }
-  .wx-days { display:flex; gap:8px; overflow-x:auto; padding:2px 2px 6px; scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch; }
-  .wx-tile { flex:0 0 84px; scroll-snap-align:start; display:flex; flex-direction:column; align-items:center; gap:1px; background:#0f172a; border:1px solid #334155; border-radius:10px; padding:8px 5px; text-align:center; font-size:.78rem; }
-  .wx-tile b { font-size:.88rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
-  .wx-tile .wx-lab { color:var(--muted); font-size:.7rem; letter-spacing:.04em; text-transform:uppercase; }
-  .wx-tile .wx-ico { font-size:1.3rem; line-height:1.15; }
-  .wx-tile .wx-rain { color:#93c5fd; font-size:.72rem; }
-  .wx-tile-now { border-color:#7c5a13; }
-  .wx-tile-now b { color:var(--accent); font-size:1rem; }
-  /* Day tiles open that day's hours, so they are buttons with a pressed state. */
-  button.wx-tile { font:inherit; color:inherit; cursor:pointer; transition:border-color .15s, background .15s; }
-  button.wx-tile:hover { border-color:#64748b; }
-  button.wx-tile.is-open { border-color:var(--accent); background:#1b2a44; }
-  .wx-hours { margin:8px 0 0; border:1px solid #334155; border-radius:10px; background:#0f172a; padding:8px 10px 6px; }
-  .wx-hours-head { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin:0 0 4px; }
-  .wx-hours-head b { font-size:.88rem; }
-  .wx-hours-head .small { margin-left:auto; }
-  .wx-hour-strip { display:flex; gap:6px; overflow-x:auto; padding:2px 0 4px; scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch; }
-  .wx-hour { flex:0 0 58px; scroll-snap-align:start; display:flex; flex-direction:column; align-items:center; gap:1px; background:#16233a; border:1px solid #24354d; border-radius:8px; padding:5px 3px; font-size:.72rem; text-align:center; }
-  .wx-hour b { font-size:.82rem; font-variant-numeric:tabular-nums; }
-  .wx-hour .wx-hlab { color:var(--muted); font-size:.68rem; white-space:nowrap; }
-  .wx-hour .wx-rain { color:#93c5fd; font-size:.68rem; }
-  @media (max-width:430px){ .wx-tile { flex-basis:76px; } }
   #settingsBackdrop, #tourBackdrop { position:fixed; inset:0; background:rgba(0,0,0,.55); z-index:1700; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .2s; }
   #settingsBackdrop.open, #tourBackdrop.open { opacity:1; visibility:visible; pointer-events:auto; }
   #settingsModal, #tourModal { position:fixed; z-index:1710; left:50%; top:50%; width:min(500px,93vw); max-height:86vh; display:flex; flex-direction:column; background:#0f172a; border:1px solid #334155; border-radius:14px; box-shadow:0 18px 50px rgba(0,0,0,.6); opacity:0; visibility:hidden; pointer-events:none; transform:translate(-50%,-46%); transition:opacity .18s, transform .18s; }
@@ -374,7 +346,6 @@
     .row > button { flex:1 1 auto; min-height:44px; }
     .glance > div { padding:8px 9px; }
     .note { padding:10px 11px; }
-    .wx-tile { flex-basis:72px; padding:7px 4px; }
     .max-w-100 { max-width:100%; }
   }
   .explore-tabs { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 14px; }
@@ -394,7 +365,6 @@
 <nav class="secnav" aria-label="Jump to a section">
   <div class="secnav-inner">
     <a href="#sec-glance" aria-label="Overview">📊 <span>Overview</span></a>
-    <a href="#sec-weather" aria-label="Weather">🌤️ <span>Weather</span></a>
     <a href="#sec-notes" aria-label="Notes">📝 <span>Notes</span></a>
     <a href="#sec-route" aria-label="Route map">🗺️ <span>Map</span></a>
     <a href="#sec-photos" aria-label="Photos and videos">📸 <span>Photos</span></a>
@@ -430,18 +400,6 @@
     <p id="glanceMsg" class="muted" role="status" aria-live="polite"></p>
   </section>
 
-
-  <section class="card" id="sec-weather">
-    <h2>🌤 Weather</h2>
-    <p class="muted">The forecast loads with the page — current conditions plus the next seven days. Type a place below and it replaces what is showing.</p>
-    <div class="row">
-      <input id="wxPlace" placeholder="City, park or address — e.g. Nashville, TN" aria-label="Place to check the weather" autocomplete="off" />
-      <button type="button" id="wxGo">Update</button>
-      <button type="button" id="wxHere" class="ghost">📍 Use my location</button>
-    </div>
-    <p id="wxMsg" class="muted" role="status" aria-live="polite"></p>
-    <div id="wxNow"></div>
-  </section>
 
   <section class="card" id="sec-notes">
     <h2>📝 Notes</h2>
@@ -492,7 +450,6 @@
       <p class="muted" style="margin:2px 0 0;font-size:.8rem">Not on the route and not in the mileage — tap one to jump to its dashed pin.</p>
       <div id="ghostRouteList" style="display:grid;gap:8px;margin-top:8px"></div>
     </div>
-    <p id="wxNightNote" class="muted" style="margin:6px 0 0;font-size:.8rem" hidden></p>
     <div id="stopPanel" hidden style="margin-top:14px;border-top:1px solid #334155;padding-top:12px">
       <h3 style="margin:0 0 4px;font-size:1rem">📎 <span id="stopPanelTitle"></span></h3>
       <p class="muted" style="margin:0 0 8px">Anything saved here is filed under this stop — the note goes to Notes and the media to Photos &amp; videos, both tagged with the place.</p>
@@ -781,7 +738,7 @@
         <option value="nate">nate</option>
       </select>
     </label>
-    <label style="display:block;margin:4px 0"><input type="checkbox" id="prefLowData" /> Low-data mode (no video previews or forecasts; Drive auto-send pauses off Wi-Fi)</label>
+    <label style="display:block;margin:4px 0"><input type="checkbox" id="prefLowData" /> Low-data mode (no video previews; Drive auto-send pauses off Wi-Fi)</label>
     <h3 style="margin:12px 0 4px;font-size:.95rem">Startup</h3>
     <label style="display:block;margin:4px 0"><input type="checkbox" id="prefStartCollapsed" /> Start with sections collapsed (takes effect on next load)</label>
     <div class="row" style="margin-top:8px"><button type="button" id="showTour" class="small ghost">Replay the welcome tour</button></div>
@@ -1532,7 +1489,7 @@ function renderStops(){
       + ' <button type="button" class="tag ghost-tag stop-alternate" data-act="offroute" data-id="' + s.id + '" hidden title="Take this stop off the route and keep it only as an alternate marker">alternate · take off route</button>'
       + '<br><span class="muted">' + s.lat.toFixed(3) + ', ' + s.lng.toFixed(3) + '</span>'
       + attBadge(s.name)
-      + '<br><span class="stop-wx muted" data-wx="' + i + '" hidden></span></span>';
+      + '</span>';
     const actions = document.createElement('div');
     actions.className = 'stop-actions';
     actions.append(
@@ -1567,7 +1524,6 @@ function renderStops(){
   paintLegs();
   refreshLegs();
   applyStopsCollapse();
-  wxNights();
   paintGhosts();
 }
 
@@ -1691,288 +1647,8 @@ $('mapAddName').addEventListener('keydown', e => {
   else if (e.key === 'Escape') { closeMapAdd(); hint(''); }
 });
 
-/* ---------- itinerary helpers: weather, maps handoff, fuel memory ---------- */
+/* ---------- itinerary helpers: dates, maps handoff, fuel memory ---------- */
 const isoDate = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-const WMO = { 0: '☀️ clear', 1: '🌤 mostly clear', 2: '⛅️ partly cloudy', 3: '☁️ cloudy', 45: '🌫 fog', 48: '🌫 fog',
-  51: '🌦 drizzle', 53: '🌦 drizzle', 55: '🌧 drizzle', 61: '🌧 rain', 63: '🌧 rain', 65: '🌧 heavy rain',
-  66: '🌧 freezing rain', 67: '🌧 freezing rain', 71: '🌨 snow', 73: '🌨 snow', 75: '❄️ heavy snow', 77: '🌨 snow',
-  80: '🌦 showers', 81: '🌧 showers', 82: '⛈ heavy showers', 85: '🌨 snow showers', 86: '❄️ snow showers',
-  95: '⛈ storm', 96: '⛈ storm', 99: '⛈ storm' };
-
-
-/* ---------- weather card: any place, or wherever you are ---------- */
-// Open-Meteo, keyless. The card fills itself in as soon as the page opens —
-// current conditions plus a week of highs, lows and rain chance — and typing a
-// place simply replaces whatever is shown. Low-data mode does not block it.
-const WX_LAST = 'rt-wx-last';
-function wxMsg(t){ const m = $('wxMsg'); if (m) m.textContent = t; }
-function wxBody(html){ const b = $('wxNow'); if (b) b.innerHTML = html; return b; }
-// Small tiles read better than a row per day: the eye scans the strip left to
-// right instead of reading a table. The date is on the tile because "Thu" alone
-// does not say which Thursday.
-function wxDayShort(day){
-  const d = new Date(day + 'T12:00:00');
-  return isNaN(d.getTime()) ? String(day)
-    : d.toLocaleDateString([], { weekday: 'short' }) + ' ' + d.getDate();
-}
-function wxDayLong(day){
-  const d = new Date(day + 'T12:00:00');
-  return isNaN(d.getTime()) ? String(day)
-    : d.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
-}
-
-/* Clicking a day opens that day hour by hour. The hourly numbers arrive with the
-   same request as the tiles, so opening one costs no extra call. */
-var wxLastRender = null;
-var wxHoursOpen = -1;
-
-function wxHoursHtml(data, i){
-  const day = ((data.daily || {}).time || [])[i];
-  const hourly = (data && data.hourly) || {};
-  const times = hourly.time || [];
-  if (!day || !times.length) {
-    return '<p class="muted" style="margin:6px 0">Hour-by-hour detail is not available for that day.</p>';
-  }
-  const cells = [];
-  times.forEach((t, k) => {
-    if (t.slice(0, 10) !== day) return;
-    const temp = hourly.temperature_2m ? hourly.temperature_2m[k] : null;
-    const pop = hourly.precipitation_probability ? hourly.precipitation_probability[k] : null;
-    const code = hourly.weather_code ? hourly.weather_code[k] : null;
-    cells.push('<div class="wx-hour"><span class="wx-hlab">' + esc(clock(+t.slice(11, 13) * 60)) + '</span>'
-      + '<span class="wx-ico" aria-hidden="true">' + esc(wxIcon(code)) + '</span>'
-      + '<b>' + (Number.isFinite(temp) ? Math.round(temp) + '°' : '—') + '</b>'
-      + '<span class="wx-rain">' + (pop == null ? '—' : pop + '%') + '</span></div>');
-  });
-  return '<div class="wx-hours-head"><b>' + esc(wxDayLong(day)) + '</b>'
-    + '<span class="muted" style="font-size:.78rem">hour by hour</span>'
-    + '<button type="button" class="small ghost" id="wxHoursClose" aria-label="Close the hourly forecast">✕</button></div>'
-    + '<div class="wx-hour-strip">' + cells.join('') + '</div>';
-}
-
-function wxToggleHours(i){
-  const box = $('wxHours');
-  if (!box || !wxLastRender) return;
-  const same = wxHoursOpen === i && !box.hidden;
-  wxHoursOpen = same ? -1 : i;
-  box.hidden = same;
-  box.innerHTML = same ? '' : wxHoursHtml(wxLastRender, i);
-  document.querySelectorAll('[data-wxday]').forEach(b => {
-    const on = !same && +b.dataset.wxday === i;
-    b.classList.toggle('is-open', on);
-    b.setAttribute('aria-expanded', String(on));
-  });
-}
-function wxIcon(code){
-  const label = WMO[code];
-  return label ? label.split(' ')[0] : '·';
-}
-function wxRender(place, data){
-  const cur = (data && data.current) || {}, daily = (data && data.daily) || {};
-  const temp = cur.temperature_2m, feels = cur.apparent_temperature;
-  const sky = WMO[cur.weather_code] || '—';
-  const wet = cur.precipitation, cloud = cur.cloud_cover;
-  const pops = daily.precipitation_probability_max || [];
-  let html = '<div class="wx-head"><b>' + esc(place) + '</b><span class="muted">' + esc(sky)
-    + (feels == null ? '' : ' · feels like ' + Math.round(feels) + '°')
-    + (wet == null ? '' : ' · ' + (wet > 0 ? wet + ' mm falling now' : 'no rain now'))
-    + (cloud == null ? '' : ' · ' + Math.round(cloud) + '% cloud') + '</span></div>';
-  wxLastRender = data;
-  wxHoursOpen = -1;
-  html += '<div class="wx-days">'
-    + '<div class="wx-tile wx-tile-now"><span class="wx-lab">Now</span>'
-    + '<span class="wx-ico" aria-hidden="true">' + esc(wxIcon(cur.weather_code)) + '</span>'
-    + '<b>' + (temp == null ? '—' : Math.round(temp) + '°') + '</b>'
-    + '<span class="wx-rain">' + (pops[0] == null ? '—' : pops[0] + '%') + '</span></div>';
-  (daily.time || []).forEach((day, i) => {
-    const hi = daily.temperature_2m_max ? Math.round(daily.temperature_2m_max[i]) : null;
-    const lo = daily.temperature_2m_min ? Math.round(daily.temperature_2m_min[i]) : null;
-    const pop = pops[i];
-    html += '<button type="button" class="wx-tile" data-wxday="' + i + '" aria-expanded="false"'
-      + ' aria-label="' + esc(wxDayLong(day)) + ': show the hourly forecast">'
-      + '<span class="wx-lab">' + esc(wxDayShort(day)) + '</span>'
-      + '<span class="wx-ico" aria-hidden="true">' + esc(wxIcon((daily.weather_code || [])[i])) + '</span>'
-      + '<b>' + (hi == null || lo == null ? '—' : hi + '°/' + lo + '°') + '</b>'
-      + '<span class="wx-rain">' + (pop == null ? '—' : pop + '%') + '</span></button>';
-  });
-  html += '</div><div id="wxHours" class="wx-hours" hidden></div>';
-  wxBody(html);
-}
-
-// One listener on the card covers tiles that are rebuilt on every load.
-$('wxNow').addEventListener('click', e => {
-  const day = e.target.closest('[data-wxday]');
-  if (day) { wxToggleHours(+day.dataset.wxday); return; }
-  if (e.target.closest('#wxHoursClose')) wxToggleHours(wxHoursOpen);
-});
-async function wxLoad(lat, lng, place, btn){
-  wxBody('<p class="muted">Loading the forecast for ' + esc(place) + '…</p>');
-  wxMsg('');
-  if (btn) btn.disabled = true;
-  try {
-    const params = new URLSearchParams({
-      latitude: (+lat).toFixed(4), longitude: (+lng).toFixed(4),
-      current: 'temperature_2m,apparent_temperature,precipitation,weather_code,cloud_cover',
-      daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum',
-      // Brought along with the daily rows so opening a day costs no extra call.
-      hourly: 'weather_code,temperature_2m,precipitation_probability',
-      temperature_unit: 'fahrenheit', timezone: 'auto', forecast_days: '7'
-    });
-    const res = await timedFetch('https://api.open-meteo.com/v1/forecast?' + params.toString());
-    if (!res.ok) throw new Error('The forecast service refused (' + res.status + ')');
-    wxRender(place, await res.json());
-    try { localStorage.setItem(WX_LAST, JSON.stringify({ place: place, lat: +lat, lng: +lng })); } catch (e) {}
-  } catch (err) {
-    wxBody('<p class="muted">' + esc(err && err.message ? err.message : 'Could not load the forecast.') + '</p>');
-  } finally {
-    if (btn && btn.isConnected) btn.disabled = false;
-  }
-}
-$('wxGo').onclick = async () => {
-  const name = ($('wxPlace').value || '').trim();
-  if (!name) { wxMsg('Type a place first, or tap “Use my location”.'); $('wxPlace').focus(); return; }
-  const btn = $('wxGo');
-  btn.disabled = true;
-  wxMsg('Looking up “' + name + '”…');
-  try {
-    const place = await geocode(name);
-    await wxLoad(place.lat, place.lng, place.name, btn);
-  } catch (err) {
-    wxMsg('Could not find that place — try a town, park or full address.');
-  } finally {
-    btn.disabled = false;
-  }
-};
-function wxFromHere(){
-  if (!navigator.geolocation) { wxMsg('This browser will not share a location — type a place instead.'); return; }
-  const btn = $('wxHere');
-  btn.disabled = true;
-  wxMsg('Finding you…');
-  navigator.geolocation.getCurrentPosition(async pos => {
-    const lat = pos.coords.latitude, lng = pos.coords.longitude;
-    let label = 'Where you are';
-    try {
-      const r = await timedFetch('https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=12&lat=' + lat.toFixed(4) + '&lon=' + lng.toFixed(4));
-      if (r.ok) {
-        const p = await r.json(), a = (p && p.address) || {};
-        label = a.city || a.town || a.village || a.hamlet || a.county || label;
-      }
-    } catch (e) {}
-    btn.disabled = false;
-    wxLoad(lat, lng, label, btn);
-  }, err => {
-    btn.disabled = false;
-    wxMsg(err && err.code === 1 ? 'Location permission was refused — type a place instead.' : 'Could not get your location — type a place instead.');
-  }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
-}
-$('wxHere').onclick = wxFromHere;
-$('wxPlace').addEventListener('keydown', e => {
-  if (e.key === 'Enter') { e.preventDefault(); $('wxGo').click(); }
-});
-
-// The card never sits empty: the last place checked on this device, else the
-// first stop on the route, else where you are if the browser already agreed to
-// share it. Typing a place still overwrites whatever is showing.
-async function wxDefault(){
-  let last = null;
-  try { last = JSON.parse(localStorage.getItem(WX_LAST) || 'null'); } catch (e) { last = null; }
-  if (last && Number.isFinite(+last.lat) && Number.isFinite(+last.lng)) {
-    wxLoad(+last.lat, +last.lng, last.place || 'Last place checked', null);
-    return;
-  }
-  const first = (state.stops || []).find(s => Number.isFinite(+s.lat) && Number.isFinite(+s.lng));
-  if (first) { wxLoad(+first.lat, +first.lng, first.name || 'First stop', null); return; }
-  if (navigator.permissions && navigator.permissions.query) {
-    try {
-      const p = await navigator.permissions.query({ name: 'geolocation' });
-      if (p.state === 'granted') { wxFromHere(); return; }
-    } catch (e) {}
-  }
-  wxBody('<p class="muted">Type a town above, or tap 📍 Use my location, to pull the forecast.</p>');
-}
-// The last place you checked is worth having pre-filled when you are back on the road.
-try {
-  const last = JSON.parse(localStorage.getItem(WX_LAST) || 'null');
-  if (last && last.place) $('wxPlace').value = last.place;
-} catch (e) {}
-
-/* ---------- night forecast, one chip on the stop you sleep at ----------
-   The weather card answers "what is it like right now"; this answers "what will
-   the night we sleep here be like". The trip start plus the day each night falls
-   on comes from planSpans, and one Open-Meteo call covers every stop. */
-var wxNightCache = {};   // 'lat,lng' -> that place's daily block
-var wxNightSig = '';
-
-function wxNightKey(stop){ return (+stop.lat).toFixed(3) + ',' + (+stop.lng).toFixed(3); }
-
-function wxNightsList(){
-  const plan = state.plan || {};
-  const start = plan.start ? new Date(plan.start + 'T12:00:00') : null;
-  if (!start || isNaN(start.getTime()) || state.stops.length < 2) return [];
-  const days = Math.min(60, Math.max(1, +plan.days || 1));
-  const nights = [];
-  planSpans(days).spans.forEach((sp, d) => {
-    const stop = state.stops[sp.to];
-    if (!stop || !Number.isFinite(+stop.lat) || !Number.isFinite(+stop.lng)) return;
-    const date = new Date(start.getTime() + d * 864e5);
-    nights.push({ day: d + 1, stop, date, iso: date.toISOString().slice(0, 10) });
-  });
-  return nights;
-}
-
-function wxNightPaint(){
-  const nights = wxNightsList();
-  const byStop = {};
-  nights.forEach(n => { byStop[state.stops.indexOf(n.stop)] = n; });
-  let shown = 0;
-  document.querySelectorAll('[data-wx]').forEach(el => {
-    const n = byStop[+el.dataset.wx];
-    const block = n ? wxNightCache[wxNightKey(n.stop)] : null;
-    const i = block && block.time ? block.time.indexOf(n.iso) : -1;
-    const lo = i < 0 ? null : block.temperature_2m_min[i];
-    const hi = i < 0 ? null : block.temperature_2m_max[i];
-    if (!n || i < 0 || !Number.isFinite(lo)) { el.hidden = true; el.textContent = ''; return; }
-    const pop = block.precipitation_probability_max ? block.precipitation_probability_max[i] : null;
-    el.textContent = '🌙 Night ' + n.day + ' · ' + fmtDate(n.date) + ' · ' + wxIcon((block.weather_code || [])[i])
-      + ' ' + (Number.isFinite(hi) ? Math.round(hi) + '°/' : '') + Math.round(lo) + '°'
-      + (pop == null ? '' : ' · ' + pop + '% rain');
-    el.hidden = false;
-    shown++;
-  });
-  const note = $('wxNightNote');
-  if (!note) return;
-  note.hidden = shown > 0 || !nights.length;
-  note.textContent = note.hidden ? ''
-    : 'Night forecasts appear once each date is inside Open-Meteo’s 16-day window — this trip is further out than that.';
-}
-
-async function wxNights(){
-  const nights = wxNightsList();
-  if (!nights.length) { wxNightPaint(); return; }
-  const sig = nights.map(n => wxNightKey(n.stop) + '@' + n.iso).join('|');
-  if (sig === wxNightSig) { wxNightPaint(); return; }
-  wxNightSig = sig;
-  const coords = [...new Set(nights.map(n => wxNightKey(n.stop)))].map(k => k.split(','));
-  const isos = nights.map(n => n.iso).sort();
-  const params = new URLSearchParams({
-    latitude: coords.map(c => c[0]).join(','),
-    longitude: coords.map(c => c[1]).join(','),
-    daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',
-    temperature_unit: 'fahrenheit', timezone: 'auto',
-    start_date: isos[0], end_date: isos[isos.length - 1]
-  });
-  try {
-    const res = await timedFetch('https://api.open-meteo.com/v1/forecast?' + params.toString());
-    if (!res.ok) throw new Error('forecast unavailable');
-    const data = await res.json();
-    const blocks = Array.isArray(data) ? data : [data];
-    coords.forEach((c, i) => { if (blocks[i] && blocks[i].daily) wxNightCache[c.join(',')] = blocks[i].daily; });
-  } catch (e) {
-    // Too far out is the normal miss; the note under the stops says so.
-  }
-  wxNightPaint();
-}
-
 // Maps stay hidden until they have something to show, which keeps the page short.
 // Leaflet measures the box when it fits, and a map that is still display:none
 // measures 0x0 — which fitBounds answers with zoom 0, the whole world. So every
@@ -5379,8 +5055,8 @@ function syncGasPrice(value){
   saveFuel();
   renderBudget();
   renderGlance();
-  // The estimates grid shows a fuel cost too, but rebuilding it reruns weather,
-  // so wait until typing stops rather than on every keystroke.
+  // The estimates grid shows a fuel cost too, but rebuilding it on every
+  // keystroke is wasted work, so wait until typing stops.
   clearTimeout(gasPlanTimer);
   gasPlanTimer = setTimeout(renderPlan, 400);
 }
@@ -6205,7 +5881,7 @@ loadFuel();
       if ((state.stops && state.stops.length) || (state.notes && state.notes.length)) break;
       await new Promise(r => setTimeout(r, 1000));
     }
-    finishOwnerReturn(); wxDefault();
+    finishOwnerReturn();
   })();
 
 // One request per tick, straight to the plan. /api/rev only saved bytes, and it
