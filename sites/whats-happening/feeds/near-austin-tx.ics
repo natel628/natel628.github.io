@@ -6,201 +6,272 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Austin\, TX
 X-WR-CALDESC:Upcoming events within 100 miles of Austin\, TX.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-J3F@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T140000
-DTEND:20261206T163000
-SUMMARY:Bluey's Big Play - The Stage Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-J3F\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Majestic Theatre San Antonio\, San Antonio
+UID:tm-G5dIZ_pSwIiYM@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261207T190000
+DTEND:20261207T213000
+SUMMARY:Blue Monday w/ Soul Man Sam & Lindsay Beaver 
+DESCRIPTION:Please Note: SEATING Your Antones ticket grants you General Ad
+ mission entry with standing room. Limited seating may be available on a f
+ irst-come\, first-served basis\, but is subject to change show to show. I
+ f you have an ADA request\, please reach out and we will do our best to a
+ ccommodate you. PARKIN\\n\\nhttps://www.ticketmaster.com/blue-monday-w-so
+ ul-man-sam-austin-texas-12-07-2026/event/3A00656CF2A2CC37\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Antone's Nightclub\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-J3F
+URL:https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-1
+ 2-07-2026/event/3A00656CF2A2CC37
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvxC9@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T140000
-DTEND:20261206T163000
-SUMMARY:The Nutcracker w/ Ballet San Antonio
+UID:tm-Z7r9jZ1AAZFGx@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261207T193000
+DTEND:20261207T220000
+SUMMARY:A Magical Cirque Christmas (Touring)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvxC9\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZFGx\\n\\nRefreshed daily from 
  live listings.
-LOCATION:H-E-B Performance Hall\, San Antonio
+LOCATION:Austin City Limits Live at The Moody Theater\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvxC9
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZFGx
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA76-8@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T140000
-DTEND:20261206T163000
-SUMMARY:Baylor Bears Womens Basketball vs. Texas San Antonio Roadrunners W
- omens Basketball
+UID:tm-Z7r9jZ1AAv60J@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T183000
+DTEND:20261208T210000
+SUMMARY:Insomnium w/ Amorphis
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA76-8\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv60J\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Come and Take It Live\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv60J
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZUAt@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T190000
+DTEND:20261208T213000
+SUMMARY:Texas Longhorns Mens Basketball vs. Jackson State Tigers Mens Bask
+ etball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZUAt\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Moody Center ATX\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUAt
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe8pv@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T190000
+DTEND:20261208T213000
+SUMMARY:Janine Harouni
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe8pv\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cap City Comedy Club\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8pv
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe7ud@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T193000
+DTEND:20261208T220000
+SUMMARY:A Live Conversation with Chevy Chase following a screening of Nati
+ onal Lampoon???s Christmas Vacation
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe7ud\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Austin City Limits Live at The Moody Theater\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe7ud
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAA-8A@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T200000
+DTEND:20261208T223000
+SUMMARY:Extreme Dwarfanator Wrestling
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAA-8A\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Putters & Gutters-Marble Falls\, Marble Falls
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA-8A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsCAMHFvFqdjQFbM@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261208T200000
+DTEND:20261208T223000
+SUMMARY:Official Spurs NBA Cup Watch Party Presented by Michelob Ultra
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/official-spurs-nba-cup-watch-party-presente
+ d-by-michelob-ultra-tickets-6ZP7TN?ref=ticketmaster\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/official-spurs-nba-cup-watch-party-pre
+ sented-by-michelob-ultra-tickets-6ZP7TN?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvg-4@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T110000
+DTEND:20261209T133000
+SUMMARY:Baylor Bears Womens Basketball vs. Texas Southern Tigers Womens Ba
+ sketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvg-4\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Foster Pavilion\, Waco
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA76-8
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg-4
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5dIZ_Cr0cJcS@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T143000
-DTEND:20261206T170000
-SUMMARY:Las Nuevas Tamaleras
-DESCRIPTION:The balcony is only accessible by the stairs.\\n\\nhttps://www
- .ticketmaster.com/las-nuevas-tamaleras-san-antonio-texas-12-06-2026/event
- /3A0064E7A4B66B73\\n\\nRefreshed daily from live listings.
-LOCATION:Jo Long Theatre\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/las-nuevas-tamaleras-san-antonio-texas-12
- -06-2026/event/3A0064E7A4B66B73
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZz-K@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T150000
-DTEND:20261206T173000
-SUMMARY:Texas A&M Aggies Mens Basketball vs. Arkansas Pine Bluff Golden Li
- ons Mens Basketball
+UID:tm-G5dIZ_55_THx_@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T183000
+DTEND:20261209T210000
+SUMMARY:Beartooth: Pure Ecstasy World Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZz-K\\n\\nRefreshed daily from 
+ tps://www.axs.com/events/1449718/beartooth-tickets?skin=acllive\\n\\nRefr
+ eshed daily from live listings.
+LOCATION:Austin City Limits Live at The Moody Theater\, Austin
+STATUS:CONFIRMED
+URL:https://www.axs.com/events/1449718/beartooth-tickets?skin=acllive
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70I8v@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T183000
+DTEND:20261209T210000
+SUMMARY:Beartooth: Pure Ecstasy World Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70I8v\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Reed Arena\, College Station
+LOCATION:Austin City Limits Live at The Moody Theater\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz-K
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70I8v
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46um@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T160000
-DTEND:20261206T183000
-SUMMARY:Holidays at The Rock Skating Rink
+UID:tm-G5dIZ_od7G9C0@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T190000
+DTEND:20261209T213000
+SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
+ tps://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christma
+ s-austin-texas-12-09-2026/event/3A006510C43173A4\\n\\nRefreshed daily fro
+ m live listings.
+LOCATION:Moody Center ATX\, Austin
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
+URL:https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-chr
+ istmas-austin-texas-12-09-2026/event/3A006510C43173A4
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46uR@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T170000
-DTEND:20261206T193000
-SUMMARY:Holidays at The Rock Skating Rink
+UID:tm-G5dIZ_ow2M9WS@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T190000
+DTEND:20261209T213000
+SUMMARY:Austin Spurs vs Memphis Hustle
+DESCRIPTION:Limited Mobility seats are NOT wheelchair accessible. H-E-B Ce
+ nter at Cedar Park is a cashless venue. Children who have had their 2nd b
+ irthday require a ticket for admission.\\n\\nhttps://www.ticketmaster.com
+ /austin-spurs-vs-memphis-hustle-cedar-park-texas-12-09-2026/event/3A00651
+ C8FDD7F73\\n\\nRefreshed daily from live listings.
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/austin-spurs-vs-memphis-hustle-cedar-park
+ -texas-12-09-2026/event/3A00651C8FDD7F73
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAea80@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T190000
+DTEND:20261209T213000
+SUMMARY:Baylor Bears Mens Basketball vs. Queens Royals Mens Basketball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAea80\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Foster Pavilion\, Waco
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAea80
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5dIZ_Cr0mkcM@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T170000
-DTEND:20261206T193000
-SUMMARY:Las Nuevas Tamaleras
-DESCRIPTION:The balcony is only accessible by the stairs.\\n\\nhttps://www
- .ticketmaster.com/las-nuevas-tamaleras-san-antonio-texas-12-06-2026/event
- /3A0064E7A4B86B77\\n\\nRefreshed daily from live listings.
-LOCATION:Jo Long Theatre\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/las-nuevas-tamaleras-san-antonio-texas-12
- -06-2026/event/3A0064E7A4B86B77
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46uY@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T180000
-DTEND:20261206T203000
-SUMMARY:Holidays at The Rock Skating Rink
+UID:tm-Z7r9jZ1AAe7a-@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T193000
+DTEND:20261209T220000
+SUMMARY:ATXplained Live
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-079@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T183000
-DTEND:20261206T210000
-SUMMARY:Buena Vista Social Club (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-079\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe7a-\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Bass Concert Hall\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-079
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe7a-
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afk3qV@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T183000
-DTEND:20261206T210000
-SUMMARY:Babe Haven\, Spaced\, Scarlet Demore\, Echos\, Summer Hoop
+UID:tm-Z7r9jZ1AAZ4bO@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T193000
+DTEND:20261209T220000
+SUMMARY:Nasser Al-Rayess
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-t
- ake-it-live-tickets/14192774\\n\\nRefreshed daily from live listings.
-LOCATION:Come and Take It Live\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-
- and-take-it-live-tickets/14192774
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ44x@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T190000
-DTEND:20261206T213000
-SUMMARY:Dale Elliott Jr
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ44x\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ4bO\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Cap City Comedy Club\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ44x
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ4bO
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-N3v@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T190000
-DTEND:20261206T213000
-SUMMARY:Earthquake
+UID:tm-Z7r9jZ1AA7pZ3@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T193000
+DTEND:20261209T220000
+SUMMARY:A Magical Cirque Christmas (Touring)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-N3v\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7pZ3\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Laugh Out Loud Comedy Club\, San Antonio
+LOCATION:Majestic Theatre San Antonio\, San Antonio
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-N3v
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7pZ3
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1k18vP4oGA1XOyu@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T190000
-DTEND:20261206T213000
-SUMMARY:Earthquake
+UID:tm-Z7r9jZ1AAvg1Z@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T200000
+DTEND:20261209T223000
+SUMMARY:Hayes Carll w/ Calder Allen
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/earthquake-laugh-out-loud-comedy-club-ticke
- ts/14386244?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
-LOCATION:Laugh Out Loud Comedy Club\, San Antonio
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvg1Z\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:04 Center\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/earthquake-laugh-out-loud-comedy-club-
- tickets/14386244?REFERRAL_ID=tmfeed
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg1Z
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46us@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T190000
-DTEND:20261206T213000
+UID:tm-Z7r9jZ1AAv0C3@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261209T200000
+DTEND:20261209T223000
+SUMMARY:TWEN w/ Chinese American Bear
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv0C3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Paper Tiger\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv0C3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBNpv@whats-happening.natel628.github.io
+DTSTAMP:20261207T195532Z
+DTSTART:20261210T160000
+DTEND:20261210T183000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -209,44 +280,5 @@ LOCATION:The Rock at La Cantera\, San Antonio
 STATUS:CONFIRMED
 URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAA38@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T190000
-DTEND:20261206T213000
-SUMMARY:Your Arms Are My Cocoon
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAA38\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Paper Tiger\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAA38
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe9a0@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T193000
-DTEND:20261206T220000
-SUMMARY:Echos w/ Summer Hoop
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe9a0\\n\\nRefreshed daily from 
- live listings.
-LOCATION:3TEN ACL Live\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe9a0
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe8pZ@whats-happening.natel628.github.io
-DTSTAMP:20261206T154838Z
-DTSTART:20261206T193000
-DTEND:20261206T220000
-SUMMARY:Jamie Wolf
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe8pZ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cap City Comedy Club\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8pZ
 END:VEVENT
 END:VCALENDAR
