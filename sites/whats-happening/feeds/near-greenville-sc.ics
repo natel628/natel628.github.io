@@ -6,70 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Greenville\, SC
 X-WR-CALDESC:Upcoming events within 100 miles of Greenville\, SC.
 BEGIN:VEVENT
-UID:tm-G5eVZ_6lrY5K6@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261207T190000
-DTEND:20261207T213000
-SUMMARY:NUTCRACKER! Magical Christmas Ballet
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/nutcracker-magical-christmas-ballet-asheville-
- north-carolina-12-07-2026/event/2D00647ADEC0B4C7\\n\\nRefreshed daily fro
- m live listings.
-LOCATION:Harrah's Cherokee Center - Asheville\, Asheville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-ashev
- ille-north-carolina-12-07-2026/event/2D00647ADEC0B4C7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_1kMgmBF@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261207T193000
-DTEND:20261207T220000
-SUMMARY:Tommy Emmanuel\, CGP - Living In the Light Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadAr
- ticle=Load&BOparam::WScontent::loadArticle::article_id=D34BAACC-905D-4D8A
- -A9FF-C77F047EE75C\\n\\nRefreshed daily from live listings.
-LOCATION:Knight Theater\, Charlotte
-STATUS:CONFIRMED
-URL:https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::l
- oadArticle=Load&BOparam::WScontent::loadArticle::article_id=D34BAACC-905D
- -4D8A-A9FF-C77F047EE75C
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70F-s@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261207T193000
-DTEND:20261207T220000
-SUMMARY:Tommy Emmanuel w/ Trey Hensley
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70F-s\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Knight Theater\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70F-s
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_oC3Vb5Q@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261208T103000
-DTEND:20261208T130000
-SUMMARY:Charlotte Checkers vs. Wilkes Barre Scranton Penguins
-DESCRIPTION:BAG POLICY: Any non-clear bag larger than 4.5" x 6.5" is not p
- ermitted. Parking is included in the ticket price. All purchase transacti
- ons will be cashless. Purchases can be made with a debit card or credit c
- ard\; matching ID required. All dates\, acts\, & ticket prices subject to
-  change without notice\\n\\nhttps://www.ticketmaster.com/charlotte-checke
- rs-vs-wilkes-barre-scranton-charlotte-north-carolina-12-08-2026/event/2D0
- 0651392D182DA\\n\\nRefreshed daily from live listings.
-LOCATION:Bojangles Coliseum\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/charlotte-checkers-vs-wilkes-barre-scrant
- on-charlotte-north-carolina-12-08-2026/event/2D00651392D182DA
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAA7oP@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T190000
 DTEND:20261208T213000
 SUMMARY:East Tennessee State Buccaneers Mens Basketball vs. Presbyterian B
@@ -83,7 +21,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA7oP
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAvvb3@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T193000
 DTEND:20261208T220000
 SUMMARY:Allman Betts Family Revival: A Decade of Revival
@@ -96,7 +34,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvvb3
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7JK7v@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T183000
 DTEND:20261209T210000
 SUMMARY:Jason Crabb Christmas Show
@@ -109,7 +47,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7JK7v
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_oC3gb5T@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T190000
 DTEND:20261209T213000
 SUMMARY:Charlotte Checkers vs. Wilkes Barre Scranton Penguins
@@ -127,7 +65,7 @@ URL:https://www.ticketmaster.com/charlotte-checkers-vs-wilkes-barre-scrant
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2TbQizM@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T190500
 DTEND:20261209T213500
 SUMMARY:Greenville Swamp Rabbits vs. South Carolina Stingrays
@@ -143,7 +81,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-south-carolin
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAAJoP@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T193000
 DTEND:20261209T220000
 SUMMARY:Davidson College Wildcats Mens Basketball vs. Campbell Fighting Ca
@@ -157,7 +95,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJoP
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_K1hLq_y@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T195000
 DTEND:20261209T222000
 SUMMARY:Rob Has A Podcast Live
@@ -174,7 +112,7 @@ URL:https://www.ticketmaster.com/rob-has-a-podcast-live-charlotte-north-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_3lgbyXd@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T200000
 DTEND:20261209T223000
 SUMMARY:Jason Bonham's Led Zeppelin Evening
@@ -192,7 +130,7 @@ URL:https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-charlo
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_owz1v3r@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T190000
 DTEND:20261210T213000
 SUMMARY:Matthew West: Come Home for Christmas Live on Tour
@@ -207,7 +145,7 @@ URL:https://www.ticketmaster.com/matthew-west-come-home-for-christmas-ashe
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2pXs-bQ@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T190000
 DTEND:20261210T213000
 SUMMARY:Charlotte Hornets vs. New York Knicks
@@ -222,7 +160,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-new-york-knicks-char
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KxAAUFs@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T190000
 DTEND:20261210T213000
 SUMMARY:The Arrival
@@ -240,7 +178,7 @@ URL:https://www.ticketmaster.com/the-arrival-charlotte-north-carolina-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_urZ249a@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T193000
 DTEND:20261210T220000
 SUMMARY:Turnover - Down On Earth Tour
@@ -254,7 +192,7 @@ URL:https://www.etix.com/ticket/p/35621797/turnover-asheville-the-orange-p
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7PIQA@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T193000
 DTEND:20261210T220000
 SUMMARY:Turnover - Down On Earth Tour
@@ -267,7 +205,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PIQA
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZa4z@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T193000
 DTEND:20261210T220000
 SUMMARY:White Christmas
@@ -280,7 +218,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZa4z
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZzed@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T200000
 DTEND:20261210T223000
 SUMMARY:Little Hopes
@@ -293,7 +231,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZzed
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7e7U@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261210T200000
 DTEND:20261210T223000
 SUMMARY:Creed Fisher - Ages 18+
@@ -303,5 +241,67 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Amos Southend\, Charlotte
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7e7U
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_2KNz7j9@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261210T200000
+DTEND:20261210T223000
+SUMMARY:Winyah
+DESCRIPTION:Age Policy: 18+ Valid ID required for entry into venue / Under
+  18 permitted with parent (Accepted forms of ID: State-Issued ID or Drive
+ r's License\, Military ID\, Passport). // The balcony is restricted to ag
+ es 21+.\\n\\nhttps://www.ticketmaster.com/winyah-charlotte-north-carolina
+ -12-10-2026/event/2D0064F4E3E04717\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Neighborhood Theatre Main Room\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/winyah-charlotte-north-carolina-12-10-202
+ 6/event/2D0064F4E3E04717
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_pMaSXWQ@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261210T200000
+DTEND:20261210T223000
+SUMMARY:Music for Memories
+DESCRIPTION:There is no elevator to the balcony. For accessible seats\, pl
+ ease choose ADA seats on the floor. CLEAR BAG POLICY ENFORCED. Please vis
+ it [AECTix.com](https://augustaentertainmentcomplex.com/a-z-guide/) for m
+ ore information on bag sizes.\\n\\nhttps://www.ticketmaster.com/music-for
+ -memories-augusta-georgia-12-10-2026/event/0E00656DC9CFEF5A\\n\\nRefreshe
+ d daily from live listings.
+LOCATION:Bell Auditorium\, Augusta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/music-for-memories-augusta-georgia-12-10-
+ 2026/event/0E00656DC9CFEF5A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_o2S2Bkg@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261211T150000
+DTEND:20261211T173000
+SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christma
+ s-greenville-south-carolina-12-11-2026/event/2D006513F33FA1B5\\n\\nRefres
+ hed daily from live listings.
+LOCATION:Bon Secours Wellness Arena \, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-chr
+ istmas-greenville-south-carolina-12-11-2026/event/2D006513F33FA1B5
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x4_-@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261211T190000
+DTEND:20261211T213000
+SUMMARY:D. L. Hughley
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_-\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Comedy Zone - Greenville\, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_-
 END:VEVENT
 END:VCALENDAR

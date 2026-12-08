@@ -6,39 +6,36 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Austin\, TX
 X-WR-CALDESC:Upcoming events within 100 miles of Austin\, TX.
 BEGIN:VEVENT
-UID:tm-G5dIZ_pSwIiYM@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261207T190000
-DTEND:20261207T213000
-SUMMARY:Blue Monday w/ Soul Man Sam & Lindsay Beaver 
-DESCRIPTION:Please Note: SEATING Your Antones ticket grants you General Ad
- mission entry with standing room. Limited seating may be available on a f
- irst-come\, first-served basis\, but is subject to change show to show. I
- f you have an ADA request\, please reach out and we will do our best to a
- ccommodate you. PARKIN\\n\\nhttps://www.ticketmaster.com/blue-monday-w-so
- ul-man-sam-austin-texas-12-07-2026/event/3A00656CF2A2CC37\\n\\nRefreshed 
- daily from live listings.
-LOCATION:Antone's Nightclub\, Austin
+UID:tm-LvZ18QsjEfwhbecTbQf7H@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261208T170000
+DTEND:20261208T193000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-1
- 2-07-2026/event/3A00656CF2A2CC37
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZFGx@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261207T193000
-DTEND:20261207T220000
-SUMMARY:A Magical Cirque Christmas (Touring)
+UID:tm-LvZ18QsjEfwhbecTbQf7W@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261208T180000
+DTEND:20261208T203000
+SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZFGx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Austin City Limits Live at The Moody Theater\, Austin
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZFGx
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv60J@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T183000
 DTEND:20261208T210000
 SUMMARY:Insomnium w/ Amorphis
@@ -51,7 +48,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv60J
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZUAt@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T190000
 DTEND:20261208T213000
 SUMMARY:Texas Longhorns Mens Basketball vs. Jackson State Tigers Mens Bask
@@ -65,7 +62,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUAt
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe8pv@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T190000
 DTEND:20261208T213000
 SUMMARY:Janine Harouni
@@ -77,8 +74,22 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8pv
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QsjEfwhbecTbQf7X@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261208T190000
+DTEND:20261208T213000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe7ud@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T193000
 DTEND:20261208T220000
 SUMMARY:A Live Conversation with Chevy Chase following a screening of Nati
@@ -92,7 +103,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe7ud
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAA-8A@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T200000
 DTEND:20261208T223000
 SUMMARY:Extreme Dwarfanator Wrestling
@@ -105,7 +116,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA-8A
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QsCAMHFvFqdjQFbM@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261208T200000
 DTEND:20261208T223000
 SUMMARY:Official Spurs NBA Cup Watch Party Presented by Michelob Ultra
@@ -119,8 +130,36 @@ URL:https://www.universe.com/events/official-spurs-nba-cup-watch-party-pre
  sented-by-michelob-ultra-tickets-6ZP7TN?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-LvZ18QsjEfwhbecTbQf7T@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261208T200000
+DTEND:20261208T223000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QsjEfwhbecTbQfAZ@whats-happening.natel628.github.io
+DTSTAMP:20261208T184734Z
+DTSTART:20261208T210000
+DTEND:20261208T233000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAvg-4@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T110000
 DTEND:20261209T133000
 SUMMARY:Baylor Bears Womens Basketball vs. Texas Southern Tigers Womens Ba
@@ -134,7 +173,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg-4
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_55_THx_@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T183000
 DTEND:20261209T210000
 SUMMARY:Beartooth: Pure Ecstasy World Tour
@@ -147,7 +186,7 @@ URL:https://www.axs.com/events/1449718/beartooth-tickets?skin=acllive
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70I8v@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T183000
 DTEND:20261209T210000
 SUMMARY:Beartooth: Pure Ecstasy World Tour
@@ -160,7 +199,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70I8v
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_od7G9C0@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T190000
 DTEND:20261209T213000
 SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve
@@ -175,7 +214,7 @@ URL:https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-chr
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_ow2M9WS@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T190000
 DTEND:20261209T213000
 SUMMARY:Austin Spurs vs Memphis Hustle
@@ -191,7 +230,7 @@ URL:https://www.ticketmaster.com/austin-spurs-vs-memphis-hustle-cedar-park
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAea80@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T190000
 DTEND:20261209T213000
 SUMMARY:Baylor Bears Mens Basketball vs. Queens Royals Mens Basketball
@@ -204,7 +243,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAea80
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe7a-@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T193000
 DTEND:20261209T220000
 SUMMARY:ATXplained Live
@@ -217,7 +256,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe7a-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ4bO@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
+DTSTAMP:20261208T184734Z
 DTSTART:20261209T193000
 DTEND:20261209T220000
 SUMMARY:Nasser Al-Rayess
@@ -227,58 +266,5 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Cap City Comedy Club\, Austin
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ4bO
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7pZ3@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261209T193000
-DTEND:20261209T220000
-SUMMARY:A Magical Cirque Christmas (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7pZ3\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Majestic Theatre San Antonio\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7pZ3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvg1Z@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261209T200000
-DTEND:20261209T223000
-SUMMARY:Hayes Carll w/ Calder Allen
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvg1Z\\n\\nRefreshed daily from 
- live listings.
-LOCATION:04 Center\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg1Z
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv0C3@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261209T200000
-DTEND:20261209T223000
-SUMMARY:TWEN w/ Chinese American Bear
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv0C3\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Paper Tiger\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv0C3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGrR_CfP2mUBNpv@whats-happening.natel628.github.io
-DTSTAMP:20261207T195532Z
-DTSTART:20261210T160000
-DTEND:20261210T183000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 END:VCALENDAR
