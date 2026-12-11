@@ -6,103 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Comedy
 X-WR-CALDESC:Upcoming comedy.
 BEGIN:VEVENT
-UID:tm-vvG1zZ_aSaqtQ9@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T100000
-DTEND:20261211T123000
-SUMMARY:Music Discovery Series Performance
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/music-discovery-series-performance-atlanta-geo
- rgia-12-11-2026/event/0E00649CC9769697\\n\\nRefreshed daily from live lis
- tings.
-LOCATION:Woodruff Arts Center\, Atlanta
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/music-discovery-series-performance-atlant
- a-georgia-12-11-2026/event/0E00649CC9769697
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1zZ_1hdLVFA@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T111500
-DTEND:20261211T134500
-SUMMARY:Music Discovery Series Performance
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/music-discovery-series-performance-atlanta-geo
- rgia-12-11-2026/event/0E0064A6C37F4205\\n\\nRefreshed daily from live lis
- tings.
-LOCATION:Woodruff Arts Center\, Atlanta
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/music-discovery-series-performance-atlant
- a-georgia-12-11-2026/event/0E0064A6C37F4205
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZz8S@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T130000
-DTEND:20261211T153000
-SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZz8S\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Arvada Center\, Arvada
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz8S
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7AuJ@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T140000
-DTEND:20261211T163000
-SUMMARY:George Balanchine's The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7AuJ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:McCaw Hall\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7AuJ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7x4_-@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T190000
-DTEND:20261211T213000
+UID:tm-Z7r9jZ1A7x4_N@whats-happening.natel628.github.io
+DTSTAMP:20261211T234511Z
+DTSTART:20261211T213000
+DTEND:20261212T000000
 SUMMARY:D. L. Hughley
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_-\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_N\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Comedy Zone - Greenville\, Greenville
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_-
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_G6mWNRG@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T190000
-DTEND:20261211T213000
-SUMMARY:DENNY LOVE: SHOW LOVE TOUR
-DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
- nt. You don't need to do a thing. We'll issue a refund to the [original m
- ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
- 869009) used at time of purchase\, as soon as funds are received from the
-  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/denny-love-show-l
- ove-tour-columbia-south-carolina-12-11-2026/event/2D0064C1EEF63BCC\\n\\nR
- efreshed daily from live listings.
-LOCATION:The Senate\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/denny-love-show-love-tour-columbia-south-
- carolina-12-11-2026/event/2D0064C1EEF63BCC
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7J4GE@whats-happening.natel628.github.io
-DTSTAMP:20261210T230717Z
-DTSTART:20261211T193000
-DTEND:20261211T220000
-SUMMARY:Million Dollar Quartet Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7J4GE\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Centre Stage -SC\, Greenville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J4GE
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_N
 END:VEVENT
 END:VCALENDAR
