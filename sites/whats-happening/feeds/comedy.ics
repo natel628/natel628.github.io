@@ -6,16 +6,65 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Comedy
 X-WR-CALDESC:Upcoming comedy.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7x4_N@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261211T213000
-DTEND:20261212T000000
+UID:tm-Z7r9jZ1A708Qf@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Dina Martina
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A708Qf\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Union Arts Center\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A708Qf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_unhi9gD@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Christopher Titus: Doomed To Repeat
+DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
+ . www.stgpresents.org/about/safety When purchasing ADA accessible seating
+ \, please feel free to contact us by email if assistance is needed with a
+ ccommodations or companion seating\; you may reach us at accessibility@st
+ gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/christopher-titus
+ -doomed-to-repeat-seattle-washington-12-12-2026/event/0F0064DA9BB17D7B\\n
+ \\nRefreshed daily from live listings.
+LOCATION:Neptune Theatre\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/christopher-titus-doomed-to-repeat-seattl
+ e-washington-12-12-2026/event/0F0064DA9BB17D7B
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x4_x@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T210000
+DTEND:20261212T233000
 SUMMARY:D. L. Hughley
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_N\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_x\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Comedy Zone - Greenville\, Greenville
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_N
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_x
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_fQCUMvo@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T213000
+DTEND:20261213T000000
+SUMMARY:Gianmarco Soresi: The Misery Loves Tour
+DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
+  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
+ . Note: the Carolina Theatre has the original\, historic stairs in the ba
+ lcony. Please take that into consideration when buying balcony tickets. C
+ ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/gianmarco-soresi-t
+ he-misery-loves-tour-charlotte-north-carolina-12-12-2026/event/2D0065468E
+ DB7051\\n\\nRefreshed daily from live listings.
+LOCATION:The Carolina\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-ch
+ arlotte-north-carolina-12-12-2026/event/2D0065468EDB7051
 END:VEVENT
 END:VCALENDAR

@@ -5,4 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Denver\, CO
 X-WR-CALDESC:Upcoming events within 100 miles of Denver\, CO.
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA76O3@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:ZULAN
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA76O3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ogden Theatre\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA76O3
+END:VEVENT
 END:VCALENDAR

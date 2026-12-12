@@ -5,4 +5,61 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Seattle\, WA
 X-WR-CALDESC:Upcoming events within 100 miles of Seattle\, WA.
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A708Qf@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Dina Martina
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A708Qf\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Union Arts Center\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A708Qf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe4Gx@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Emo Night Tour (21 and Over)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe4Gx\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:El Corazon\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe4Gx
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PIoE@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Angine de Poitrine
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PIoE\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Showbox SODO\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PIoE
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_unhi9gD@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Christopher Titus: Doomed To Repeat
+DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
+ . www.stgpresents.org/about/safety When purchasing ADA accessible seating
+ \, please feel free to contact us by email if assistance is needed with a
+ ccommodations or companion seating\; you may reach us at accessibility@st
+ gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/christopher-titus
+ -doomed-to-repeat-seattle-washington-12-12-2026/event/0F0064DA9BB17D7B\\n
+ \\nRefreshed daily from live listings.
+LOCATION:Neptune Theatre\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/christopher-titus-doomed-to-repeat-seattl
+ e-washington-12-12-2026/event/0F0064DA9BB17D7B
+END:VEVENT
 END:VCALENDAR

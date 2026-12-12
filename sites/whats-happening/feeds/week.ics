@@ -6,207 +6,289 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - This week
 X-WR-CALDESC:The next 7 days.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7x4_N@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261211T213000
-DTEND:20261212T000000
+UID:tm-G5eVZ_CXixe6n@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:DILLON FENCE: Celebrating Outside In
+DESCRIPTION:Age Policy: 18+ Valid ID required for entry into venue / Under
+  18 permitted with parent (Accepted forms of ID: State-Issued ID or Drive
+ r's License\, Military ID\, Passport). // The balcony is restricted to ag
+ es 21+.\\n\\nhttps://www.ticketmaster.com/dillon-fence-celebrating-outsid
+ e-in-charlotte-north-carolina-12-12-2026/event/2D0064EFAC8821EA\\n\\nRefr
+ eshed daily from live listings.
+LOCATION:Neighborhood Theatre Main Room\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/dillon-fence-celebrating-outside-in-charl
+ otte-north-carolina-12-12-2026/event/2D0064EFAC8821EA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvZ4o@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:American Aquarium
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvZ4o\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Ramkat\, Winston Salem
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvZ4o
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7Kr_@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:White Denim
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7Kr_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Mohawk-Austin\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Kr_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5dIZ_fSUGKEA@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Flight By Nothing
+DESCRIPTION:All Ages Welcome. Doors: 8:00PM. Show: 9:00PM.\\n\\nhttps://ww
+ w.ticketmaster.com/flight-by-nothing-austin-texas-12-12-2026/event/3A0065
+ 4CF63139C5\\n\\nRefreshed daily from live listings.
+LOCATION:Stubb's Indoors\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/flight-by-nothing-austin-texas-12-12-2026
+ /event/3A00654CF63139C5
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PkGF@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Distant Worlds: Music from Final Fantasy
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PkGF\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Bass Concert Hall\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PkGF
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAev4K@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:The Mavericks
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAev4K\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Gruene Hall\, New Braunfels
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAev4K
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46uH@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAv0Cf@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Oakwood w/ April's Love Affair
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv0Cf\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Paper Tiger\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv0Cf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvVZa@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Hayes Carll: Grateful for Christmas Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvVZa\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Stable Hall\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvVZa
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5dIZ_4ffgKkG@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Key Glock
+DESCRIPTION:Ticket text reflects door time. This show is all ages. Everyon
+ e requires a ticket regardless of age. All support acts subject to change
+  without notice. Please note that the Mezzanine and Balcony are only acce
+ ssible by stairs. Doors 7pm Show 8pm\\n\\nhttps://www.ticketmaster.com/ke
+ y-glock-san-antonio-texas-12-12-2026/event/3A00655514D5318C\\n\\nRefreshe
+ d daily from live listings.
+LOCATION:Aztec Theatre\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/key-glock-san-antonio-texas-12-12-2026/ev
+ ent/3A00655514D5318C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA76O3@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:ZULAN
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA76O3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ogden Theatre\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA76O3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A708Qf@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Dina Martina
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A708Qf\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Union Arts Center\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A708Qf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe4Gx@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Emo Night Tour (21 and Over)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe4Gx\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:El Corazon\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe4Gx
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PIoE@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Angine de Poitrine
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PIoE\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Showbox SODO\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PIoE
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_unhi9gD@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T200000
+DTEND:20261212T223000
+SUMMARY:Christopher Titus: Doomed To Repeat
+DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
+ . www.stgpresents.org/about/safety When purchasing ADA accessible seating
+ \, please feel free to contact us by email if assistance is needed with a
+ ccommodations or companion seating\; you may reach us at accessibility@st
+ gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/christopher-titus
+ -doomed-to-repeat-seattle-washington-12-12-2026/event/0F0064DA9BB17D7B\\n
+ \\nRefreshed daily from live listings.
+LOCATION:Neptune Theatre\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/christopher-titus-doomed-to-repeat-seattl
+ e-washington-12-12-2026/event/0F0064DA9BB17D7B
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x4_x@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T210000
+DTEND:20261212T233000
 SUMMARY:D. L. Hughley
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_N\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_x\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Comedy Zone - Greenville\, Greenville
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_N
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_x
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5eVZ_p9qleab@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261211T220000
-DTEND:20261212T003000
-SUMMARY:U+Me+RNB - 21+
-DESCRIPTION:The Underground Is A General Admission Standing Room Only Venu
- e Unless Otherwise Noted. Ages 21+ Welcome Doors: 10:00pm Show: 10:00pm T
- icket prices will increase the day of the show. All dates\, acts\, and ti
- cket prices subject to change without notice. All tickets are subject to 
- applicable service fe\\n\\nhttps://www.ticketmaster.com/umernb-21-charlot
- te-north-carolina-12-11-2026/event/2D006565DDAC2258\\n\\nRefreshed daily 
- from live listings.
-LOCATION:The Underground\, Charlotte
+UID:tm-G5eVZ_fQCUMvo@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T213000
+DTEND:20261213T000000
+SUMMARY:Gianmarco Soresi: The Misery Loves Tour
+DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
+  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
+ . Note: the Carolina Theatre has the original\, historic stairs in the ba
+ lcony. Please take that into consideration when buying balcony tickets. C
+ ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/gianmarco-soresi-t
+ he-misery-loves-tour-charlotte-north-carolina-12-12-2026/event/2D0065468E
+ DB7051\\n\\nRefreshed daily from live listings.
+LOCATION:The Carolina\, Charlotte
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/umernb-21-charlotte-north-carolina-12-11-
- 2026/event/2D006565DDAC2258
+URL:https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-ch
+ arlotte-north-carolina-12-12-2026/event/2D0065468EDB7051
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QI-QGmnj2zF7y-rE@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T090000
-DTEND:20261212T113000
-SUMMARY:Rockstar Championships Pop! Greensboro
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/rockstar-championships-pop-greensboro-ticke
- ts-59HBPY?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:First Horizon Coliseum\, Greensboro
+UID:tm-G5eVZ_p5PyT-M@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T213000
+DTEND:20261213T000000
+SUMMARY:2000s Rave
+DESCRIPTION:Bag Policy: -Clear bag that does not exceed 12"x6"x12" -One ga
+ llon clear plastic bag -Small clutch bags with a max size of 4.5"x6.5" -F
+ anny packs must be clear You must have a valid physical ID to consume alc
+ ohol at The Senate. The Senate is now a cashless venue\\n\\nhttps://www.t
+ icketmaster.com/2000s-rave-columbia-south-carolina-12-12-2026/event/2D006
+ 562E5E7F877\\n\\nRefreshed daily from live listings.
+LOCATION:The Senate\, Columbia
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/rockstar-championships-pop-greensboro-
- tickets-59HBPY?ref=ticketmaster
+URL:https://www.ticketmaster.com/2000s-rave-columbia-south-carolina-12-12-
+ 2026/event/2D006562E5E7F877
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAxCf@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T100000
-DTEND:20261212T123000
-SUMMARY:Kid Hop Hooray!
+UID:tm-Z7r9jZ1AAZY0d@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261212T220000
+DTEND:20261213T003000
+SUMMARY:Capochino - Ages 21+
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAxCf\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZY0d\\n\\nRefreshed daily from 
  live listings.
-LOCATION:The Orange Peel\, Asheville
+LOCATION:The Rabbit Hole\, Charlotte
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAxCf
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZY0d
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5eVZ_f5vVtxr@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T120000
-DTEND:20261212T143000
-SUMMARY:University of South Carolina Gamecocks Women's Basketball vs. Woff
- ord Lady Terriers Basketball
-DESCRIPTION:CHILDREN AGES 2 AND UNDER ARE FREE. NO REFUNDS OR EXCHANGES. A
- LL SALES ARE FINAL. THERE IS A CLEAR BAG POLICY IN EFFECT FOR ALL EVENTS.
- \\n\\nhttps://www.ticketmaster.com/university-of-south-carolina-gamecocks
- -womens-columbia-south-carolina-12-12-2026/event/2D006542C1D2989E\\n\\nRe
- freshed daily from live listings.
-LOCATION:Colonial Life Arena\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-wo
- mens-columbia-south-carolina-12-12-2026/event/2D006542C1D2989E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_f9jgESt@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T123000
-DTEND:20261212T150000
-SUMMARY:2026 MLS Playoffs Conference Finals: Charlotte FC v Columbus Crew
-DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
- nt. You don't need to do a thing. We'll issue a refund to the [original m
- ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
- 869009) used at time of purchase\, as soon as funds are received from the
-  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/2026-mls-playoffs
- -conference-finals-charlotte-charlotte-north-carolina-12-12-2026/event/2D
- 006545DCD67CE9\\n\\nRefreshed daily from live listings.
-LOCATION:Bank of America Stadium\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/2026-mls-playoffs-conference-finals-charl
- otte-charlotte-north-carolina-12-12-2026/event/2D006545DCD67CE9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_o@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T140000
-DTEND:20261212T163000
-SUMMARY:Elf the Musical
+UID:tm-G5eVZ_9J3pJAa@whats-happening.natel628.github.io
+DTSTAMP:20261212T222915Z
+DTSTART:20261213T123000
+DTEND:20261213T150000
+SUMMARY:Skating With Santa at the Winston-Salem Fairgrounds
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_o\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_o
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70ta_@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T140000
-DTEND:20261212T163000
-SUMMARY:High Point Community Theatre: Christmas Carol (Ages 8 and Over)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70ta_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:High Point Theatre - NC\, High Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70ta_
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_o6L3kKc@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T150000
-DTEND:20261212T173000
-SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christma
- s-charlotte-north-carolina-12-12-2026/event/2D006511DF4864ED\\n\\nRefresh
- ed daily from live listings.
-LOCATION:Spectrum Center\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-chr
- istmas-charlotte-north-carolina-12-12-2026/event/2D006511DF4864ED
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_fhdK2UE@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T160000
-DTEND:20261212T183000
-SUMMARY:University of South Carolina Gamecocks Mens Basketball vs. Youngst
- own State Penguins Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/university-of-south-carolina-gamecocks-mens-co
- lumbia-south-carolina-12-12-2026/event/2D006546C34CFDA7\\n\\nRefreshed da
+ tps://www.ticketmaster.com/skating-with-santa-at-the-winstonsalem-winston
+ -salem-north-carolina-12-13-2026/event/2D006579925A6149\\n\\nRefreshed da
  ily from live listings.
-LOCATION:Colonial Life Arena\, Columbia
+LOCATION:Winston-Salem Fairgrounds\, Winston Salem
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-me
- ns-columbia-south-carolina-12-12-2026/event/2D006546C34CFDA7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAJoJ@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T160000
-DTEND:20261212T183000
-SUMMARY:Davidson College Wildcats Mens Basketball vs. South Carolina Upsta
- te Spartans Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAJoJ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John M. Belk Arena\, Davidson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJoJ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7jtGg@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T180000
-DTEND:20261212T203000
-SUMMARY:The Collingsworth Family | Christmas by Candlelight
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7jtGg\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Niswonger Performing Arts Center-TN\, Greeneville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7jtGg
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afupa0@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T190000
-DTEND:20261212T213000
-SUMMARY:The Chain - Fleetwood Mac Tribute
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/the-chain-fleetwood-the-premier-tickets/143
- 56264\\n\\nRefreshed daily from live listings.
-LOCATION:The Premier\, Hickory
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/the-chain-fleetwood-the-premier-ticket
- s/14356264
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7EfK@whats-happening.natel628.github.io
-DTSTAMP:20261211T234511Z
-DTSTART:20261212T190000
-DTEND:20261212T213000
-SUMMARY:49 Winchester
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7EfK\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Freedom Hall Civic Center-TN\, Johnson City
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7EfK
+URL:https://www.ticketmaster.com/skating-with-santa-at-the-winstonsalem-wi
+ nston-salem-north-carolina-12-13-2026/event/2D006579925A6149
 END:VEVENT
 END:VCALENDAR
