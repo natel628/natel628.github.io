@@ -6,81 +6,263 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Greenville\, SC
 X-WR-CALDESC:Upcoming events within 100 miles of Greenville\, SC.
 BEGIN:VEVENT
-UID:tm-G5eVZ_CXixe6n@whats-happening.natel628.github.io
-DTSTAMP:20261212T222915Z
-DTSTART:20261212T200000
-DTEND:20261212T223000
-SUMMARY:DILLON FENCE: Celebrating Outside In
-DESCRIPTION:Age Policy: 18+ Valid ID required for entry into venue / Under
-  18 permitted with parent (Accepted forms of ID: State-Issued ID or Drive
- r's License\, Military ID\, Passport). // The balcony is restricted to ag
- es 21+.\\n\\nhttps://www.ticketmaster.com/dillon-fence-celebrating-outsid
- e-in-charlotte-north-carolina-12-12-2026/event/2D0064EFAC8821EA\\n\\nRefr
+UID:tm-G5eVZ_KM5rxbb@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261213T200000
+DTEND:20261213T223000
+SUMMARY:Thievery Corporation
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.etix.com/ticket/p/67177553/thievery-corporation-asheville-the-o
+ range-peel\\n\\nRefreshed daily from live listings.
+LOCATION:The Orange Peel\, Asheville
+STATUS:CONFIRMED
+URL:https://www.etix.com/ticket/p/67177553/thievery-corporation-asheville-
+ the-orange-peel
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe8bw@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261213T200000
+DTEND:20261213T223000
+SUMMARY:Thievery Corporation
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe8bw\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Orange Peel\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8bw
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA77b-@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261214T110000
+DTEND:20261214T133000
+SUMMARY:Georgia Bulldogs Womens Basketball vs. South Carolina State Bulldo
+ gs Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA77b-\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Stegeman Coliseum\, Athens
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA77b-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZb4K@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261214T190000
+DTEND:20261214T213000
+SUMMARY:Bodysnatcher w/ Gideon
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZb4K\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Radio Room\, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZb4K
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_2pXVv_X@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261214T190000
+DTEND:20261214T213000
+SUMMARY:Charlotte Hornets vs. Toronto Raptors
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/charlotte-hornets-vs-toronto-raptors-charlotte
+ -north-carolina-12-14-2026/event/2D0064F5BED0167E\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Spectrum Center\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/charlotte-hornets-vs-toronto-raptors-char
+ lotte-north-carolina-12-14-2026/event/2D0064F5BED0167E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_KM5mxhZ@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261214T200000
+DTEND:20261214T223000
+SUMMARY:Thievery Corporation
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.etix.com/ticket/p/50769135/thievery-corporation-asheville-the-o
+ range-peel\\n\\nRefreshed daily from live listings.
+LOCATION:The Orange Peel\, Asheville
+STATUS:CONFIRMED
+URL:https://www.etix.com/ticket/p/50769135/thievery-corporation-asheville-
+ the-orange-peel
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe8_Z@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261214T200000
+DTEND:20261214T223000
+SUMMARY:Thievery Corporation
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe8_Z\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Orange Peel\, Asheville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8_Z
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_KS75qM0@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T110000
+DTEND:20261215T133000
+SUMMARY:Clemson University Tigers Women's Basketball vs. Western Carolina 
+ Catamounts Women's Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/clemson-university-tigers-womens-basketball-vs
+ -clemson-south-carolina-12-15-2026/event/2D00653CC42DDDE4\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Littlejohn Coliseum\, Clemson
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/clemson-university-tigers-womens-basketba
+ ll-vs-clemson-south-carolina-12-15-2026/event/2D00653CC42DDDE4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PV7M@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T183000
+DTEND:20261215T210000
+SUMMARY:Lightwire Theater???s A Very Electric Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PV7M\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Niswonger Performing Arts Center-TN\, Greeneville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PV7M
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe3jP@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T190000
+DTEND:20261215T213000
+SUMMARY:UNC Charlotte 49ers Mens Basketball vs. Iona College Gaels Mens Ba
+ sketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe3jP\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Halton Arena\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe3jP
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_KLeyolU@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T190000
+DTEND:20261215T213000
+SUMMARY:The Arrival
+DESCRIPTION:Warning: The show includes flashing lights\, strobe lights\, f
+ og/haze\, and loud music.\\n\\nhttps://www.ticketmaster.com/the-arrival-g
+ reenville-south-carolina-12-15-2026/event/2D006537C2E51AF6\\n\\nRefreshed
+  daily from live listings.
+LOCATION:Bon Secours Wellness Arena \, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-arrival-greenville-south-carolina-12-
+ 15-2026/event/2D006537C2E51AF6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA70Q3@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T190000
+DTEND:20261215T213000
+SUMMARY:East Tennessee State Buccaneers Mens Basketball vs. Northern Kentu
+ cky Norse Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA70Q3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Freedom Hall Civic Center-TN\, Johnson City
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA70Q3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvSr3@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T193000
+DTEND:20261215T220000
+SUMMARY:Ricky Skaggs & Kentucky Thunder Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvSr3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Peace Center\, Greenville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvSr3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_8QoRF-r@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T200000
+DTEND:20261215T223000
+SUMMARY:Lucy Bedroque
+DESCRIPTION:The Underground Is A General Admission Standing Room Only Venu
+ e Unless Otherwise Noted. All Ages Welcome Doors: 7:00pm Show: 8:00pm Tic
+ ket prices will increase the day of the show. All dates\, acts\, and tick
+ et prices subject to change without notice. All tickets are subject to ap
+ plicable service fees\\n\\nhttps://www.ticketmaster.com/lucy-bedroque-cha
+ rlotte-north-carolina-12-15-2026/event/2D00650691BC885E\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:The Fillmore Charlotte\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/lucy-bedroque-charlotte-north-carolina-12
+ -15-2026/event/2D00650691BC885E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_K6vf_pw@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T200000
+DTEND:20261215T223000
+SUMMARY:THE CASUALTIES: People Over Power Tour (18+)
+DESCRIPTION:Age Policy: 18+ Valid ID required for entry into venue (Accept
+ ed forms of ID: State Issued ID or Driver's License\, Military ID\, Passp
+ ort.)\\n\\nhttps://www.ticketmaster.com/the-casualties-people-over-power-
+ tour-charlotte-north-carolina-12-15-2026/event/2D006531C15195B2\\n\\nRefr
  eshed daily from live listings.
-LOCATION:Neighborhood Theatre Main Room\, Charlotte
+LOCATION:Neighborhood Theatre Tap Room\, Charlotte
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/dillon-fence-celebrating-outside-in-charl
- otte-north-carolina-12-12-2026/event/2D0064EFAC8821EA
+URL:https://www.ticketmaster.com/the-casualties-people-over-power-tour-cha
+ rlotte-north-carolina-12-15-2026/event/2D006531C15195B2
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7x4_x@whats-happening.natel628.github.io
-DTSTAMP:20261212T222915Z
-DTSTART:20261212T210000
-DTEND:20261212T233000
-SUMMARY:D. L. Hughley
+UID:tm-G5eVZ_fhdfRUW@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261215T210000
+DTEND:20261215T233000
+SUMMARY:University of South Carolina Gamecocks Mens Basketball vs. Clemson
+  University Tigers Men's Basketball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7x4_x\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Comedy Zone - Greenville\, Greenville
+ tps://www.ticketmaster.com/university-of-south-carolina-gamecocks-mens-co
+ lumbia-south-carolina-12-15-2026/event/2D006546C352FDBD\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:Colonial Life Arena\, Columbia
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4_x
+URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-me
+ ns-columbia-south-carolina-12-15-2026/event/2D006546C352FDBD
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5eVZ_fQCUMvo@whats-happening.natel628.github.io
-DTSTAMP:20261212T222915Z
-DTSTART:20261212T213000
-DTEND:20261213T000000
-SUMMARY:Gianmarco Soresi: The Misery Loves Tour
-DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
-  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
- . Note: the Carolina Theatre has the original\, historic stairs in the ba
- lcony. Please take that into consideration when buying balcony tickets. C
- ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/gianmarco-soresi-t
- he-misery-loves-tour-charlotte-north-carolina-12-12-2026/event/2D0065468E
- DB7051\\n\\nRefreshed daily from live listings.
-LOCATION:The Carolina\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/gianmarco-soresi-the-misery-loves-tour-ch
- arlotte-north-carolina-12-12-2026/event/2D0065468EDB7051
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_p5PyT-M@whats-happening.natel628.github.io
-DTSTAMP:20261212T222915Z
-DTSTART:20261212T213000
-DTEND:20261213T000000
-SUMMARY:2000s Rave
-DESCRIPTION:Bag Policy: -Clear bag that does not exceed 12"x6"x12" -One ga
- llon clear plastic bag -Small clutch bags with a max size of 4.5"x6.5" -F
- anny packs must be clear You must have a valid physical ID to consume alc
- ohol at The Senate. The Senate is now a cashless venue\\n\\nhttps://www.t
- icketmaster.com/2000s-rave-columbia-south-carolina-12-12-2026/event/2D006
- 562E5E7F877\\n\\nRefreshed daily from live listings.
-LOCATION:The Senate\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/2000s-rave-columbia-south-carolina-12-12-
- 2026/event/2D006562E5E7F877
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZY0d@whats-happening.natel628.github.io
-DTSTAMP:20261212T222915Z
-DTSTART:20261212T220000
-DTEND:20261213T003000
-SUMMARY:Capochino - Ages 21+
+UID:tm-Z7r9jZ1AA7vb7@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261216T180000
+DTEND:20261216T203000
+SUMMARY:Georgia Bulldogs Mens Basketball vs. West Georgia Wolves Mens Bask
+ etball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZY0d\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7vb7\\n\\nRefreshed daily from 
  live listings.
-LOCATION:The Rabbit Hole\, Charlotte
+LOCATION:Stegeman Coliseum\, Athens
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZY0d
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7vb7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_2pXgoQ2@whats-happening.natel628.github.io
+DTSTAMP:20261213T215715Z
+DTSTART:20261216T190000
+DTEND:20261216T213000
+SUMMARY:Charlotte Hornets vs. LA Clippers
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/charlotte-hornets-vs-la-clippers-charlotte-nor
+ th-carolina-12-16-2026/event/2D0064F5BED5168F\\n\\nRefreshed daily from l
+ ive listings.
+LOCATION:Spectrum Center\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/charlotte-hornets-vs-la-clippers-charlott
+ e-north-carolina-12-16-2026/event/2D0064F5BED5168F
 END:VEVENT
 END:VCALENDAR
