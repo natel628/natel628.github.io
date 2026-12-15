@@ -5,4 +5,36 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Online
 X-WR-CALDESC:Scheduled streams and premieres you can actually open.
+BEGIN:VEVENT
+UID:yt-RhAg1G4f8Xc@whats-happening.natel628.github.io
+DTSTAMP:20261215T021133Z
+DTSTART:20261215T160000Z
+DTEND:20261215T173000Z
+SUMMARY:THE KNOCK EM DEAD COMEDY SHOW 12/15/26 TUESDAY TRIVIA WITH DIANE F
+ OGARTY & TONY WALKER
+DESCRIPTION:Tony Walker hosts this comedy radio show every weekday from 11
+ am-1230pm. Join in for great guests\, comics and current event discussion
+ s.\n\nYour favorite comedians live from your favorite comedy club!\nGover
+ nors Comedy Club\\n\\nhttps://www.youtube.com/watch?v=RhAg1G4f8Xc\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Govs Comedy Club Podcasts
+STATUS:CONFIRMED
+URL:https://www.youtube.com/watch?v=RhAg1G4f8Xc
+END:VEVENT
+BEGIN:VEVENT
+UID:yt-P_65ALJhCUg@whats-happening.natel628.github.io
+DTSTAMP:20261215T021133Z
+DTSTART:20261229T000000Z
+DTEND:20261229T013000Z
+SUMMARY:Live With CDP Talk Show\, Guest: Belynda Cleare\, (December 28th\,
+  2026)
+DESCRIPTION:Belynda Cleare – Comedian\, Speaker\, and Mental Health Advoca
+ te\n\nBelynda Cleare is an internationally performing stand-up comedian\,
+  keynote speaker\, writer\, producer\, and retired clinical social worker
+ . Originally from Bo\\n\\nhttps://www.youtube.com/watch?v=P_65ALJhCUg\\n\
+ \nRefreshed daily from live listings.
+LOCATION:Chris Pomay Live With CDP Talk Show 
+STATUS:CONFIRMED
+URL:https://www.youtube.com/watch?v=P_65ALJhCUg
+END:VEVENT
 END:VCALENDAR
