@@ -6,103 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Austin\, TX
 X-WR-CALDESC:Upcoming events within 100 miles of Austin\, TX.
 BEGIN:VEVENT
-UID:tm-G5dIZ_GPnEdkb@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T183000
-DTEND:20261215T210000
-SUMMARY:Underoath - Define the Great Line 20th Anniversary Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.axs.com/events/1473793/underoath-tickets?skin=acllive\\n\\nRefr
- eshed daily from live listings.
-LOCATION:Austin City Limits Live at The Moody Theater\, Austin
-STATUS:CONFIRMED
-URL:https://www.axs.com/events/1473793/underoath-tickets?skin=acllive
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P3__@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T183000
-DTEND:20261215T210000
-SUMMARY:Underoath - Define the Great Line 20th Anniversary Tour
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P3__\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Austin City Limits Live at The Moody Theater\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P3__
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dIZ_bpWQgG9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T183000
-DTEND:20261215T210000
-SUMMARY:La Pastorela Folklorica
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/la-pastorela-folklorica-san-antonio-texas-12-1
- 5-2026/event/3A006585BD6B5317\\n\\nRefreshed daily from live listings.
-LOCATION:Jo Long Theatre\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/la-pastorela-folklorica-san-antonio-texas
- -12-15-2026/event/3A006585BD6B5317
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dIZ_8KmjslP@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T190000
-DTEND:20261215T213000
-SUMMARY:Pentatonix: Christmas in the City Tour 
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-austin-t
- exas-12-15-2026/event/3A006504EE731AE5\\n\\nRefreshed daily from live lis
- tings.
-LOCATION:Moody Center ATX\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-aus
- tin-texas-12-15-2026/event/3A006504EE731AE5
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7Aaw@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T190000
-DTEND:20261215T213000
-SUMMARY:Texas A&M Aggies Womens Basketball vs. Tarleton State Womens Baske
- tball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7Aaw\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Reed Arena\, College Station
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7Aaw
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZUqw@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T200000
-DTEND:20261215T223000
-SUMMARY:Wishy w/ Touch Girl Apple Blossom
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZUqw\\n\\nRefreshed daily from 
- live listings.
-LOCATION:29th Street Ballroom\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUqw
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAyvM@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T200000
-DTEND:20261215T223000
-SUMMARY:Scott Bradlee's Postmodern Jukebox
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAyvM\\n\\nRefreshed daily from 
- live listings.
-LOCATION:H-E-B Performance Hall\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAyvM
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAekGy@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T120000
 DTEND:20261216T143000
 SUMMARY:Texas Longhorns Womens Basketball VS Little Rock (TIME TBA/SUBJECT
@@ -116,7 +21,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAekGy
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4ed1d@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T170000
 DTEND:20261216T193000
 SUMMARY:San Antonio Greater Chamber Ambassador Happy Hour
@@ -130,7 +35,7 @@ URL:https://www.ticketweb.com/event/san-antonio-greater-chamber-ambassador
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-1AtZkpvGkdomYOi@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T180000
 DTEND:20261216T203000
 SUMMARY:Gabriel Iglesias
@@ -144,21 +49,8 @@ URL:https://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy
  -club-tickets/15070333?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZUAY@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Texas Longhorns Mens Basketball vs. Memphis Tigers Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZUAY\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Moody Center ATX\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUAY
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-G5dIZ_ow8oFdi@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:Austin Spurs vs Texas Legends
@@ -174,7 +66,7 @@ URL:https://www.ticketmaster.com/austin-spurs-vs-texas-legends-cedar-park-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_3I9UDkZ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:LOVB Austin Volleyball vs. LOVB Nebraska Volleyball
@@ -189,7 +81,7 @@ URL:https://www.ticketmaster.com/lovb-austin-volleyball-vs-lovb-nebraska-s
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe8b6@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T193000
 DTEND:20261216T220000
 SUMMARY:Jake Cornell
@@ -202,7 +94,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8b6
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAevf-@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T200000
 DTEND:20261216T223000
 SUMMARY:Blind Boys of Alabama & Asleep At The Wheel - Go Tell It On The Mo
@@ -215,8 +107,21 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAevf-
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZUAY@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T200000
+DTEND:20261216T223000
+SUMMARY:Texas Longhorns Mens Basketball vs. Memphis Tigers Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZUAY\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Moody Center ATX\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUAY
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAAz_4@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261216T200000
 DTEND:20261216T223000
 SUMMARY:Hill Country Revival
@@ -229,7 +134,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAz_4
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7AaS@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261217T140000
 DTEND:20261217T163000
 SUMMARY:Texas A&M Aggies Womens Basketball vs. Sam Houston State Bearkats 
@@ -243,7 +148,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7AaS
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBNpu@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261217T160000
 DTEND:20261217T183000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -257,7 +162,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QnGrR_CfP2mUBNpC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261217T170000
 DTEND:20261217T193000
 SUMMARY:Holidays at The Rock Skating Rink
@@ -271,7 +176,7 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5dIZ_Chh3lO2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
+DTSTAMP:20261216T022847Z
 DTSTART:20261217T173000
 DTEND:20261217T200000
 SUMMARY:2026 NCAA Division I Women's Volleyball National Semi-finals
@@ -283,5 +188,101 @@ LOCATION:Alamodome\, San Antonio
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/2026-ncaa-division-i-womens-volleyball-sa
  n-antonio-texas-12-17-2026/event/3A0064E6DB4AB80F
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1AtZkpvGkdomOOx@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:Gabriel Iglesias
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy-club
+ -tickets/15070343?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listi
+ ngs.
+LOCATION:Laugh Out Loud Comedy Club\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy
+ -club-tickets/15070343?REFERRAL_ID=tmfeed
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBNp2@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZz-f@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:Texas A&M Aggies Mens Basketball vs. Holy Cross Crusaders Mens Bas
+ ketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZz-f\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Reed Arena\, College Station
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz-f
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGrR_CfP2mUBNp8@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAA4o9@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T193000
+DTEND:20261217T220000
+SUMMARY:Ballet Afrique presents Duke Ellington's The Nutcracker Suite
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAA4o9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Bass Concert Hall\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA4o9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAe8b_@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T193000
+DTEND:20261217T220000
+SUMMARY:JT Parr
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe8b_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cap City Comedy Club\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8b_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P444@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261217T193000
+DTEND:20261217T220000
+SUMMARY:Rocky In Concert
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P444\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Majestic Theatre San Antonio\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P444
 END:VEVENT
 END:VCALENDAR

@@ -6,56 +6,82 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Everything
 X-WR-CALDESC:Every upcoming live listing.
 BEGIN:VEVENT
-UID:tm-1AtZk8xGkdj-3B7@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T070000
-DTEND:20261215T093000
+UID:tm-1AtZk8xGkdjTNdr@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T070000
+DTEND:20261216T093000
 SUMMARY:Ride and Dine! Hard Rock Cafe Miami and Big Bus Tours Miami
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketweb.com/event/ride-and-dine-hard-rock-hard-rock-cafe-tick
- ets/14044804?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
+ ets/14045174?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
 LOCATION:Hard Rock Cafe Miami\, Miami
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/ride-and-dine-hard-rock-hard-rock-cafe
- -tickets/14044804?REFERRAL_ID=tmfeed
+ -tickets/14045174?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1IZ_3nlo9J7@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T090000
-DTEND:20261215T113000
+UID:tm-Z7r9jZ1AAAOxp@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T090000
+DTEND:20261216T113000
+SUMMARY:Matinee: Shrek Experience in Shared Reality
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAOxp\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Cosm Dallas\, The Colony
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAOxp
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1IZ_3nl3EJ3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T090000
+DTEND:20261216T113000
 SUMMARY:SoFi Stadium Tours
 DESCRIPTION:Address: 1001 S. Stadium Drive\, Inglewood\, CA 90301 Arrival:
   Arrive at least 15 minutes before your scheduled tour. All guests must s
  ign a waiver at registration. Parking: Complimentary parking is typically
   available in Lot N. Enter via northbound Prairie Avenue and Arbor Vitae 
  Street\, then follow t\\n\\nhttps://www.ticketmaster.com/sofi-stadium-tou
- rs-inglewood-california-12-15-2026/event/0A00652AAB457984\\n\\nRefreshed 
+ rs-inglewood-california-12-16-2026/event/0A00652AAB4A7992\\n\\nRefreshed 
  daily from live listings.
 LOCATION:SoFi Stadium Tours\, Inglewood
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/sofi-stadium-tours-inglewood-california-1
- 2-15-2026/event/0A00652AAB457984
+ 2-16-2026/event/0A00652AAB4A7992
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1av0Z_9x9ZEZdG1k@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T093000
-DTEND:20261215T120000
+UID:tm-1av0Z_9x9v9ZdG1G@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T093000
+DTEND:20261216T120000
 SUMMARY:Chase Field Stadium Tours
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketmaster.com/chase-field-stadium-tours-phoenix-arizona-12-1
- 5-2026/event/1900657897027B95\\n\\nRefreshed daily from live listings.
+ 6-2026/event/1900657897057B9B\\n\\nRefreshed daily from live listings.
 LOCATION:Chase Field\, Phoenix
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/chase-field-stadium-tours-phoenix-arizona
- -12-15-2026/event/1900657897027B95
+ -12-16-2026/event/1900657897057B9B
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfG@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-Z7r9jZ1A7-Mjd@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
+SUMMARY:The SpongeBob Musical: Youth Edition
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-Mjd\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Marriott Theater - Lincolnshire IL\, Lincolnshire
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-Mjd
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Q-9tbOh8sZZvygfc@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -66,10 +92,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbsX@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-LvZ18QEC-3xsYJhRiNbwo@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -80,10 +106,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qk4nbbEibYZvnO8V@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-LvZ18Qk4nbbEibYZvnO8g@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:Banksy Museum - Flexiticket
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/banksy-museum-flexiticket-tickets-F7XJ8T?re
@@ -94,10 +120,26 @@ URL:https://www.universe.com/events/banksy-museum-flexiticket-tickets-F7XJ
  8T?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBK1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-k7vGF_A1t_BB5@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
+SUMMARY:The Museum At Bethel Woods: Story of 60s & Woodstock
+DESCRIPTION:Free parking. Due to high demand on concert days\, we strongly
+  recommend that you purchase your tickets in advance if you are planning 
+ to visit the museum on a concert day.\\n\\nhttps://www.ticketmaster.com/t
+ he-museum-at-bethel-woods-story-bethel-new-york-12-16-2026/event/00006452
+ A967AE8B\\n\\nRefreshed daily from live listings.
+LOCATION:The Museum at Bethel Woods\, Bethel
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-museum-at-bethel-woods-story-bethel-n
+ ew-york-12-16-2026/event/00006452A967AE8B
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlT2_nUFcSRWrBK8@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -108,52 +150,38 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PoFF@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-Z7r9jZ1A7PoAN@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:Dinosaur World Live!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PoFF\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PoAN\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Dinosaur World - Florida\, Plant City
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PoFF
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PoAN
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-k7vGF_A1tbnyX@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
-SUMMARY:The Museum At Bethel Woods: Story of 60s & Woodstock
-DESCRIPTION:Free parking. Due to high demand on concert days\, we strongly
-  recommend that you purchase your tickets in advance if you are planning 
- to visit the museum on a concert day.\\n\\nhttps://www.ticketmaster.com/t
- he-museum-at-bethel-woods-story-bethel-new-york-12-15-2026/event/00006452
- A962AE7E\\n\\nRefreshed daily from live listings.
-LOCATION:The Museum at Bethel Woods\, Bethel
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-museum-at-bethel-woods-story-bethel-n
- ew-york-12-15-2026/event/00006452A962AE7E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAO-J@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
-SUMMARY:Shared Reality at Cosm
+UID:tm-vvG1YZ_2S65jkM@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
+SUMMARY:Allen Americans vs Rapid City Rush - School Day Game
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAO-J\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cosm Dallas\, The Colony
+ tps://www.ticketmaster.com/allen-americans-vs-rapid-city-rush-allen-texas
+ -12-16-2026/event/0C0064FCC72DC1B7\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Credit Union of Texas Event Center\, Allen
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAO-J
+URL:https://www.ticketmaster.com/allen-americans-vs-rapid-city-rush-allen-
+ texas-12-16-2026/event/0C0064FCC72DC1B7
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTE@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T100000
-DTEND:20261215T123000
+UID:tm-LvZ18QEinHnAYDHjKPnZr@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T100000
+DTEND:20261216T123000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -164,10 +192,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfu@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T101500
-DTEND:20261215T124500
+UID:tm-LvZ18Q-9tbOh8sZZvygfm@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T101500
+DTEND:20261216T124500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -178,10 +206,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTI@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T101500
-DTEND:20261215T124500
+UID:tm-LvZ18QEinHnAYDHjKPnZL@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T101500
+DTEND:20261216T124500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -192,10 +220,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T103000
-DTEND:20261215T130000
+UID:tm-LvZ18Q-9tbOh8sZZvygfR@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -206,10 +234,28 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbsT@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T103000
-DTEND:20261215T130000
+UID:tm-1AvfZ_3GkT42iGz@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
+SUMMARY:Toby's Dinner Theatre Presents: White Christmas
+DESCRIPTION:Tuesday through Saturday Evening: Doors open at 6:00pm\, Show 
+ starts at 8:00pm. Sunday Evening: Doors open at 5:00pm\, Show starts at 7
+ :00pm. Wednesday Matinee & Sunday Brunch: Doors open at 10:30am\, Show st
+ arts at 12:30pm. Self-Served Buffet open until 40 minutes prior to show t
+ ime. Parties of 3 or l\\n\\nhttps://www.ticketmaster.com/tobys-dinner-the
+ atre-presents-white-christmas-columbia-maryland-12-16-2026/event/1500652F
+ D53EC338\\n\\nRefreshed daily from live listings.
+LOCATION:Toby's Dinner Theatre Columbia\, Columbia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/tobys-dinner-theatre-presents-white-chris
+ tmas-columbia-maryland-12-16-2026/event/1500652FD53EC338
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbw3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -220,25 +266,83 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vv17FZ_8GkRkmwlE@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T103000
-DTEND:20261215T130000
+UID:tm-Z7r9jZ1A7P0uV@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
+SUMMARY:The 2026 Christmas Show: Winter Wonderland
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P0uV\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:American Music Theatre\, Lancaster
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0uV
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvaa6@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
+SUMMARY:USA Hockey National Team Development Program vs. Muskegon Lumberja
+ cks
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvaa6\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:USA Hockey Arena\, Plymouth
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvaa6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17FZ_8GkRkRwlw@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
 SUMMARY:Walnut Street Theatre's A Christmas Carol
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketmaster.com/walnut-street-theatres-a-christmas-carol-phila
- delphia-pennsylvania-12-15-2026/event/0200650BC6BB2AE7\\n\\nRefreshed dai
+ delphia-pennsylvania-12-16-2026/event/0200650BC6BF2AF2\\n\\nRefreshed dai
  ly from live listings.
 LOCATION:Walnut Street Theatre\, Philadelphia
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/walnut-street-theatres-a-christmas-carol-
- philadelphia-pennsylvania-12-15-2026/event/0200650BC6BB2AE7
+ philadelphia-pennsylvania-12-16-2026/event/0200650BC6BF2AF2
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTt@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T103000
-DTEND:20261215T130000
+UID:tm-vvG1VZ_FEJLR_o@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
+SUMMARY:Arts Ballet Theatre - The Nutcracker: Smart Stage Matinee Series
+DESCRIPTION:To become a member of the Broward Center\, including The Parke
+ r\, and receive access to great seats and presales\, visit BrowardCenter.
+ org/Entourage today. Visit ParkerPlayhouse.com/visit before you go to the
+  show for info on parking\, dining\, concessions and premium experiences 
+ The Haller Club and The \\n\\nhttps://www.ticketmaster.com/arts-ballet-th
+ eatre-the-nutcracker-smart-ft-lauderdale-florida-12-16-2026/event/0D00648
+ 9E67EF651\\n\\nRefreshed daily from live listings.
+LOCATION:Wells Hall at The Parker\, Ft Lauderdale
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/arts-ballet-theatre-the-nutcracker-smart-
+ ft-lauderdale-florida-12-16-2026/event/0D006489E67EF651
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70N49@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
+SUMMARY:Allen Americans vs. Rapid City Rush
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70N49\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Credit Union of Texas Event Center (formerly Allen\, Allen
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70N49
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEinHnAYDHjKPnZO@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T103000
+DTEND:20261216T130000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -249,10 +353,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T104500
-DTEND:20261215T131500
+UID:tm-LvZ18Q-9tbOh8sZZvygfY@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T104500
+DTEND:20261216T131500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -263,10 +367,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTn@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T104500
-DTEND:20261215T131500
+UID:tm-LvZ18QEinHnAYDHjKPnZ-@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T104500
+DTEND:20261216T131500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -277,74 +381,71 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5eVZ_KS75qM0@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
-SUMMARY:Clemson University Tigers Women's Basketball vs. Western Carolina 
- Catamounts Women's Basketball
+UID:tm-Z7r9jZ1AAvg7Y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
+SUMMARY:Loyola Ramblers Womens Basketball vs. Northwestern Wildcats Womens
+  Basketball
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/clemson-university-tigers-womens-basketball-vs
- -clemson-south-carolina-12-15-2026/event/2D00653CC42DDDE4\\n\\nRefreshed 
- daily from live listings.
-LOCATION:Littlejohn Coliseum\, Clemson
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvg7Y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Gentile Arena\, Chicago
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/clemson-university-tigers-womens-basketba
- ll-vs-clemson-south-carolina-12-15-2026/event/2D00653CC42DDDE4
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg7Y
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1ApZk4aGkdFuyN9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
-SUMMARY:Wright State Raiders Women's Basketball vs. Canisius University Wo
- men's Basketball
+UID:tm-vvG18Z_CnhaISt@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
+SUMMARY:Chicago Wolves V Milwaukee Admirals
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/wright-state-raiders-womens-basketball-vs-dayt
- on-ohio-12-15-2026/event/16006549C83798D7\\n\\nRefreshed daily from live 
+ tps://www.ticketmaster.com/chicago-wolves-v-milwaukee-admirals-rosemont-i
+ llinois-12-16-2026/event/040064EA9B268CE9\\n\\nRefreshed daily from live 
  listings.
-LOCATION:Wright State University Nutter Center\, Dayton
+LOCATION:Allstate Arena\, Rosemont
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/wright-state-raiders-womens-basketball-vs
- -dayton-ohio-12-15-2026/event/16006549C83798D7
+URL:https://www.ticketmaster.com/chicago-wolves-v-milwaukee-admirals-rosem
+ ont-illinois-12-16-2026/event/040064EA9B268CE9
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1AtZk8xGkdh63-w@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-1AtZk8xGkdh8wPk@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:Ride and Dine with Us! Thriller Speedboat Tours
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketweb.com/event/ride-and-dine-with-us-hard-rock-cafe-ticket
- s/14039474?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
+ s/14039774?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
 LOCATION:Hard Rock Cafe Miami\, Miami
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/ride-and-dine-with-us-hard-rock-cafe-t
- ickets/14039474?REFERRAL_ID=tmfeed
+ ickets/14039774?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5dYZ_AL8g3vt@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-G5dYZ_AL8BxvU@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
 DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
   if applicable). There is a fourteen (14) ticket limit per purchaser over
   the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
  is an immersive experience that includes confetti\, pyrotechnics\, smoke 
  effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
- cular-starring-the-radio-city-new-york-new-york-12-15-2026/event/3C006457
- D0D52069\\n\\nRefreshed daily from live listings.
+ cular-starring-the-radio-city-new-york-new-york-12-16-2026/event/3C006457
+ D0EA2076\\n\\nRefreshed daily from live listings.
 LOCATION:Radio City Music Hall\, New York
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
- city-new-york-new-york-12-15-2026/event/3C006457D0D52069
+ city-new-york-new-york-12-16-2026/event/3C006457D0EA2076
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf8@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-LvZ18Q-9tbOh8sZZvygfs@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -355,10 +456,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwZ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-LvZ18QEC-3xsYJhRiNbwK@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -369,10 +470,25 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBK5@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-LvZ18QbKlF_lmuOZvOKIa@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
+SUMMARY:Museum of Chinese in America General Admission
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/museum-of-chinese-in-america-general-admiss
+ ion-tickets-PZ7R68?ref=ticketmaster\\n\\nRefreshed daily from live listin
+ gs.
+LOCATION:Museum of Chinese in America\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/museum-of-chinese-in-america-general-a
+ dmission-tickets-PZ7R68?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlT2_nUFcSRWrBKo@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -383,42 +499,50 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7o8E@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-Z7r9jZ1A7-pvz@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
+SUMMARY:Philadelphia Ballet w/ George Balanchine's The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-pvz\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Academy of Music - PA\, Philadelphia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-pvz
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7o8Y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:Joshua Live On Stage
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7o8E\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7o8Y\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Sight and Sound Theatres - PA\, Ronks
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o8E
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o8Y
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1VZ_51mS6pj@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
-SUMMARY:Slow Burn Theatre Co: Charlie and the Chocolate Factory - Smart St
- age
-DESCRIPTION:Curriculum Connections for all Smart Stage performances can be
-  found on our website: https://www.browardcenter.org/study-guides/ To bec
- ome a member of the Broward Center and receive access to great seats and 
- presales\, visit BrowardCenter.org/Entourage today. Plan your visit befor
- e you go to the show\\n\\nhttps://www.ticketmaster.com/slow-burn-theatre-
- co-charlie-and-ft-lauderdale-florida-12-15-2026/event/0D0064B2AECC759C\\n
- \\nRefreshed daily from live listings.
-LOCATION:Amaturo Theater at Broward Center\, Ft Lauderdale
+UID:tm-Z7r9jZ1AAAI7t@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
+SUMMARY:Rice Owls Mens Basketball vs. College of Biblical Studies Mens Bas
+ ketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAI7t\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Tudor Fieldhouse\, Houston
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/slow-burn-theatre-co-charlie-and-ft-laude
- rdale-florida-12-15-2026/event/0D0064B2AECC759C
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAI7t
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTl@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T110000
-DTEND:20261215T133000
+UID:tm-LvZ18QEinHnAYDHjKPnZx@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T110000
+DTEND:20261216T133000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -429,10 +553,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfo@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T111500
-DTEND:20261215T134500
+UID:tm-LvZ18Q-9tbOh8sZZvygfw@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T111500
+DTEND:20261216T134500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -443,10 +567,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTi@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T111500
-DTEND:20261215T134500
+UID:tm-LvZ18QEinHnAYDHjKPnZN@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T111500
+DTEND:20261216T134500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -457,10 +581,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf3@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T113000
-DTEND:20261215T140000
+UID:tm-LvZ18Q-9tbOh8sZZvygfS@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T113000
+DTEND:20261216T140000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -471,10 +595,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwv@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T113000
-DTEND:20261215T140000
+UID:tm-LvZ18QEC-3xsYJhRiNbwf@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T113000
+DTEND:20261216T140000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -485,10 +609,24 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTc@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T113000
-DTEND:20261215T140000
+UID:tm-Z7r9jZ1AAvg7y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T113000
+DTEND:20261216T140000
+SUMMARY:Texas Tech Red Raiders Womens Basketball vs. North Florida Ospreys
+  Women's Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvg7y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:United Supermarkets Arena\, Lubbock
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvg7y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEinHnAYDHjKPnZ0@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T113000
+DTEND:20261216T140000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -499,10 +637,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfK@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T114500
-DTEND:20261215T141500
+UID:tm-LvZ18Q-9tbOh8sZZvygfV@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T114500
+DTEND:20261216T141500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -513,10 +651,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTm@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T114500
-DTEND:20261215T141500
+UID:tm-LvZ18QEinHnAYDHjKPnZP@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T114500
+DTEND:20261216T141500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -527,10 +665,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIou@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
+UID:tm-LvZ18QlHzfb43T2F_MIoj@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -542,25 +680,24 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1AYZkfKGkdquzBV@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
-SUMMARY:Barclays Center Tours
-DESCRIPTION:All guests should arrive 15 minutes before scheduled tour time
- .\\n\\nhttps://www.ticketmaster.com/barclays-center-tours-brooklyn-new-yo
- rk-12-15-2026/event/30006513DD378EB4\\n\\nRefreshed daily from live listi
- ngs.
-LOCATION:Barclays Center\, Brooklyn
+UID:tm-Z7r9jZ1AAekGy@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
+SUMMARY:Texas Longhorns Womens Basketball VS Little Rock (TIME TBA/SUBJECT
+  TO CHANGE)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAekGy\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Moody Center ATX\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/barclays-center-tours-brooklyn-new-york-1
- 2-15-2026/event/30006513DD378EB4
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAekGy
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygff@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
+UID:tm-LvZ18Q-9tbOh8sZZvygfg@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -571,10 +708,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwe@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
+UID:tm-LvZ18QEC-3xsYJhRiNbw4@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -585,10 +722,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBKG@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
+UID:tm-LvZ18QlT2_nUFcSRWrBK3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -599,23 +736,10 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P8Pe@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
-SUMMARY:Dinosaur World Live!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P8Pe\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Dinosaur World - Kentucky\, Cave City
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P8Pe
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTR@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T120000
-DTEND:20261215T143000
+UID:tm-LvZ18QEinHnAYDHjKPnZJ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T120000
+DTEND:20261216T143000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -626,10 +750,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf4@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T121500
-DTEND:20261215T144500
+UID:tm-LvZ18Q-9tbOh8sZZvygfU@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T121500
+DTEND:20261216T144500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -640,10 +764,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTY@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T121500
-DTEND:20261215T144500
+UID:tm-LvZ18QEinHnAYDHjKPnZE@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T121500
+DTEND:20261216T144500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -654,10 +778,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T123000
-DTEND:20261215T150000
+UID:tm-LvZ18QlHzfb43T2F_MIoq@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T123000
+DTEND:20261216T150000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -669,10 +793,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfp@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T123000
-DTEND:20261215T150000
+UID:tm-LvZ18Q-9tbOh8sZZvygfM@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T123000
+DTEND:20261216T150000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -683,10 +807,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwd@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T123000
-DTEND:20261215T150000
+UID:tm-LvZ18QEC-3xsYJhRiNbwp@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T123000
+DTEND:20261216T150000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -697,10 +821,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTs@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T123000
-DTEND:20261215T150000
+UID:tm-LvZ18QEinHnAYDHjKPnZI@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T123000
+DTEND:20261216T150000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -711,10 +835,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T124500
-DTEND:20261215T151500
+UID:tm-LvZ18Q-9tbOh8sZZvygfz@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T124500
+DTEND:20261216T151500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -725,10 +849,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTw@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T124500
-DTEND:20261215T151500
+UID:tm-LvZ18QEinHnAYDHjKPnZt@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T124500
+DTEND:20261216T151500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -739,25 +863,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1kAOvPb8GA2acFQ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
-SUMMARY:UPike Women's Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/upike-womens-basketball-pikeville-kentucky-12-
- 15-2026/event/160065610F26D21A\\n\\nRefreshed daily from live listings.
-LOCATION:Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)\,
-  Pikeville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/upike-womens-basketball-pikeville-kentuck
- y-12-15-2026/event/160065610F26D21A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTsz@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-LvZ18QlHHbyjMmbN6FTsT@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:The Christmas Carnival at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
@@ -769,10 +878,10 @@ URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
  ise-museum-tickets-7PQG9Y?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIo2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-LvZ18QlHzfb43T2F_MIor@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -784,10 +893,28 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3SG@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-vvG1jZ_CMvSKbK@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Dr. Seuss' How the Grinch Stole Christmas the Musical (Chicago)
+DESCRIPTION:Add Suite Service to make your theatre experience unforgettabl
+ e. Add Suite Service to your theatre ticket: ($49 + TM fees) incl: Access
+  to private suite 45 minutes prior to showtime and at intermission\, comp
+ limentary light snacks sweet and savory\, private full service bar\, priv
+ ate restrooms\, and coa\\n\\nhttps://www.ticketmaster.com/dr-seuss-how-th
+ e-grinch-stole-chicago-illinois-12-16-2026/event/070064EDC1CD3613\\n\\nRe
+ freshed daily from live listings.
+LOCATION:James M. Nederlander Theatre\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/dr-seuss-how-the-grinch-stole-chicago-ill
+ inois-12-16-2026/event/070064EDC1CD3613
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3S-@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -799,24 +926,50 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1Ae0ZbsGkzJW3Qq@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
-SUMMARY:Backstage & Burgers
+UID:tm-Z7r9jZ1A7-M47@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Disney's Frozen the Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/backstage-burgers-hard-rock-cafe-tickets/14
- 529993?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
-LOCATION:Hard Rock Cafe Miami\, Miami
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-M47\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Marriott Theater - Lincolnshire IL\, Lincolnshire
 STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/backstage-burgers-hard-rock-cafe-ticke
- ts/14529993?REFERRAL_ID=tmfeed
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-M47
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfb@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-LvZ18QmNwZtLUaUuNjVN1@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:KSE Venue Ball Arena Tours
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36CFQ4?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Ball Arena\, Denver
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36C
+ FQ4?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZVa7@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZVa7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Arvada Center\, Arvada
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZVa7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Q-9tbOh8sZZvygfy@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -827,10 +980,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbw7@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-LvZ18QEC-3xsYJhRiNbw9@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -841,10 +994,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBKu@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-LvZ18QlT2_nUFcSRWrBKK@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -855,23 +1008,166 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZyfN@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-Z1r9uZrrZbpZ1Av0px_@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:MJ
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/mj-new-york-new-york-12-16-2026/event/Z1r9uZrr
+ ZbpZ1Av0px_\\n\\nRefreshed daily from live listings.
+LOCATION:Neil Simon Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/mj-new-york-new-york-12-16-2026/event/Z1r
+ 9uZrrZbpZ1Av0px_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ6Q7@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Galileo
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/galileo-new-y
+ ork-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ6Q7\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Shubert Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/galileo-new-york-new-york-12-16-2026/even
+ t/Z1r9uZruZqGZ1AvZ6Q7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZkqZ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Inter Alia
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/inter-alia-ne
+ w-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZkqZ\\n\\nRefreshed daily
+  from live listings.
+LOCATION:Music Box Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/inter-alia-new-york-new-york-12-16-2026/e
+ vent/Z1r9uZruZqGZ1AvZkqZ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZo-E@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:August Wilson's Seven Guitars
+DESCRIPTION:(1) Children under 5 years old will not be admitted.\\n\\nhttp
+ s://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-1
+ 2-16-2026/event/Z1r9uZruZqGZ1AvZo-E\\n\\nRefreshed daily from live listin
+ gs.
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new
+ -york-12-16-2026/event/Z1r9uZruZqGZ1AvZo-E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7068N@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Inter Alia
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7068N\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Music Box Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7068N
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P7_e@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Galileo
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P7_e\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Shubert Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P7_e
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PN79@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Other Desert Cities
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PN79\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Hudson Theatre -NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PN79
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7xF8I@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:MJ (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7xF8I\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Neil Simon Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xF8I
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAzF6@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:Imitation of Life (Appropriate for ages 12 and up)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAzF6\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Griffin Theater - The Shed\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAzF6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZyoO@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:A Christmas Carol
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZyfN\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZyoO\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Ohio Star Theater\, Sugarcreek
+LOCATION:Perelman Performing Arts Center\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZyfN
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZyoO
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTS@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T130000
-DTEND:20261215T153000
+UID:tm-Z7r9jZ1AAvF8Y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:August Wilsons Seven Guitars
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvF8Y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Lincoln Center-  Mitzi E. Newhouse\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvF8Y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEinHnAYDHjKPnZn@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -882,10 +1178,23 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Su@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T131500
-DTEND:20261215T154500
+UID:tm-Z7r9jZ1AAZOf7@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T130000
+DTEND:20261216T153000
+SUMMARY:The Outsiders (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZOf7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Orpheum Theatre-San Francisco\, San Francisco
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZOf7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3Sx@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T131500
+DTEND:20261216T154500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -897,10 +1206,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf_@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T131500
-DTEND:20261215T154500
+UID:tm-LvZ18Q-9tbOh8sZZvygfB@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T131500
+DTEND:20261216T154500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -911,10 +1220,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTV@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T131500
-DTEND:20261215T154500
+UID:tm-LvZ18QEinHnAYDHjKPnZl@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T131500
+DTEND:20261216T154500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -925,10 +1234,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5w@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5z@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -940,10 +1249,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIo8@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18QlHzfb43T2F_MIoL@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -955,10 +1264,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3SC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18Qt6lwLx2C_m0H3SN@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -970,24 +1279,25 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1AYZk4yGkd87Gg1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
-SUMMARY:November 1963
+UID:tm-1AYZk4yGkd8KjgM@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
+SUMMARY:November 1963 (Open Caption Showing)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/november-1963-middletown-new-york-12-15-2026/e
- vent/30006579D010CD4A\\n\\nRefreshed daily from live listings.
+ tps://www.ticketmaster.com/november-1963-open-caption-showing-middletown-
+ new-york-12-16-2026/event/30006579D04DCD77\\n\\nRefreshed daily from live
+  listings.
 LOCATION:The Paramount Theatre (Middletown\, NY)\, Middletown
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/november-1963-middletown-new-york-12-15-2
- 026/event/30006579D010CD4A
+URL:https://www.ticketmaster.com/november-1963-open-caption-showing-middle
+ town-new-york-12-16-2026/event/30006579D04DCD77
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfQ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18Q-9tbOh8sZZvygfD@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -998,10 +1308,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwA@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18QEC-3xsYJhRiNbwb@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -1012,36 +1322,36 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Py_w@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
-SUMMARY:An Andy & Bing Christmas
+UID:tm-Z7r9jZ1AAZ0O7@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
+SUMMARY:Singing In the Rain
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Py_w\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ0O7\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Paramount Center for the Arts - MN\, Saint Cloud
+LOCATION:Asolo Repertory Theatre\, Sarasota
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Py_w
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ0O7
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAO-V@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
-SUMMARY:Shared Reality at Cosm
+UID:tm-Z7r9jZ1A7P844@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
+SUMMARY:Mary Poppins
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAO-V\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P844\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Cosm Dallas\, The Colony
+LOCATION:Phoenix Theatre - Stephenson Theatre\, Phoenix
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAO-V
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P844
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTg@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T133000
-DTEND:20261215T160000
+UID:tm-LvZ18QEinHnAYDHjKPnZi@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1052,10 +1362,23 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T134500
-DTEND:20261215T161500
+UID:tm-Z7r9jZ1AAA44v@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T133000
+DTEND:20261216T160000
+SUMMARY:A Christmas Carol
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAA44v\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:UC Davis Health Pavilion\, Sacramento
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAA44v
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3S0@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T134500
+DTEND:20261216T161500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1067,10 +1390,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfh@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T134500
-DTEND:20261215T161500
+UID:tm-LvZ18Q-9tbOh8sZZvygfH@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T134500
+DTEND:20261216T161500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1081,10 +1404,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTU@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T134500
-DTEND:20261215T161500
+UID:tm-LvZ18QEinHnAYDHjKPnZc@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T134500
+DTEND:20261216T161500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1095,41 +1418,41 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_K@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-Z7r9jZ1A70U_f@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:Elf the Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_K\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U_f\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Barter Theatre\, Abingdon
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_K
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_f
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_ok4EkfL@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-vvG1zZ_ok4Ipfi@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:Tours: Truist Park
 DESCRIPTION:Tours begin based on the following schedule: In-Season (April-
  September/Playoffs) Monday - Saturday : 10:00am\, 11:00am\, Noon\, 1:00pm
  \, 2:00pm Sundays: 1:00pm\, 3:00pm Off-Season (Oct-Mar) Mon-Sat: 10:00am\
  , 12:00pm\, 2:00pm Tours are 90 minutes in length. No Tours are given if 
  a day game is being played\\n\\nhttps://www.ticketmaster.com/tours-truist
- -park-atlanta-georgia-12-15-2026/event/0E006511959C651F\\n\\nRefreshed da
+ -park-atlanta-georgia-12-16-2026/event/0E00651195A1652C\\n\\nRefreshed da
  ily from live listings.
 LOCATION:Truist Park\, Atlanta
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-15-2
- 026/event/0E006511959C651F
+URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-16-2
+ 026/event/0E00651195A1652C
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTsy@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-LvZ18QlHHbyjMmbN6FTwZ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:The Christmas Carnival at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
@@ -1141,10 +1464,10 @@ URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
  ise-museum-tickets-7PQG9Y?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoo@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-LvZ18QlHzfb43T2F_MIoO@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1156,10 +1479,37 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S8@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-Z7r9jZ1AAZy80@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Christmas Carol (Children under 5 are not permitted in the theat
+ er)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZy80\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Goodman Theatre - Albert\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZy80
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A700bS@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Midsummer Night's Dream
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A700bS\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Chicago Shakespeare Theater\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A700bS
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3SP@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1171,28 +1521,28 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5dYZ_AL8VevJ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-G5dYZ_AL8y3vS@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
 DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
   if applicable). There is a fourteen (14) ticket limit per purchaser over
   the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
  is an immersive experience that includes confetti\, pyrotechnics\, smoke 
  effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
- cular-starring-the-radio-city-new-york-new-york-12-15-2026/event/3C006457
- D0D02066\\n\\nRefreshed daily from live listings.
+ cular-starring-the-radio-city-new-york-new-york-12-16-2026/event/3C006457
+ D0E52073\\n\\nRefreshed daily from live listings.
 LOCATION:Radio City Music Hall\, New York
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
- city-new-york-new-york-12-15-2026/event/3C006457D0D02066
+ city-new-york-new-york-12-16-2026/event/3C006457D0E52073
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfj@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-LvZ18Q-9tbOh8sZZvygfW@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1203,10 +1553,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwk@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-LvZ18QEC-3xsYJhRiNbw_@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -1217,10 +1567,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBKC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-LvZ18QlT2_nUFcSRWrBKf@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -1231,10 +1581,587 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTM@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T140000
-DTEND:20261215T163000
+UID:tm-Z1r9uZrrZbpZ1Ae7-0k@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Lost Boys
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/the-lost-boys-new-york-new-york-12-16-2026/eve
+ nt/Z1r9uZrrZbpZ1Ae7-0k\\n\\nRefreshed daily from live listings.
+LOCATION:Palace Theatre New York\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-lost-boys-new-york-new-york-12-16-202
+ 6/event/Z1r9uZrrZbpZ1Ae7-0k
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Ae7AqF@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Schmigadoon!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/schmigadoon-new-york-new-york-12-16-2026/event
+ /Z1r9uZrrZbpZ1Ae7AqF\\n\\nRefreshed daily from live listings.
+LOCATION:Nederlander Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/schmigadoon-new-york-new-york-12-16-2026/
+ event/Z1r9uZrrZbpZ1Ae7AqF
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Av-A_3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Wicked (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/wicked-ny-new-york-new-york-12-16-2026/event/Z
+ 1r9uZrrZbpZ1Av-A_3\\n\\nRefreshed daily from live listings.
+LOCATION:Gershwin Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/wicked-ny-new-york-new-york-12-16-2026/ev
+ ent/Z1r9uZrrZbpZ1Av-A_3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17JbjM@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Much Ado About Nothing
+DESCRIPTION:(1) A prop gun is used in this production. (2) Children under 
+ 4 years old will not be admitted. (3) Herbal cigarettes are used on stage
+ . (4) No weapons permitted on the premises. No outside food or beverages\
+ , electric scooters\, e-bikes\, or battery-powered transportation devices
+ \, except when medicall\\n\\nhttps://www.ticketmaster.com/much-ado-about-
+ nothing-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17JbjM\\n\\nRefres
+ hed daily from live listings.
+LOCATION:Winter Garden Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-
+ 12-16-2026/event/Z1r9uZruZqGZ17JbjM
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17JbxF@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Outsiders
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) Herba
+ l cigarettes are used on stage. (3) No weapons permitted on the premises.
+  No outside food or beverages\, electric scooters\, e-bikes\, or battery-
+ powered transportation devices\, except when medically necessary. No bann
+ ers\, signs\, or flags. A\\n\\nhttps://www.ticketmaster.com/the-outsiders
+ -new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17JbxF\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Bernard B. Jacobs Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-outsiders-new-york-new-york-12-16-202
+ 6/event/Z1r9uZruZqGZ17JbxF
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17JejE@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Operation Mincemeat: A New Musical
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/operation-min
+ cemeat-a-new-musical-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17Jej
+ E\\n\\nRefreshed daily from live listings.
+LOCATION:John Golden Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/operation-mincemeat-a-new-musical-new-yor
+ k-new-york-12-16-2026/event/Z1r9uZruZqGZ17JejE
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ378@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Just In Time
+DESCRIPTION:(1) Children under 8 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/just-in-time-
+ new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ378\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Circle In The Square Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/just-in-time-new-york-new-york-12-16-2026
+ /event/Z1r9uZruZqGZ1AvZ378
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ3_U@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Here There Are Blueberries
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/here-there-ar
+ e-blueberries-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ3_U\\n\\
+ nRefreshed daily from live listings.
+LOCATION:Ethel Barrymore Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-y
+ ork-12-16-2026/event/Z1r9uZruZqGZ1AvZ3_U
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ68Y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Wanted
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) Herba
+ l cigarettes are used on stage. (3) No weapons permitted on the premises.
+  No outside food or beverages\, electric scooters\, e-bikes\, or battery-
+ powered transportation devices\, except when medically necessary. No bann
+ ers\, signs\, or flags. A\\n\\nhttps://www.ticketmaster.com/wanted-new-yo
+ rk-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ68Y\\n\\nRefreshed daily fro
+ m live listings.
+LOCATION:James Earl Jones Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/wanted-new-york-new-york-12-16-2026/event
+ /Z1r9uZruZqGZ1AvZ68Y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ6F0@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Buena Vista Social Club
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/buena-vista-s
+ ocial-club-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ6F0\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Gerald Schoenfeld Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york
+ -12-16-2026/event/Z1r9uZruZqGZ1AvZ6F0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ8GO@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Few Good Men
+DESCRIPTION:(1) Children under 5 years old will not be admitted.\\n\\nhttp
+ s://www.ticketmaster.com/a-few-good-men-new-york-new-york-12-16-2026/even
+ t/Z1r9uZruZqGZ1AvZ8GO\\n\\nRefreshed daily from live listings.
+LOCATION:Lincoln Center - Vivian Beaumont Theater\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/a-few-good-men-new-york-new-york-12-16-20
+ 26/event/Z1r9uZruZqGZ1AvZ8GO
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZFf0@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Maybe Happy Ending
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/maybe-happy-e
+ nding-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZFf0\\n\\nRefresh
+ ed daily from live listings.
+LOCATION:Belasco Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-1
+ 6-2026/event/Z1r9uZruZqGZ1AvZFf0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZa_3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Billy Crystal: 860
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/billy-crystal
+ -860-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZa_3\\n\\nRefreshe
+ d daily from live listings.
+LOCATION:Imperial Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-16
+ -2026/event/Z1r9uZruZqGZ1AvZa_3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZoZg@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Midnight
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/midnight-new-york-new-york-12-16-2026/event/Z1
+ r9uZruZqGZ1AvZoZg\\n\\nRefreshed daily from live listings.
+LOCATION:Daryl Roth Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/midnight-new-york-new-york-12-16-2026/eve
+ nt/Z1r9uZruZqGZ1AvZoZg
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A709vO@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Holiday Celebration
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A709vO\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Sharon L Morse Performing Arts Center\, The Villages
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A709vO
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70oGg@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Wicked
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70oGg\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Gershwin Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70oGg
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70xb4@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Much Ado About Nothing
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70xb4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Winter Garden Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xb4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P-OP@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Wanted
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P-OP\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:James Earl Jones Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P-OP
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7POpd@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Billy Crystal
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7POpd\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Imperial Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7POpd
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PYJe@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Maybe Happy Ending
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PYJe\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Belasco Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PYJe
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P_oM@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:CATS: The Jellicle Ball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P_oM\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Broadhurst Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P_oM
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Pwv8@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Outsiders
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Pwv8\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Jacobs Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pwv8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x4vV@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Hadestown
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4vV\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Walter Kerr Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4vV
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7yqo@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Buena Vista Social Club
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7yqo\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Gerald Schoenfeld Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7yqo
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAZq4@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Operation Mincemeat: A New Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAZq4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:John Golden Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAZq4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAyOp@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Lost Boys (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAyOp\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Palace Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAyOp
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZ73K@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A View from the Bridge
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ73K\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:La MaMa\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ73K
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZOC3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Christmas Carol
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZOC3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ford's Theatre\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZOC3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZexZ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:George Balanchine's The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZexZ\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:David H. Koch Theater\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZexZ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZook@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Fantasticks
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZook\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Helen Hayes Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZook
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZsGz@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Just In Time
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZsGz\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Circle in the Square Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZsGz
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAv07a@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Here There Are Blueberries
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv07a\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barrymore Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv07a
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvAFb@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Annie (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvAFb\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Goodspeed Opera House\, East Haddam
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvAFb
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvP-J@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Schmigadoon!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvP-J\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Nederlander Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvP-J
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvbZb@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Christmas Carol
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvbZb\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Lederer Theater Center -  Dowling Theater\, Providence
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvbZb
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAveF3@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Annie
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAveF3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Fulton Opera House\, Lancaster
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAveF3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvf8e@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:& Juliet
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvf8e\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Stephen Sondheim Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvf8e
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvk74@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:A Christmas Carol
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvk74\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Margeson Theater - Orlando Shakes\, Orlando
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvk74
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17GZ_oGkTFpoNp@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:The Conversation
+DESCRIPTION:Accessibility: The main lobby of the theatre is located 8 step
+ s below street level. To transport guests to the lobby comfortably and sa
+ fely\, we use a specialized LiftKar Stair Climber. If you need assistance
+  when you arrive\, our security staff-stationed outside and trained in op
+ erating the LiftKar-w\\n\\nhttps://www.ticketmaster.com/the-conversation-
+ new-york-new-york-12-16-2026/event/0300651FC85918D6\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:Astor Place Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-conversation-new-york-new-york-12-16-
+ 2026/event/0300651FC85918D6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1FZ_G2JTt1u@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:Walnut Street Theatre's Disney's FROZEN The Broadway Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/walnut-street-theatres-disneys-frozen-the-phil
+ adelphia-pennsylvania-12-16-2026/event/020064C3E6FE928D\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:Walnut Street Theatre\, Philadelphia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/walnut-street-theatres-disneys-frozen-the
+ -philadelphia-pennsylvania-12-16-2026/event/020064C3E6FE928D
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEinHnAYDHjKPnZm@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1245,10 +2172,23 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3So@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T141500
-DTEND:20261215T164500
+UID:tm-Z7r9jZ1A70t4E@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T140000
+DTEND:20261216T163000
+SUMMARY:San Francisco Ballet w/ The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70t4E\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:War Memorial Opera House\, San Francisco
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70t4E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3SJ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T141500
+DTEND:20261216T164500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1260,10 +2200,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfq@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T141500
-DTEND:20261215T164500
+UID:tm-LvZ18Q-9tbOh8sZZvygfX@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T141500
+DTEND:20261216T164500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1274,10 +2214,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTz@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T141500
-DTEND:20261215T164500
+UID:tm-LvZ18QEinHnAYDHjKPnZR@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T141500
+DTEND:20261216T164500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1288,10 +2228,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5S@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5y@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1303,10 +2243,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIo3@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18QlHzfb43T2F_MIo-@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1318,10 +2258,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S3@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18Qt6lwLx2C_m0H3SE@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1333,10 +2273,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfr@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18Q-9tbOh8sZZvygfT@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1347,10 +2287,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbw6@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18QEC-3xsYJhRiNbwQ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -1361,25 +2301,25 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-17AYv0G651iqgIW@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-17AYv0G651iLAt9@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:Popovich Comedy Pet Theater
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-1
- 2-15-2026/event/170064B2AC775A3D\\n\\nRefreshed daily from live listings.
+ 2-16-2026/event/170064B2AC7C5A57\\n\\nRefreshed daily from live listings.
 LOCATION:V Theater at Planet Hollywood Inside the Miracle Mile Mall\, Las 
  Vegas
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nev
- ada-12-15-2026/event/170064B2AC775A3D
+ ada-12-16-2026/event/170064B2AC7C5A57
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTy@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T143000
-DTEND:20261215T170000
+UID:tm-LvZ18QEinHnAYDHjKPnZY@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1390,10 +2330,28 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3SK@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T144500
-DTEND:20261215T171500
+UID:tm-vvG1IZ_plAiy5v@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T143000
+DTEND:20261216T170000
+SUMMARY:12.16 Holiday Wonderland Tour
+DESCRIPTION:Tour will begin at 2:30. Must have same day Holiday Wonderland
+  event ticket in addition to a tour ticket. All ticket holders will enter
+  Holiday Wonderland at 4:00 PM at the conclusion of the tour\, regardless
+  of the time displayed on their event ticket. Entry times cannot be chang
+ ed. Holiday Wonderla\\n\\nhttps://www.ticketmaster.com/1216-holiday-wonde
+ rland-tour-san-diego-california-12-16-2026/event/0A00656AC5B392C1\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Petco Park\, San Diego
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/1216-holiday-wonderland-tour-san-diego-ca
+ lifornia-12-16-2026/event/0A00656AC5B392C1
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3SI@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T144500
+DTEND:20261216T171500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1405,10 +2363,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfL@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T144500
-DTEND:20261215T171500
+UID:tm-LvZ18Q-9tbOh8sZZvyg4Z@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T144500
+DTEND:20261216T171500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1419,10 +2377,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTB@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T144500
-DTEND:20261215T171500
+UID:tm-LvZ18QEinHnAYDHjKPnZs@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T144500
+DTEND:20261216T171500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1433,10 +2391,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTsB@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18QlHHbyjMmbN6FTwv@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:The Christmas Carnival at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
@@ -1448,10 +2406,10 @@ URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
  ise-museum-tickets-7PQG9Y?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoK@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18QlHzfb43T2F_MIox@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1463,10 +2421,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sf@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18Qt6lwLx2C_m0H3St@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1478,10 +2436,25 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfO@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-G5eVZ_GR_2qpr@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
+SUMMARY:North Carolina Symphony - Holiday Pops
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilmingto
+ n-north-carolina-12-16-2026/event/2D0064CBD93DD59E\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Wilson Center\, CFCC\, Wilmington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilm
+ ington-north-carolina-12-16-2026/event/2D0064CBD93DD59E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Q-9tbOh8sZZvyg4v@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1492,10 +2465,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwF@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18QEC-3xsYJhRiNbwh@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -1506,10 +2479,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlT2_nUFcSRWrBK2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18QlT2_nUFcSRWrBK4@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:The Sports Museum Tour
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=t
@@ -1520,63 +2493,63 @@ URL:https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?
  ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P0uS@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-Z7r9jZ1A7P0ug@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:The 2026 Christmas Show: Winter Wonderland
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P0uS\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P0ug\\n\\nRefreshed daily from 
  live listings.
 LOCATION:American Music Theatre\, Lancaster
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0uS
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0ug
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7o8I@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-Z7r9jZ1AA7o8t@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:Joshua Live On Stage
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7o8I\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7o8t\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Sight and Sound Theatres - PA\, Ronks
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o8I
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o8t
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvI4z@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-Z7r9jZ1AAvIpZ@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:Holiday Pops
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvI4z\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvIpZ\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Boston Symphony Hall\, Boston
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvI4z
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvIpZ
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5ezZ_kEEgNKi@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-G5ezZ_kEEUNKw@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:Mac King
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/mac-king-las-vegas-nevada-12-15-2026/event/2E0
- 06469E7D634EC\\n\\nRefreshed daily from live listings.
+ tps://www.ticketmaster.com/mac-king-las-vegas-nevada-12-16-2026/event/2E0
+ 06469E7DA34F2\\n\\nRefreshed daily from live listings.
 LOCATION:Thunderland Showroom at Excalibur\, Las Vegas
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/mac-king-las-vegas-nevada-12-15-2026/even
- t/2E006469E7D634EC
+URL:https://www.ticketmaster.com/mac-king-las-vegas-nevada-12-16-2026/even
+ t/2E006469E7DA34F2
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTD@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T150000
-DTEND:20261215T173000
+UID:tm-LvZ18QEinHnAYDHjKPnZw@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1587,10 +2560,39 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S4@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T151500
-DTEND:20261215T174500
+UID:tm-Z7r9jZ1AAAoAx@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
+SUMMARY:NUTCRACKER! Magical Christmas Ballet
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAoAx\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:McCallum Theatre\, Palm Desert
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAoAx
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_fkrx9YW@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T150000
+DTEND:20261216T173000
+SUMMARY:Oregon Women's Basketball vs. University of Portland Women's Baske
+ tball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/oregon-womens-basketball-vs-university-of-euge
+ ne-oregon-12-16-2026/event/0F0065419E897C3D\\n\\nRefreshed daily from liv
+ e listings.
+LOCATION:Matthew Knight Arena\, Eugene
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/oregon-womens-basketball-vs-university-of
+ -eugene-oregon-12-16-2026/event/0F0065419E897C3D
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3Sn@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T151500
+DTEND:20261216T174500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1602,10 +2604,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf-@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T151500
-DTEND:20261215T174500
+UID:tm-LvZ18Q-9tbOh8sZZvyg4e@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T151500
+DTEND:20261216T174500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1616,10 +2618,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTH@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T151500
-DTEND:20261215T174500
+UID:tm-LvZ18QEinHnAYDHjKPnZS@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T151500
+DTEND:20261216T174500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1630,10 +2632,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5V@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18QlHz8JW9Gw3KXf5B@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1645,10 +2647,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIof@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18QlHzfb43T2F_MIoN@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1660,10 +2662,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sp@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18Qt6lwLx2C_m0H3Sl@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1675,10 +2677,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfx@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18Q-9tbOh8sZZvyg4d@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1689,10 +2691,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwa@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18QEC-3xsYJhRiNbwj@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -1703,23 +2705,23 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7o3K@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-Z7r9jZ1AA7o3f@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:Miracle of Christmas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7o3K\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7o3f\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Sight and Sound Theatres - MO\, Branson
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o3K
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o3f
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTW@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T153000
-DTEND:20261215T180000
+UID:tm-LvZ18QEinHnAYDHjKPnZV@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T153000
+DTEND:20261216T180000
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1730,10 +2732,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T154500
-DTEND:20261215T181500
+UID:tm-LvZ18Qt6lwLx2C_m0H3Si@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T154500
+DTEND:20261216T181500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1745,10 +2747,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfN@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T154500
-DTEND:20261215T181500
+UID:tm-LvZ18Q-9tbOh8sZZvyg47@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T154500
+DTEND:20261216T181500
 SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
@@ -1759,10 +2761,10 @@ URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
  m-tickets-Y5HV92?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTX@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T154500
-DTEND:20261215T181500
+UID:tm-LvZ18QEinHnAYDHjKPnZg@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T154500
+DTEND:20261216T181500
 SUMMARY:The Venetian Resort Gondolas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
@@ -1773,10 +2775,10 @@ URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
  FLDXZ?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTsD@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
+UID:tm-LvZ18QlHHbyjMmbN6FTwe@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
 SUMMARY:The Christmas Carnival at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
@@ -1788,10 +2790,10 @@ URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
  ise-museum-tickets-7PQG9Y?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIo4@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
+UID:tm-LvZ18QlHzfb43T2F_MIo0@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -1803,10 +2805,38 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sb@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
+UID:tm-LvZ18Q-9tbOh8sZZvyg4A@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
+SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
+ kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Balloon Museum NYC\, New York City
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
+ m-tickets-Y5HV92?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwq@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3Sc@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -1818,1071 +2848,39 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvypF@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:Colorado Buffaloes Womens Basketball vs. Utah Tech Trailblazers Wo
- mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvypF\\n\\nRefreshed daily from 
- live listings.
-LOCATION:CU Events Center\, Boulder
+UID:tm-1kC8v0uyGAGFDay@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
+SUMMARY:Paranormal Mind Reading Magic
+DESCRIPTION:This is a general admission venue. Seating within each section
+  is assigned upon arrival. GROUPS Orders of 20 or more should be referred
+  to the Group Sales department at EntGroupSales@Caesars.com The venue res
+ erves the right to implement security procedures designed to protect the 
+ experience for our \\n\\nhttps://www.ticketmaster.com/paranormal-mind-rea
+ ding-magic-las-vegas-nevada-12-16-2026/event/390064379C23B279\\n\\nRefres
+ hed daily from live listings.
+LOCATION:Laugh Factory at Horseshoe Las Vegas\, Las Vegas
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvypF
+URL:https://www.ticketmaster.com/paranormal-mind-reading-magic-las-vegas-n
+ evada-12-16-2026/event/390064379C23B279
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygf0@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbw1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4x1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZI@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-17AYv0G6GaF7rSF@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:Allstars of Magic
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/allstars-of-magic-las-vegas-nevada-12-15-2026/
- event/170064C24811ECC8\\n\\nRefreshed daily from live listings.
-LOCATION:V Theater at Planet Hollywood Inside the Miracle Mile Mall\, Las 
- Vegas
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/allstars-of-magic-las-vegas-nevada-12-15-
- 2026/event/170064C24811ECC8
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1kC8vN1_GAu9A3l@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
+UID:tm-1kC8vN1_GAub43R@whats-happening.natel628.github.io
+DTSTAMP:20261216T022847Z
+DTSTART:20261216T160000
+DTEND:20261216T183000
 SUMMARY:Menopause The Musical
 DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
  nt. You don't need to do a thing. We'll issue a refund to the [original m
  ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
  869009) used at time of purchase\, as soon as funds are received from the
   Event Organizer. It \\n\\nhttps://www.ticketmaster.com/menopause-the-mus
- ical-las-vegas-nevada-12-15-2026/event/390063299D5C54AB\\n\\nRefreshed da
+ ical-las-vegas-nevada-12-16-2026/event/390063299D6154AF\\n\\nRefreshed da
  ily from live listings.
 LOCATION:Harrah's Cabaret at Harrah's Las Vegas\, Las Vegas
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/menopause-the-musical-las-vegas-nevada-12
- -15-2026/event/390063299D5C54AB
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPtTT@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:The Venetian Resort Gondolas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
- ?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Gondola Ride at the Venetian\, Las Vegas
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
- FLDXZ?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7z09@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:How the Grinch Stole Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7z09\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Old Globe Theatre\, San Diego
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7z09
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvwfk@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000
-DTEND:20261215T183000
-SUMMARY:How the Grinch Stole Christmas (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvwfk\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Old Globe Theatre\, San Diego
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvwfk
-END:VEVENT
-BEGIN:VEVENT
-UID:yt-RhAg1G4f8Xc@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T160000Z
-DTEND:20261215T173000Z
-SUMMARY:THE KNOCK EM DEAD COMEDY SHOW 12/15/26 TUESDAY TRIVIA WITH DIANE F
- OGARTY & TONY WALKER
-DESCRIPTION:Tony Walker hosts this comedy radio show every weekday from 11
- am-1230pm. Join in for great guests\, comics and current event discussion
- s.\n\nYour favorite comedians live from your favorite comedy club!\nGover
- nors Comedy Club\\n\\nhttps://www.youtube.com/watch?v=RhAg1G4f8Xc\\n\\nRe
- freshed daily from live listings.
-LOCATION:Govs Comedy Club Podcasts
-STATUS:CONFIRMED
-URL:https://www.youtube.com/watch?v=RhAg1G4f8Xc
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3S_@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T161500
-DTEND:20261215T184500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfP@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T161500
-DTEND:20261215T184500
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4x5@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T161500
-DTEND:20261215T184500
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZt@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T161500
-DTEND:20261215T184500
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPnZZ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T161500
-DTEND:20261215T184500
-SUMMARY:The Venetian Resort Gondolas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
- ?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Gondola Ride at the Venetian\, Las Vegas
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
- FLDXZ?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5g@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIop@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3SQ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfJ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbw5@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4xG@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZn@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ--6@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:North Carolina Chinese Lantern Festival
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ--6\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Koka Booth Amphitheatre at Regency Park\, Cary
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ--6
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ6AK@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:IS4S Salute to Veterans Bowl: Kennesaw State vs Tulsa
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ6AK\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cramton Bowl\, Montgomery
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ6AK
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEinHnAYDHjKPnZv@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T163000
-DTEND:20261215T190000
-SUMMARY:The Venetian Resort Gondolas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-venetian-resort-gondolas-tickets-9FLDXZ
- ?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Gondola Ride at the Venetian\, Las Vegas
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-venetian-resort-gondolas-tickets-9
- FLDXZ?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sh@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T164500
-DTEND:20261215T191500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfE@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T164500
-DTEND:20261215T191500
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4xu@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T164500
-DTEND:20261215T191500
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZl@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T164500
-DTEND:20261215T191500
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTsH@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q4TKs8TpWZZvb6Px@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Light of Christmas Drive Thru
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/light-of-christmas-drive-thru-tickets-1TXL9
- D?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Guaranteed Rate Field - Parking Lot A\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/light-of-christmas-drive-thru-tickets-
- 1TXL9D?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sj@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dYZ_AL8swvO@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
-DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
-  if applicable). There is a fourteen (14) ticket limit per purchaser over
-  the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
- is an immersive experience that includes confetti\, pyrotechnics\, smoke 
- effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
- cular-starring-the-radio-city-new-york-new-york-12-15-2026/event/3C006457
- D0C72060\\n\\nRefreshed daily from live listings.
-LOCATION:Radio City Music Hall\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
- city-new-york-new-york-12-15-2026/event/3C006457D0C72060
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfI@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwG@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4xC@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZi@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIo9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-k7vGF_fhVdhYr@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Peace\, Love & Lights
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/peace-love-lights-bethel-new-york-12-15-2026/e
- vent/00006546F40DBC1E\\n\\nRefreshed daily from live listings.
-LOCATION:Bethel Woods Center for the Arts\, Bethel
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/peace-love-lights-bethel-new-york-12-15-2
- 026/event/00006546F40DBC1E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-k7vGF_pUm3jjk@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Treat Box at Peace\, Love & Lights
-DESCRIPTION:Treat Box (For 4 People) Santa can't eat all these treats alon
- e! Enjoy a specially prepared snack box during your drive. Not Available 
- for Walk-Thru Mondays.\\n\\nhttps://www.ticketmaster.com/treat-box-at-pea
- ce-love-lights-bethel-new-york-12-15-2026/event/0000656DAE49C706\\n\\nRef
- reshed daily from live listings.
-LOCATION:Bethel Woods Center for the Arts\, Bethel
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/treat-box-at-peace-love-lights-bethel-new
- -york-12-15-2026/event/0000656DAE49C706
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAOxa@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Willy Wonka & the Chocolate Factory in Shared Reality
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAOxa\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cosm Dallas\, The Colony
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAOxa
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv1akZk4_JA4vZe5e@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Winter Warm-Up
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/winter-warmup-minneapolis-minnesota-12-15-2026
- /event/06006559985541A1\\n\\nRefreshed daily from live listings.
-LOCATION:U.S. Bank Stadium\, Minneapolis
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/winter-warmup-minneapolis-minnesota-12-15
- -2026/event/06006559985541A1
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1Ae0Z_bGkIW7siQ@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Melrose Wonderland Holiday Pop-Up Bar
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/melrose-wonderland-holiday-pop-up-thunderbi
- rd-lounge-tickets/15106463?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from l
- ive listings.
-LOCATION:Thunderbird Lounge\, Phoenix
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/melrose-wonderland-holiday-pop-up-thun
- derbird-lounge-tickets/15106463?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-Wf0qvh_OZvl7HV@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:Holiday Lights at The Ballpark at America First Square
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-lights-at-the-ballpark-at-america-f
- irst-square-tickets-4VN1HK?ref=ticketmaster\\n\\nRefreshed daily from liv
- e listings.
-LOCATION:The Ballpark at America First Square\, South Jordan
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-lights-at-the-ballpark-at-amer
- ica-first-square-tickets-4VN1HK?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70N37@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:A Christmas Carol (No children under 5 permitted)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70N37\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Hale Centre Theatre - Arizona\, Gilbert
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70N37
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P_F-@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T170000
-DTEND:20261215T193000
-SUMMARY:A Christmas Carol
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P_F-\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Jewel Box at Hale Centre Theatre Sandy\, Sandy
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P_F-
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sq@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T171500
-DTEND:20261215T194500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygft@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T171500
-DTEND:20261215T194500
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4x2@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T171500
-DTEND:20261215T194500
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZc@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T171500
-DTEND:20261215T194500
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Af8y1f@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T171500
-DTEND:20261215T194500
-SUMMARY:Hundreds of Beavers (2022)
-DESCRIPTION:Attendance at the Williams Center involves risks associated wi
- th live entertainment\, including loud sound\, flashing lights and strobe
- s\, theatrical fog\, crowded spaces\, dancing\, physical contact\, slips 
- and falls\, and exposure to communicable illnesses. These conditions may 
- cause injury or illness. Pl\\n\\nhttps://www.ticketweb.com/event/hundreds
- -of-beavers-2022-williams-center-cinema-tickets/14439294\\n\\nRefreshed d
- aily from live listings.
-LOCATION:Williams Center - Cinema Underground - Rutherford\, Rutherford
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/hundreds-of-beavers-2022-williams-cent
- er-cinema-tickets/14439294
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_2MyISB9@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:FestiBull of Lights
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/festibull-of-lights-durham-north-carolina-12-1
- 5-2026/event/2D0064FDF9A33E97\\n\\nRefreshed daily from live listings.
-LOCATION:Durham Bulls Athletic Park\, Durham
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/festibull-of-lights-durham-north-carolina
- -12-15-2026/event/2D0064FDF9A33E97
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfn@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwu@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIpYHijEl8Ywn8rl@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Dazzling Nights® Orlando
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/dazzling-nights-orlando-tickets-CV9DKN?ref=
- ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Harry P. Leu Gardens\, Orlando
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/dazzling-nights-orlando-tickets-CV9DKN
- ?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4x8@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZm@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXf5U@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIob@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvdAz@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Vince Giordano
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvdAz\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Birdland\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvdAz
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4Zk4K@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Vince Giordano and the Nighthawks
-DESCRIPTION:Please be aware of the following age-related restrictions for 
- this event: Ages 10+.\\n\\nhttps://www.ticketweb.com/event/vince-giordano
- -and-the-nighthawks-birdland-theater-tickets/15006553\\n\\nRefreshed dail
- y from live listings.
-LOCATION:Birdland Theater\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-bird
- land-theater-tickets/15006553
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3Sr@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Afuo_7@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:A Charlie Brown Christmas Happy Hour! ft. The Kevin Fort Trio
-DESCRIPTION:Thank you for purchasing a ticket to FITZGERALDS! If you selec
- ted Will Call\, you'll check in at the entrance when doors open for the s
- how. Please have an ID ready. If the event is General Admission\, there i
- s no Reserved Seating. Under 21 ok if accompanied by parent or guardian. 
- Tickets are NOT maile\\n\\nhttps://www.ticketweb.com/event/a-charlie-brow
- n-christmas-happy-fitzgeralds-sidebar-tickets/14351644\\n\\nRefreshed dai
- ly from live listings.
-LOCATION:FITZGERALDS SIDEBAR\, Berwyn
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/a-charlie-brown-christmas-happy-fitzge
- ralds-sidebar-tickets/14351644
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv16kZkfMJ_ZA51FG1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Omaha Women's Basketball v Northern Colorado
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/omaha-womens-basketball-v-northern-colorado-om
- aha-nebraska-12-15-2026/event/06006537999A97B9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Baxter Arena\, Omaha
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/omaha-womens-basketball-v-northern-colora
- do-omaha-nebraska-12-15-2026/event/06006537999A97B9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-Wf0qvh_OZvl7Hg@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T173000
-DTEND:20261215T200000
-SUMMARY:Holiday Lights at The Ballpark at America First Square
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-lights-at-the-ballpark-at-america-f
- irst-square-tickets-4VN1HK?ref=ticketmaster\\n\\nRefreshed daily from liv
- e listings.
-LOCATION:The Ballpark at America First Square\, South Jordan
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-lights-at-the-ballpark-at-amer
- ica-first-square-tickets-4VN1HK?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q-9tbOh8sZZvygfl@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T174500
-DTEND:20261215T201500
-SUMMARY:DAYDREAM | Air Becomes Art - Balloon Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/daydream-air-becomes-art-balloon-museum-tic
- kets-Y5HV92?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Balloon Museum NYC\, New York City
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/daydream-air-becomes-art-balloon-museu
- m-tickets-Y5HV92?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QIpYHijEl8Ywn8ri@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T174500
-DTEND:20261215T201500
-SUMMARY:Dazzling Nights® Orlando
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/dazzling-nights-orlando-tickets-CV9DKN?ref=
- ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Harry P. Leu Gardens\, Orlando
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/dazzling-nights-orlando-tickets-CV9DKN
- ?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QR_jV1O991NJQ4xo@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T174500
-DTEND:20261215T201500
-SUMMARY:La Posada Christmas Bar - NYC
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z40WMF?
- ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:NexoNYC\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/la-posada-christmas-bar-nyc-tickets-Z4
- 0WMF?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QRfjFhefZRfY6DZR@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T174500
-DTEND:20261215T201500
-SUMMARY:Frosty's Christmas Bar - NYC Times Square 🗽🎄
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/frostys-christmas-bar-nyc-times-square-tick
- ets-N45K1P?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Dramma Nightclub\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/frostys-christmas-bar-nyc-times-square
- -tickets-N45K1P?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3SL@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T174500
-DTEND:20261215T201500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_4mLqh8p@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T180000
-DTEND:20261215T203000
-SUMMARY:Smokies Winter Wonderland Light Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-light-show-knoxville
- -tennessee-12-15-2026/event/1B00655B9F75B416\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
- ville-tennessee-12-15-2026/event/1B00655B9F75B416
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_pCuUJk1@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T180000
-DTEND:20261215T203000
-SUMMARY:Smokies Winter Wonderland Train Ride
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knoxville
- -tennessee-12-15-2026/event/1B0065638DDA618A\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
- ville-tennessee-12-15-2026/event/1B0065638DDA618A
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70FGs@whats-happening.natel628.github.io
-DTSTAMP:20261215T021133Z
-DTSTART:20261215T180000
-DTEND:20261215T203000
-SUMMARY:Robert Glasper: Early Show (21+ Event)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70FGs\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Nectar Lounge\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70FGs
+ -16-2026/event/390063299D6154AF
 END:VEVENT
 END:VCALENDAR
