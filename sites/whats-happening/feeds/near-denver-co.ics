@@ -6,35 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Denver\, CO
 X-WR-CALDESC:Upcoming events within 100 miles of Denver\, CO.
 BEGIN:VEVENT
-UID:tm-LvZ18QmNwZtLUaUuNjVN1@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
-DTSTART:20261216T130000
-DTEND:20261216T153000
-SUMMARY:KSE Venue Ball Arena Tours
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36CFQ4?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Ball Arena\, Denver
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36C
- FQ4?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZVa7@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
-DTSTART:20261216T130000
-DTEND:20261216T153000
-SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZVa7\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Arvada Center\, Arvada
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZVa7
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-rZ7HnEZ1AfAKef@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T180000
 DTEND:20261216T203000
 SUMMARY:Ladies Night 2026
@@ -50,7 +23,7 @@ URL:https://www.ticketweb.com/event/ladies-night-2026-stampede-tickets/141
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70vOV@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T180000
 DTEND:20261216T203000
 SUMMARY:Ladies Night at Stampede
@@ -63,7 +36,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70vOV
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4Za0S@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:Shimmy Shakin' Blues
@@ -79,7 +52,7 @@ URL:https://www.ticketweb.com/event/shimmy-shakin-blues-la-rumba-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_CBwzyWr@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:Colorado Avalanche v New York Islanders
@@ -97,7 +70,7 @@ URL:https://www.ticketmaster.com/colorado-avalanche-v-new-york-islanders-d
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZy1Z@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:A Christmas Carol
@@ -110,7 +83,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZy1Z
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZz8M@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T190000
 DTEND:20261216T213000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -123,7 +96,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz8M
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7J__Y@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T190500
 DTEND:20261216T213500
 SUMMARY:Colorado Eagles vs. San Diego Gulls
@@ -136,7 +109,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J__Y
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70JuN@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T193000
 DTEND:20261216T220000
 SUMMARY:Colorado Symphony Orchestra presents John Denver - A Rocky Mountai
@@ -150,7 +123,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70JuN
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7JfuF@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T193000
 DTEND:20261216T220000
 SUMMARY:Cirque Musica Holiday Wonderland
@@ -163,7 +136,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7JfuF
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70xud@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T193000
 DTEND:20261216T220000
 SUMMARY:Colorado Ballet presents The Nutcracker
@@ -176,7 +149,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xud
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv3bP@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T193000
 DTEND:20261216T220000
 SUMMARY:What a Glorious Feeling
@@ -189,7 +162,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3bP
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1AfxAZN@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261216T200000
 DTEND:20261216T223000
 SUMMARY:Goth Night hosted by Gotica Nouveau
@@ -205,7 +178,7 @@ URL:https://www.ticketweb.com/event/goth-night-hosted-by-gotica-vultures-t
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70JGS@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:Colorado Symphony Orchestra presents Holiday Brass
@@ -218,7 +191,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70JGS
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_8mM45Oh@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:Denver Nuggets v Atlanta Hawks
@@ -236,7 +209,7 @@ URL:https://www.ticketmaster.com/denver-nuggets-v-atlanta-hawks-denver-col
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ_fo@whats-happening.natel628.github.io
-DTSTAMP:20261216T022847Z
+DTSTAMP:20261216T172449Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:A Christmas Carol
@@ -246,5 +219,50 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Denver Center for the Performing Arts\, Denver
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ_fo
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAv-Ff@whats-happening.natel628.github.io
+DTSTAMP:20261216T172449Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hedwig And The Angry Inch 25th Anniversary Movie Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv-Ff\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Oriental Theatre-CO\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv-Ff
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1A47A-N@whats-happening.natel628.github.io
+DTSTAMP:20261216T172449Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Tonight at the Improv featuring: De Kelley\, Christina Vasili\, Br
+ ad Bellanger\, Ricky Ramos\, Anthony Crawford & more!
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ . Seating: All seating is first come\, first served at Management's discr
+ etion. All tables\, in\\n\\nhttps://www.ticketweb.com/event/tonight-at-th
+ e-improv-featuring-denver-improv-tickets/15105863\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Denver Improv\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/tonight-at-the-improv-featuring-denver
+ -improv-tickets/15105863
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZz8z@whats-happening.natel628.github.io
+DTSTAMP:20261216T172449Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZz8z\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Arvada Center\, Arvada
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz8z
 END:VEVENT
 END:VCALENDAR
