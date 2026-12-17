@@ -6,25 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Comedy
 X-WR-CALDESC:Upcoming comedy.
 BEGIN:VEVENT
-UID:tm-G5eVZ_GR_2qpr@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T150000
-DTEND:20261216T173000
-SUMMARY:North Carolina Symphony - Holiday Pops
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilmingto
- n-north-carolina-12-16-2026/event/2D0064CBD93DD59E\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Wilson Center\, CFCC\, Wilmington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilm
- ington-north-carolina-12-16-2026/event/2D0064CBD93DD59E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwh@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T150000
-DTEND:20261216T173000
+UID:tm-LvZ18QEC-3xsYJhRiNbwJ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T110000
+DTEND:20261217T133000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -35,154 +20,28 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P0ug@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T150000
-DTEND:20261216T173000
-SUMMARY:The 2026 Christmas Show: Winter Wonderland
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P0ug\\n\\nRefreshed daily from 
- live listings.
-LOCATION:American Music Theatre\, Lancaster
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0ug
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5ezZ_kEEUNKw@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T150000
-DTEND:20261216T173000
-SUMMARY:Mac King
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/mac-king-las-vegas-nevada-12-16-2026/event/2E0
- 06469E7DA34F2\\n\\nRefreshed daily from live listings.
-LOCATION:Thunderland Showroom at Excalibur\, Las Vegas
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/mac-king-las-vegas-nevada-12-16-2026/even
- t/2E006469E7DA34F2
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAoAx@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T150000
-DTEND:20261216T173000
-SUMMARY:NUTCRACKER! Magical Christmas Ballet
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAoAx\\n\\nRefreshed daily from 
- live listings.
-LOCATION:McCallum Theatre\, Palm Desert
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAoAx
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwj@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T153000
-DTEND:20261216T180000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7o3f@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T153000
-DTEND:20261216T180000
-SUMMARY:Miracle of Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7o3f\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Sight and Sound Theatres - MO\, Branson
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o3f
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwq@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T160000
-DTEND:20261216T183000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1kC8vN1_GAub43R@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T160000
-DTEND:20261216T183000
-SUMMARY:Menopause The Musical
-DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
- nt. You don't need to do a thing. We'll issue a refund to the [original m
- ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
- 869009) used at time of purchase\, as soon as funds are received from the
-  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/menopause-the-mus
- ical-las-vegas-nevada-12-16-2026/event/390063299D6154AF\\n\\nRefreshed da
- ily from live listings.
-LOCATION:Harrah's Cabaret at Harrah's Las Vegas\, Las Vegas
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/menopause-the-musical-las-vegas-nevada-12
- -16-2026/event/390063299D6154AF
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7sv-@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T160000
-DTEND:20261216T183000
-SUMMARY:How the Grinch Stole Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7sv-\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Old Globe Theatre\, San Diego
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7sv-
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwr@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T163000
-DTEND:20261216T190000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5dYZ_AL8Uxvi@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T170000
-DTEND:20261216T193000
+UID:tm-G5dYZ_ALoZxeZ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T110000
+DTEND:20261217T133000
 SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
 DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
   if applicable). There is a fourteen (14) ticket limit per purchaser over
   the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
  is an immersive experience that includes confetti\, pyrotechnics\, smoke 
  effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
- cular-starring-the-radio-city-new-york-new-york-12-16-2026/event/3C006457
- D0DA206C\\n\\nRefreshed daily from live listings.
+ cular-starring-the-radio-city-new-york-new-york-12-17-2026/event/3C006457
+ D1022080\\n\\nRefreshed daily from live listings.
 LOCATION:Radio City Music Hall\, New York
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
- city-new-york-new-york-12-16-2026/event/3C006457D0DA206C
+ city-new-york-new-york-12-17-2026/event/3C006457D1022080
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwL@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T170000
-DTEND:20261216T193000
+UID:tm-LvZ18QEC-3xsYJhRiNbwE@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T113000
+DTEND:20261217T140000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -193,43 +52,10 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZ4ZF@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T170000
-DTEND:20261216T193000
-SUMMARY:A Kidman Carol
-DESCRIPTION:(1) A Kidman Carol contains Adult Language and Themes. (Swear 
- words\, simulated sex acts\, etc.) (2) A simulated gun is used in this pr
- oduction. (3) Children under 4 years old will not be admitted. (4) E-ciga
- rettes are used on stage. (5) No weapons permitted on the premises. No ou
- tside food or beverag\\n\\nhttps://www.ticketmaster.com/a-kidman-carol-ne
- w-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ4ZF\\n\\nRefreshed daily
-  from live listings.
-LOCATION:New World Stages - Stage 3\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/a-kidman-carol-new-york-new-york-12-16-20
- 26/event/Z1r9uZruZqGZ1AvZ4ZF
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-k7vGF_3R29WL5@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T170000
-DTEND:20261216T193000
-SUMMARY:Brice & Wen Present: Season 51 Finale Party
-DESCRIPTION:DOORS - 5:00 PM SHOW - 6:00PM SHOWTIME IS SUBJECT TO CHANGE Ag
- e Restriction: 16+ Unless Accompanied by a Guardian\\n\\nhttps://www.tick
- etmaster.com/brice-wen-present-season-51-finale-new-york-new-york-12-16-2
- 026/event/0000652BCF5FD7CB\\n\\nRefreshed daily from live listings.
-LOCATION:Gramercy Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/brice-wen-present-season-51-finale-new-yo
- rk-new-york-12-16-2026/event/0000652BCF5FD7CB
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwO@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T173000
-DTEND:20261216T200000
+UID:tm-LvZ18QEC-3xsYJhRiNbwI@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T120000
+DTEND:20261217T143000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -240,69 +66,23 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PPkd@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T173000
-DTEND:20261216T200000
-SUMMARY:Cirque du Soleil: Drawn to Life
+UID:tm-Z7r9jZ1A7P8P8@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T120000
+DTEND:20261217T143000
+SUMMARY:Dinosaur World Live!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PPkd\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P8P8\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Walt Disney World\, Orlando
+LOCATION:Dinosaur World - Kentucky\, Cave City
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PPkd
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P8P8
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-1AtZkpvGkdomYOi@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T180000
-DTEND:20261216T203000
-SUMMARY:Gabriel Iglesias
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy-club
- -tickets/15070333?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listi
- ngs.
-LOCATION:Laugh Out Loud Comedy Club\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy
- -club-tickets/15070333?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70vOV@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T180000
-DTEND:20261216T203000
-SUMMARY:Ladies Night at Stampede
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70vOV\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Stampede - Aurora\, Aurora
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70vOV
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AvfZ_3GkToXDY9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T180000
-DTEND:20261216T203000
-SUMMARY:Toby's Dinner Theatre Presents: White Christmas
-DESCRIPTION:Tuesday through Saturday Evening: Doors open at 6:00pm\, Show 
- starts at 8:00pm. Sunday Evening: Doors open at 5:00pm\, Show starts at 7
- :00pm. Wednesday Matinee & Sunday Brunch: Doors open at 10:30am\, Show st
- arts at 12:30pm. Self-Served Buffet open until 40 minutes prior to show t
- ime. Parties of 3 or l\\n\\nhttps://www.ticketmaster.com/tobys-dinner-the
- atre-presents-white-christmas-columbia-maryland-12-16-2026/event/1500652F
- D1FBBC17\\n\\nRefreshed daily from live listings.
-LOCATION:Toby's Dinner Theatre Columbia\, Columbia
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tobys-dinner-theatre-presents-white-chris
- tmas-columbia-maryland-12-16-2026/event/1500652FD1FBBC17
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbw-@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T180000
-DTEND:20261216T203000
+UID:tm-LvZ18QEC-3xsYJhRiNbwt@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T123000
+DTEND:20261217T150000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -313,10 +93,23 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwx@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T183000
-DTEND:20261216T210000
+UID:tm-Z7r9jZ1A7-M4A@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:Disney's Frozen the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-M4A\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Marriott Theater - Lincolnshire IL\, Lincolnshire
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-M4A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwn@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
 SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
@@ -327,1186 +120,168 @@ URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
  NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70d40@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T183000
-DTEND:20261216T210000
-SUMMARY:Sammy Obeid
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70d40\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Goodnights Comedy Club\, Raleigh
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70d40
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1Ae0Z_9Gkzg4s3y@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T183000
-DTEND:20261216T210000
-SUMMARY:Test Your Mic
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/1504
- 5343?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
-LOCATION:Arlington Improv\, Arlington
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets
- /15045343?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZz8M@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZz8M\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Arvada Center\, Arvada
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz8M
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1HZ_pMoiQnt@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Puget Sound Revels: The Midwinter Revels
-DESCRIPTION:The Rialto Theater has ADA seating available on the main floor
-  only\, the balcony seating is not ADA accessible. The Rialto Theater doe
- s not have an elevator. Please contact the box office at 253-591-5894 for
-  questions regarding ADA seating. Everyone entering the theater must have
-  a ticket regardless\\n\\nhttps://www.ticketmaster.com/puget-sound-revels
- -the-midwinter-revels-tacoma-washington-12-16-2026/event/0F00656DD1B1AAA9
- \\n\\nRefreshed daily from live listings.
-LOCATION:Rialto Theater\, Tacoma
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/puget-sound-revels-the-midwinter-revels-t
- acoma-washington-12-16-2026/event/0F00656DD1B1AAA9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-17A8v0G6CTBuezO@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Washington Ballet's Nutcracker
-DESCRIPTION:LATECOMERS may be asked to wait in the lobby for appropriate b
- reak in the show. NO ELEVATOR - All Balcony & Suite seating requires clim
- bing stairs\, as there are no elevators in the Theatre. Only bags 12" x 6
- " x 12" or smaller are permitted. No backpacks allowed. EVERYONE regardle
- ss of age\, requires \\n\\nhttps://www.ticketmaster.com/the-washington-ba
- llets-nutcracker-washington-district-of-columbia-12-16-2026/event/150064E
- FFA342E20\\n\\nRefreshed daily from live listings.
-LOCATION:Warner Theatre\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-washington-ballets-nutcracker-washing
- ton-district-of-columbia-12-16-2026/event/150064EFFA342E20
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1A4ZkfKGke0JIdC@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Handel's Messiah
-DESCRIPTION:NO BAGS larger than 18 x 16 x 8 inches. All Terrace seats requ
- ire climbing stairs. There are no elevators in the Auditorium. All patron
- s\, regardless of age\, must have a ticket for admission. Notice of Infor
- mation Sharing: By purchasing a ticket to this event\, you acknowledge th
- at The George Washingt\\n\\nhttps://www.ticketmaster.com/handels-messiah-
- washington-district-of-columbia-12-16-2026/event/15006513A49A80CE\\n\\nRe
- freshed daily from live listings.
-LOCATION:Lisner Auditorium\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/handels-messiah-washington-district-of-co
- lumbia-12-16-2026/event/15006513A49A80CE
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AdZZ_4GklCWy5d@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Slam Frank
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/slam-frank-new-york-new-york-12-16-2026/event/
- 3000655ACEF792C3\\n\\nRefreshed daily from live listings.
-LOCATION:Orpheum Theatre NYC\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/slam-frank-new-york-new-york-12-16-2026/e
- vent/3000655ACEF792C3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AvbZ_4GkSdC9I4@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Lexington Ballet Company presents The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/lexington-ballet-company-presents-the-nutcrack
- er-lexington-kentucky-12-16-2026/event/1600655CC3397A15\\n\\nRefreshed da
- ily from live listings.
-LOCATION:Lexington Opera House\, Lexington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/lexington-ballet-company-presents-the-nut
- cracker-lexington-kentucky-12-16-2026/event/1600655CC3397A15
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AvfZ_3GklvZWU7@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:BISFA's Holiday Spectacular
-DESCRIPTION:We are a cashless venue at Concessions & Box Office. Only debi
- t or credit cards will be accepted. Lobby Doors & Box Office Open 1 hour 
- prior to showtime for ticketing support concessions will also be open. Ti
- cket Scanning & Seating will begin 30 minutes prior to showtime. For more
-  details about our \\n\\nhttps://www.ticketmaster.com/bisfas-holiday-spec
- tacular-hagerstown-maryland-12-16-2026/event/1500652AC103DD84\\n\\nRefres
- hed daily from live listings.
-LOCATION:The Maryland Theatre\, Hagerstown
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/bisfas-holiday-spectacular-hagerstown-mar
- yland-12-16-2026/event/1500652AC103DD84
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AvfZ_oGkXL1gtN@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour
-DESCRIPTION:Tickets are non-transferable until 72 hours prior to the show 
- time. Any tickets suspected of being purchased for the sole purpose of re
- selling can be cancelled at the discretion of 9:30 Club / Ticketmaster\, 
- and buyers may be denied future ticket purchases for I.M.P. shows. Openin
- g acts\, door times\, \\n\\nhttps://www.ticketmaster.com/matt-rogers-this
- -time-its-really-washington-district-of-columbia-12-16-2026/event/1500651
- F9F2B5A63\\n\\nRefreshed daily from live listings.
-LOCATION:9:30 CLUB\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/matt-rogers-this-time-its-really-washingt
- on-district-of-columbia-12-16-2026/event/1500651F9F2B5A63
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_uDNMXq5@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Carolina Ballet Presents the Nutcracker
-DESCRIPTION:Everyone that enters the theater is required to have a ticket 
- regardless of age.\\n\\nhttps://www.ticketmaster.com/carolina-ballet-pres
- ents-the-nutcracker-raleigh-north-carolina-12-16-2026/event/2D0064DEE3DFE
- 74B\\n\\nRefreshed daily from live listings.
-LOCATION:Martin Marietta Center for the Performing Arts\, Raleigh
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/carolina-ballet-presents-the-nutcracker-r
- aleigh-north-carolina-12-16-2026/event/2D0064DEE3DFE74B
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZbzm4oixZ@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Charleston Christmas Special - KIDS FREE NIGHT
-DESCRIPTION:Doors at 6:00 pm | Show at 7:00 pm ACCESSIBILITY - Accessible 
- seating is available online through Ticketmaster by filtering on the ADA 
- Icon and selecting Accessible Seats or in person or over the phone via Th
- e Charleston Music Hall box office during business hours. The Charleston 
- Music Hall does NOT\\n\\nhttps://www.ticketmaster.com/the-charleston-chri
- stmas-special-kids-free-charleston-south-carolina-12-16-2026/event/2D0063
- 8B9546C880\\n\\nRefreshed daily from live listings.
-LOCATION:The Charleston Music Hall\, Charleston
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-charleston-christmas-special-kids-fre
- e-charleston-south-carolina-12-16-2026/event/2D00638B9546C880
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QEC-3xsYJhRiNbwN@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Banksy Museum New York!
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
- ef=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:Banksy Museum New York\, New York
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
- NY0?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1Ae78Z8@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Lion King (New York\, NY)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/the-lion-king-new-york-ny-new-york-new-york-12
- -16-2026/event/Z1r9uZrrZbpZ1Ae78Z8\\n\\nRefreshed daily from live listing
- s.
-LOCATION:Minskoff Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-lion-king-new-york-ny-new-york-new-yo
- rk-12-16-2026/event/Z1r9uZrrZbpZ1Ae78Z8
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1AeFoqe@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Six (New York\, NY)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-16-2026/e
- vent/Z1r9uZrrZbpZ1AeFoqe\\n\\nRefreshed daily from live listings.
-LOCATION:Lena Horne Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-16-2
- 026/event/Z1r9uZrrZbpZ1AeFoqe
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1Aev78U@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Stranger Things: The First Shadow
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/stranger-things-the-first-shadow-new-york-new-
- york-12-16-2026/event/Z1r9uZrrZbpZ1Aev78U\\n\\nRefreshed daily from live 
- listings.
-LOCATION:Marquis Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/stranger-things-the-first-shadow-new-york
- -new-york-12-16-2026/event/Z1r9uZrrZbpZ1Aev78U
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1Av-A_d@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Wicked (NY)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/wicked-ny-new-york-new-york-12-16-2026/event/Z
- 1r9uZrrZbpZ1Av-A_d\\n\\nRefreshed daily from live listings.
-LOCATION:Gershwin Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/wicked-ny-new-york-new-york-12-16-2026/ev
- ent/Z1r9uZrrZbpZ1Av-A_d
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1Av0p06@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:MJ
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/mj-new-york-new-york-12-16-2026/event/Z1r9uZrr
- ZbpZ1Av0p06\\n\\nRefreshed daily from live listings.
-LOCATION:Neil Simon Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/mj-new-york-new-york-12-16-2026/event/Z1r
- 9uZrrZbpZ1Av0p06
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZrrZbpZ1Avqe_s@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Hamilton (NY)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/hamilton-ny-new-york-new-york-12-16-2026/event
- /Z1r9uZrrZbpZ1Avqe_s\\n\\nRefreshed daily from live listings.
-LOCATION:Richard Rodgers Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/hamilton-ny-new-york-new-york-12-16-2026/
- event/Z1r9uZrrZbpZ1Avqe_s
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ17JdZ7@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Great Gatsby
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) Herba
- l cigarettes are used on stage. (3) No weapons permitted on the premises.
-  No outside food or beverages\, electric scooters\, e-bikes\, or battery-
- powered transportation devices\, except when medically necessary. No bann
- ers\, signs\, or flags. A\\n\\nhttps://www.ticketmaster.com/the-great-gat
- sby-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17JdZ7\\n\\nRefreshed 
- daily from live listings.
-LOCATION:Broadway Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-great-gatsby-new-york-new-york-12-16-
- 2026/event/Z1r9uZruZqGZ17JdZ7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ17PPpd@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Little Shop Of Horrors
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/little-shop-o
- f-horrors-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ17PPpd\\n\\nRefr
- eshed daily from live listings.
-LOCATION:Westside Theatre Upstairs\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/little-shop-of-horrors-new-york-new-york-
- 12-16-2026/event/Z1r9uZruZqGZ17PPpd
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZ3_M@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Here There Are Blueberries
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/here-there-ar
- e-blueberries-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ3_M\\n\\
- nRefreshed daily from live listings.
-LOCATION:Ethel Barrymore Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-y
- ork-12-16-2026/event/Z1r9uZruZqGZ1AvZ3_M
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZ3aA@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Clifford Odets' Awake and Sing!
-DESCRIPTION:(1) Children under 4 years old will not be admitted.\\n\\nhttp
- s://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-new-york-
- 12-16-2026/event/Z1r9uZruZqGZ1AvZ3aA\\n\\nRefreshed daily from live listi
- ngs.
-LOCATION:Samuel J Friedman Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-ne
- w-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ3aA
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZ6qt@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Galileo
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/galileo-new-y
- ork-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZ6qt\\n\\nRefreshed daily fr
- om live listings.
-LOCATION:Shubert Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/galileo-new-york-new-york-12-16-2026/even
- t/Z1r9uZruZqGZ1AvZ6qt
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZFfJ@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Maybe Happy Ending
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/maybe-happy-e
- nding-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZFfJ\\n\\nRefresh
- ed daily from live listings.
-LOCATION:Belasco Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-1
- 6-2026/event/Z1r9uZruZqGZ1AvZFfJ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZa_4@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Billy Crystal: 860
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/billy-crystal
- -860-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZa_4\\n\\nRefreshe
- d daily from live listings.
-LOCATION:Imperial Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-16
- -2026/event/Z1r9uZruZqGZ1AvZa_4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZak7@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Play That Goes Wrong
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/the-play-that
- -goes-wrong-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZak7\\n\\nR
- efreshed daily from live listings.
-LOCATION:New World Stages - Stage 4\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-play-that-goes-wrong-new-york-new-yor
- k-12-16-2026/event/Z1r9uZruZqGZ1AvZak7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZf4J@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:It's a Wonderful Life: A Live Radio Play
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/its-a-wonderf
- ul-life-a-live-new-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZf4J\\n\
- \nRefreshed daily from live listings.
-LOCATION:Broadhurst Theatre \, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/its-a-wonderful-life-a-live-new-york-new-
- york-12-16-2026/event/Z1r9uZruZqGZ1AvZf4J
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZkqv@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Inter Alia
-DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) No we
- apons permitted on the premises. No outside food or beverages\, electric 
- scooters\, e-bikes\, or battery-powered transportation devices\, except w
- hen medically necessary. No banners\, signs\, or flags. All items are sub
- ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/inter-alia-ne
- w-york-new-york-12-16-2026/event/Z1r9uZruZqGZ1AvZkqv\\n\\nRefreshed daily
-  from live listings.
-LOCATION:Music Box Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/inter-alia-new-york-new-york-12-16-2026/e
- vent/Z1r9uZruZqGZ1AvZkqv
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z1r9uZruZqGZ1AvZo-I@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:August Wilson's Seven Guitars
-DESCRIPTION:(1) Children under 5 years old will not be admitted.\\n\\nhttp
- s://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-1
- 2-16-2026/event/Z1r9uZruZqGZ1AvZo-I\\n\\nRefreshed daily from live listin
- gs.
-LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new
- -york-12-16-2026/event/Z1r9uZruZqGZ1AvZo-I
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-Na9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Notebook (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-Na9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Emerson Colonial Theatre\, Boston
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-Na9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-_vZ@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Blue Man Group
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-_vZ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:ICON Park\, Orlando
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-_vZ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A706oZ@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Inter Alia
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A706oZ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Music Box Theatre-NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A706oZ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70oGs@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Wicked
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70oGs\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Gershwin Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70oGs
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7J3ue@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Paranormal Activity (NY) - recommended for ages 15 and up\; childr
- en under 5 are not permitted in the theater
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7J3ue\\n\\nRefreshed daily from 
- live listings.
-LOCATION:August Wilson Theatre-NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J3ue
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P0F9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P0F9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:The Sage\, Washington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0F9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7P7_d@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Galileo
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7P7_d\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Shubert Theatre-NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P7_d
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PN7p@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Other Desert Cities
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PN7p\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Hudson Theatre -NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PN7p
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PO40@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Billy Crystal
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PO40\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Imperial Theatre - NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PO40
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PS-4@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Harry Potter and the Cursed Child
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PS-4\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Lyric Theatre - NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PS-4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7PSo_@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Great Gatsby
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7PSo_\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Broadway Theatre-New York\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PSo_
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7p8fb@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Little Shop of Horrors
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7p8fb\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Westside Theatre Upstairs - NY\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7p8fb
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7xF8F@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:MJ (NY)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7xF8F\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Neil Simon Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xF8F
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7xeFY@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Book of Mormon (children under 5 will not be admitted)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7xeFY\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Eugene O'Neill Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xeFY
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAvxe@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Play That Goes Wrong
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAvxe\\n\\nRefreshed daily from 
- live listings.
-LOCATION:New World Stages - Stage 4\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAvxe
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAzuZ@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Hell's Kitchen (Touring)
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAzuZ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Providence Performing Arts\, Providence
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAzuZ
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZexf@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:George Balanchine's The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZexf\\n\\nRefreshed daily from 
- live listings.
-LOCATION:David H. Koch Theater\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZexf
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZooA@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Fantasticks
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZooA\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Helen Hayes Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZooA
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe_q6@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Lion King
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe_q6\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Minskoff Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe_q6
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAkkot@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Curious Case of Benjamin Button
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAkkot\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Public Theater - Newman Theater\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAkkot
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv606@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Pre-Existing Condition
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv606\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Greenwich House Theater\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv606
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv7Ob@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Six: The Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv7Ob\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Lena Horne Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv7Ob
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAv8Gp@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Rocky Horror Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAv8Gp\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Studio 54\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv8Gp
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvF8t@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:August Wilsons Seven Guitars
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvF8t\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Lincoln Center-  Mitzi E. Newhouse\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvF8t
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvNvI@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:How the Grinch Stole Christmas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvNvI\\n\\nRefreshed daily from 
- live listings.
-LOCATION:John W Engeman Theater\, Northport
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvNvI
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvfOE@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
+UID:tm-Z1r9uZrrZCuZ1AvPVfw@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
 SUMMARY:Hamilton
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvfOE\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-17
+ -2026/event/Z1r9uZrrZCuZ1AvPVfw\\n\\nRefreshed daily from live listings.
+LOCATION:The National Theatre\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/hamilton-washington-district-of-columbia-
+ 12-17-2026/event/Z1r9uZrrZCuZ1AvPVfw
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17Jbxo@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:The Outsiders
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/the-outsiders
+ -new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17Jbxo\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Bernard B. Jacobs Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-outsiders-new-york-new-york-12-17-202
+ 6/event/Z1r9uZruZqGZ17Jbxo
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ37K@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:Just In Time
+DESCRIPTION:(1) Children under 8 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/just-in-time-
+ new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ37K\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Circle In The Square Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/just-in-time-new-york-new-york-12-17-2026
+ /event/Z1r9uZruZqGZ1AvZ37K
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Pwvo@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:The Outsiders
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Pwvo\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Richard Rodgers Theatre-NY\, New York
+LOCATION:Jacobs Theatre-NY\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvfOE
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pwvo
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvooN@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Charlie Brown Christmas (Touring)
+UID:tm-Z7r9jZ1A7x4Po@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:Hamilton (Touring)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvooN\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4Po\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Blue Gate Performing Arts Center\, Shipshewana
+LOCATION:National Theatre-DC\, Washington
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvooN
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4Po
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvsCK@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Awake and Sing!
+UID:tm-Z7r9jZ1AAZsGJ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:Just In Time
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvsCK\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZsGJ\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Samuel J. Friedman Theatre\, New York
+LOCATION:Circle in the Square Theatre\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvsCK
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZsGJ
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvy0b@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Waitress (Touring)
+UID:tm-Z7r9jZ1AAZPZw@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T130000
+DTEND:20261217T153000
+SUMMARY:Elf the Musical (Touring)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvy0b\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZPZw\\n\\nRefreshed daily from 
  live listings.
-LOCATION:State Theatre- Easton\, Easton
+LOCATION:Golden Gate Theater\, San Francisco
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvy0b
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZPZw
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-k7vGF_plussCs@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Something Different Presents: Unpopular Opinion Night (21+)
-DESCRIPTION:Doors open at 7:00PM All set times and opening acts are subjec
- t to change without notice Age Restriction: 21+ ONLY - YOU MUST HAVE A VA
- LID AND PHYSICAL ID TO ENTER THE VENUE FOR THIS SHOW. SCREENSHOTS WILL NO
- T BE ACCEPTED.\\n\\nhttps://www.ticketmaster.com/something-different-pres
- ents-unpopular-opinion-night-new-york-new-york-12-16-2026/event/0000656AC
- DC713B1\\n\\nRefreshed daily from live listings.
-LOCATION:Irving Plaza Powered By Verizon 5G\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/something-different-presents-unpopular-op
- inion-night-new-york-new-york-12-16-2026/event/0000656ACDC713B1
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4eZbS@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Unless\, Hisself\, ASTRLPLNE
-DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/unless-hisself-astrlplne-bar-freda
- -tickets/15080633\\n\\nRefreshed daily from live listings.
-LOCATION:Bar Freda\, Queens
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/unless-hisself-astrlplne-bar-freda-tic
- kets/15080633
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv17GZ_oGkTF4vN7@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:The Conversation
-DESCRIPTION:Accessibility: The main lobby of the theatre is located 8 step
- s below street level. To transport guests to the lobby comfortably and sa
- fely\, we use a specialized LiftKar Stair Climber. If you need assistance
-  when you arrive\, our security staff-stationed outside and trained in op
- erating the LiftKar-w\\n\\nhttps://www.ticketmaster.com/the-conversation-
- new-york-new-york-12-16-2026/event/0300651FC85418C4\\n\\nRefreshed daily 
- from live listings.
-LOCATION:Astor Place Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-conversation-new-york-new-york-12-16-
- 2026/event/0300651FC85418C4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv17OZ_FGknsO6uY@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:A Christmas Carol
+UID:tm-LvZ18QEC-3xsYJhRiNbwl@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T133000
+DTEND:20261217T160000
+SUMMARY:The Banksy Museum New York!
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/a-christmas-carol-rochester-michigan-12-16-202
- 6/event/0800648AB1807370\\n\\nRefreshed daily from live listings.
-LOCATION:Meadow Brook Theatre\, Rochester
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/a-christmas-carol-rochester-michigan-12-1
- 6-2026/event/0800648AB1807370
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG17Z_CTlHUte@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Blue Man Group - A New Holiday Surprise
-DESCRIPTION:Prices are subject to change at any time without notice. All s
- ales are final. Restrictions and safety protocols may vary by performance
- . Be sure to visit this show's event details page immediately prior to ea
- ch performance and to carefully read our pre-performance emails for impor
- tant information pe\\n\\nhttps://www.ticketmaster.com/blue-man-group-a-ne
- w-holiday-boston-massachusetts-12-16-2026/event/010064EFEBF36A42\\n\\nRef
- reshed daily from live listings.
-LOCATION:Boch Center Wang Theatre\, Boston
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/blue-man-group-a-new-holiday-boston-massa
- chusetts-12-16-2026/event/010064EFEBF36A42
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1GZ_1Dcu7r1@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Aladdin
-DESCRIPTION:Sherri Shepherd joins ALADDIN as Genie from October 16\, 2026\
- , through January 3\, 2027. She has scheduled absences for the October 17
-  matinee\, October 18 matinee\, November 1 matinee and evening\, and Nove
- mber 2 evening performances. Age Recommendation: ALADDIN is intended for 
- guests 6 and up. All gues\\n\\nhttps://www.ticketmaster.com/aladdin-new-y
- ork-new-york-12-16-2026/event/030064AEED34478A\\n\\nRefreshed daily from 
+UID:tm-Z7r9jZ1AAe74-@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T133000
+DTEND:20261217T160000
+SUMMARY:Mary Poppins (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAe74-\\n\\nRefreshed daily from 
  live listings.
-LOCATION:New Amsterdam Theatre\, New York
+LOCATION:Paper Mill Playhouse\, Millburn
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/aladdin-new-york-new-york-12-16-2026/even
- t/030064AEED34478A
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe74-
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1VZ_C1nckPM@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:JOSH JOHNSON'S COMEDY BAND CAMP
-DESCRIPTION:Go Mobile: Your phone is your ticket. Locate your tickets in y
- our Ticketmaster account or in the Ticketmaster app. Screenshots and prin
- t outs will not be accepted. There is a ticket limit of six (6). All orde
- rs exceeding this limit will be cancelled without notice. The Duke Energy
-  Center for the Art\\n\\nhttps://www.ticketmaster.com/josh-johnsons-comed
- y-band-camp-st-petersburg-florida-12-16-2026/event/0D0064E2AAB46977\\n\\n
- Refreshed daily from live listings.
-LOCATION:Mahaffey Theater\, St Petersburg
+UID:tm-vvG1YZ_5wXxl9K@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T133000
+DTEND:20261217T160000
+SUMMARY:The Phantom of the Opera (Touring)
+DESCRIPTION:For up-to-date Health & Safety information\, visit www.broadwa
+ ydallas.org The Music Hall features several wheelchair-accessible and lim
+ ited mobility locations on the orchestra level. Currently\, accessible se
+ ating is not available in the balcony\, and the balcony can only be acces
+ sed via stairs. All ti\\n\\nhttps://www.ticketmaster.com/the-phantom-of-t
+ he-opera-touring-dallas-texas-12-17-2026/event/0C0064BCBE8AB5D3\\n\\nRefr
+ eshed daily from live listings.
+LOCATION:Music Hall At Fair Park\, Dallas
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-st-petersb
- urg-florida-12-16-2026/event/0D0064E2AAB46977
+URL:https://www.ticketmaster.com/the-phantom-of-the-opera-touring-dallas-t
+ exas-12-17-2026/event/0C0064BCBE8AB5D3
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1VZ_drVKiSK@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T190000
-DTEND:20261216T213000
-SUMMARY:Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Facto
- ry
-DESCRIPTION:To become a member of the Broward Center and receive access to
-  great seats and presales\, visit BrowardCenter.org/Entourage today. Plan
-  your visit before you go to the show for info on parking using the ParkM
- obile app\, dining experiences including the Nicklaus Children?s Health S
- ystem Intermezzo Loun\\n\\nhttps://www.ticketmaster.com/slow-burn-theatre
- -co-roald-dahls-ft-lauderdale-florida-12-16-2026/event/0D006437B44ECCD3\\
- n\\nRefreshed daily from live listings.
-LOCATION:Amaturo Theater at Broward Center\, Ft Lauderdale
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/slow-burn-theatre-co-roald-dahls-ft-laude
- rdale-florida-12-16-2026/event/0D006437B44ECCD3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZFFb@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:A Celtic Christmas
+UID:tm-Z7r9jZ1A7P84b@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T133000
+DTEND:20261217T160000
+SUMMARY:Mary Poppins
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZFFb\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P84b\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Classic Center Theatre\, Athens
+LOCATION:Phoenix Theatre - Stephenson Theatre\, Phoenix
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZFFb
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_ClJFePh@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:Broadway at the Tennessee: The Great Gatsby
-DESCRIPTION:No refunds or exchanges. Event date and time subject to change
- . All ages are required to have a ticket for this event. Tickets subject 
- to cancellation if suspected brokering or violating ticket limits. The Te
- nnessee Theatre is not responsible for any tickets that are lost\, stolen
- \, or purchased throu\\n\\nhttps://www.ticketmaster.com/broadway-at-the-t
- ennessee-the-great-knoxville-tennessee-12-16-2026/event/1B0064EAE620295B\
- \n\\nRefreshed daily from live listings.
-LOCATION:Tennessee Theatre\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/broadway-at-the-tennessee-the-great-knoxv
- ille-tennessee-12-16-2026/event/1B0064EAE620295B
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAe8b6@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:Jake Cornell
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAe8b6\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cap City Comedy Club\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8b6
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7JfuF@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:Cirque Musica Holiday Wonderland
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7JfuF\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Bellco Theatre\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7JfuF
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70xud@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:Colorado Ballet presents The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70xud\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Ellie Caulkins Opera House\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xud
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvNC9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:George Balanchine's The Nutcracker
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvNC9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:McCaw Hall\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvNC9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-1AtZkCeGkdUkOJ7@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:Line Dancing\, Btches 'n Boots
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/line-dancing-btches-n-boots-six-string-gril
- l-stage-tickets/14733563?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from liv
- e listings.
-LOCATION:Six String Grill and Stage\, Foxboro
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/line-dancing-btches-n-boots-six-string
- -grill-stage-tickets/14733563?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5diZ_4pblKKf@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:An Evening of Stand Up with Trevor Noah
-DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
-  if applicable). Tickets are not available at the box office on the first
-  day of the public on sale. ARRIVE EARLY: Please arrive 60-minutes prior 
- to showtime. All packages\, including briefcases and pocketbooks\, will b
- e inspected prior to \\n\\nhttps://www.ticketmaster.com/an-evening-of-sta
- nd-up-with-new-york-new-york-12-16-2026/event/3B00655598AD34D4\\n\\nRefre
- shed daily from live listings.
-LOCATION:Beacon Theatre\, New York
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/an-evening-of-stand-up-with-new-york-new-
- york-12-16-2026/event/3B00655598AD34D4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_8ldSTAR@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:A Christmas Carol - Presented by Theatre in the Park
-DESCRIPTION:All guests require a ticket\, regardless of age. Children unde
- r the age of 5 are not allowed at this performance.\\n\\nhttps://www.tick
- etmaster.com/a-christmas-carol-presented-by-theatre-durham-north-carolina
- -12-16-2026/event/2D00650AC3CFF16F\\n\\nRefreshed daily from live listing
- s.
-LOCATION:DPAC\, Durham
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/a-christmas-carol-presented-by-theatre-du
- rham-north-carolina-12-16-2026/event/2D00650AC3CFF16F
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_GR_8qpc@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T193000
-DTEND:20261216T220000
-SUMMARY:North Carolina Symphony - Holiday Pops
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilmingto
- n-north-carolina-12-16-2026/event/2D0064CBD941D5AD\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Wilson Center\, CFCC\, Wilmington
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/north-carolina-symphony-holiday-pops-wilm
- ington-north-carolina-12-16-2026/event/2D0064CBD941D5AD
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A708Q9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T200000
-DTEND:20261216T223000
-SUMMARY:Dina Martina
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A708Q9\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Union Arts Center\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A708Q9
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1HZ_K6ONv2N@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
-DTSTART:20261216T200000
-DTEND:20261216T223000
-SUMMARY:Criminal Presents: Don't Worry with Phoebe Judge
-DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
- . www.stgpresents.org/about/safety When purchasing ADA accessible seating
- \, please feel free to contact us by email if assistance is needed with a
- ccommodations or companion seating\; you may reach us at accessibility@st
- gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/criminal-presents
- -dont-worry-with-phoebe-seattle-washington-12-16-2026/event/0F006531E08C1
- 3E3\\n\\nRefreshed daily from live listings.
-LOCATION:Neptune Theatre\, Seattle
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/criminal-presents-dont-worry-with-phoebe-
- seattle-washington-12-16-2026/event/0F006531E08C13E3
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P84b
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_4@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T140000
 DTEND:20261217T163000
 SUMMARY:Elf the Musical
@@ -1518,8 +293,460 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_4
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-vv1A6Zk4NGkeN90eN@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Milwaukee Jazz Institute Big Band Holiday Concert
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday-milw
+ aukee-wisconsin-12-17-2026/event/07006563A35E40A3\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Wilson Theater at Vogel Hall\, Milwaukee
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/milwaukee-jazz-institute-big-band-holiday
+ -milwaukee-wisconsin-12-17-2026/event/07006563A35E40A3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5dYZ_AL8T3vX@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
+  if applicable). There is a fourteen (14) ticket limit per purchaser over
+  the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
+ is an immersive experience that includes confetti\, pyrotechnics\, smoke 
+ effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
+ cular-starring-the-radio-city-new-york-new-york-12-17-2026/event/3C006457
+ D0FD207E\\n\\nRefreshed daily from live listings.
+LOCATION:Radio City Music Hall\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
+ city-new-york-new-york-12-17-2026/event/3C006457D0FD207E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwi@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17JdZ6@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:The Great Gatsby
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/the-great-gat
+ sby-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17JdZ6\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Broadway Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-great-gatsby-new-york-new-york-12-17-
+ 2026/event/Z1r9uZruZqGZ17JdZ6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZak6@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:The Play That Goes Wrong
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/the-play-that
+ -goes-wrong-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZak6\\n\\nR
+ efreshed daily from live listings.
+LOCATION:New World Stages - Stage 4\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-play-that-goes-wrong-new-york-new-yor
+ k-12-17-2026/event/Z1r9uZruZqGZ1AvZak6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PSoO@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:The Great Gatsby
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PSoO\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Broadway Theatre-New York\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PSoO
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAvxA@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:The Play That Goes Wrong
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAvxA\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:New World Stages - Stage 4\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAvxA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvA-w@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:2 Pianos 4 Hands
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvA-w\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Arthur Laurents Theater\, New Brunswick
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvA-w
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvAF_@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Annie (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvAF_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Goodspeed Opera House\, East Haddam
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvAF_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAveFK@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Annie
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAveFK\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Fulton Opera House\, Lancaster
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAveFK
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1FZ_G2Evy56@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Walnut Street Theatre's Disney's FROZEN The Broadway Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/walnut-street-theatres-disneys-frozen-the-phil
+ adelphia-pennsylvania-12-17-2026/event/020064C3E70792C7\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:Walnut Street Theatre\, Philadelphia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/walnut-street-theatres-disneys-frozen-the
+ -philadelphia-pennsylvania-12-17-2026/event/020064C3E70792C7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_fXT1-0F@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Studio Tenn Presents: It's A Wonderful Life - A Live Radio Play
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/studio-tenn-presents-its-a-wonderful-franklin-
+ tennessee-12-17-2026/event/1B00654FBF2A1908\\n\\nRefreshed daily from liv
+ e listings.
+LOCATION:Turner Theater\, Franklin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/studio-tenn-presents-its-a-wonderful-fran
+ klin-tennessee-12-17-2026/event/1B00654FBF2A1908
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAv0Jo@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Little Shop of Horrors
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAv0Jo\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Temple of Music and Art\, Tucson
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv0Jo
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70t4I@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:San Francisco Ballet w/ The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70t4I\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:War Memorial Opera House\, San Francisco
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70t4I
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvb3d@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T140000
+DTEND:20261217T163000
+SUMMARY:Little Shop of Horrors
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvb3d\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Portland Center Stage\, Portland
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvb3d
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1jZ_CMB5PPr@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T143000
+DTEND:20261217T170000
+SUMMARY:Vape! The Grease Parody
+DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
+ nt. You don't need to do a thing. We'll issue a refund to the [original m
+ ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
+ 869009) used at time of purchase\, as soon as funds are received from the
+  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/vape-the-grease-p
+ arody-chicago-illinois-12-17-2026/event/070064EDFA2E595E\\n\\nRefreshed d
+ aily from live listings.
+LOCATION:Apollo Theater\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/vape-the-grease-parody-chicago-illinois-1
+ 2-17-2026/event/070064EDFA2E595E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwc@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T143000
+DTEND:20261217T170000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-17AYv0G651iOAtI@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T143000
+DTEND:20261217T170000
+SUMMARY:Popovich Comedy Pet Theater
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-1
+ 2-17-2026/event/170064B2AC805A68\\n\\nRefreshed daily from live listings.
+LOCATION:V Theater at Planet Hollywood Inside the Miracle Mile Mall\, Las 
+ Vegas
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nev
+ ada-12-17-2026/event/170064B2AC805A68
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwm@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T150000
+DTEND:20261217T173000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P0uM@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T150000
+DTEND:20261217T173000
+SUMMARY:The 2026 Christmas Show: Winter Wonderland
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P0uM\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:American Music Theatre\, Lancaster
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0uM
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5ezZ_kEEMSKV@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T150000
+DTEND:20261217T173000
+SUMMARY:Mac King
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/mac-king-las-vegas-nevada-12-17-2026/event/2E0
+ 06469E7DF34F4\\n\\nRefreshed daily from live listings.
+LOCATION:Thunderland Showroom at Excalibur\, Las Vegas
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/mac-king-las-vegas-nevada-12-17-2026/even
+ t/2E006469E7DF34F4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwR@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T153000
+DTEND:20261217T180000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7o34@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T153000
+DTEND:20261217T180000
+SUMMARY:Miracle of Christmas
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7o34\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Sight and Sound Theatres - MO\, Branson
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7o34
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwY@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T160000
+DTEND:20261217T183000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-17AYv0G6GaFArSG@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T160000
+DTEND:20261217T183000
+SUMMARY:Allstars of Magic
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/allstars-of-magic-las-vegas-nevada-12-17-2026/
+ event/170064C24815ECCC\\n\\nRefreshed daily from live listings.
+LOCATION:V Theater at Planet Hollywood Inside the Miracle Mile Mall\, Las 
+ Vegas
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/allstars-of-magic-las-vegas-nevada-12-17-
+ 2026/event/170064C24815ECCC
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1kC8vN1_GAu_P3w@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T160000
+DTEND:20261217T183000
+SUMMARY:Menopause The Musical
+DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
+ nt. You don't need to do a thing. We'll issue a refund to the [original m
+ ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
+ 869009) used at time of purchase\, as soon as funds are received from the
+  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/menopause-the-mus
+ ical-las-vegas-nevada-12-17-2026/event/390063299D6654B2\\n\\nRefreshed da
+ ily from live listings.
+LOCATION:Harrah's Cabaret at Harrah's Las Vegas\, Las Vegas
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/menopause-the-musical-las-vegas-nevada-12
+ -17-2026/event/390063299D6654B2
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbws@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T163000
+DTEND:20261217T190000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5dYZ_AL8Hxvy@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T170000
+DTEND:20261217T193000
+SUMMARY:Christmas Spectacular Starring The Radio City Rockettes
+DESCRIPTION:PLEASE NOTE: Pricing is all-in and includes fees (before taxes
+  if applicable). There is a fourteen (14) ticket limit per purchaser over
+  the entire 2026 Christmas Spectacular season. The Christmas Spectacular 
+ is an immersive experience that includes confetti\, pyrotechnics\, smoke 
+ effects\, intense ligh\\n\\nhttps://www.ticketmaster.com/christmas-specta
+ cular-starring-the-radio-city-new-york-new-york-12-17-2026/event/3C006457
+ D0F22079\\n\\nRefreshed daily from live listings.
+LOCATION:Radio City Music Hall\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/christmas-spectacular-starring-the-radio-
+ city-new-york-new-york-12-17-2026/event/3C006457D0F22079
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbww@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T170000
+DTEND:20261217T193000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwS@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T173000
+DTEND:20261217T200000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PPkk@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T173000
+DTEND:20261217T200000
+SUMMARY:Cirque du Soleil: Drawn to Life
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PPkk\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Walt Disney World\, Orlando
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PPkk
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-1AtZkpvGkdomOOx@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T180000
 DTEND:20261217T203000
 SUMMARY:Gabriel Iglesias
@@ -1533,8 +760,70 @@ URL:https://www.ticketweb.com/event/gabriel-iglesias-laugh-out-loud-comedy
  -club-tickets/15070343?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-1AvfZ_3GkToThYj@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:Toby's Dinner Theatre Presents: White Christmas
+DESCRIPTION:Tuesday through Saturday Evening: Doors open at 6:00pm\, Show 
+ starts at 8:00pm. Sunday Evening: Doors open at 5:00pm\, Show starts at 7
+ :00pm. Wednesday Matinee & Sunday Brunch: Doors open at 10:30am\, Show st
+ arts at 12:30pm. Self-Served Buffet open until 40 minutes prior to show t
+ ime. Parties of 3 or l\\n\\nhttps://www.ticketmaster.com/tobys-dinner-the
+ atre-presents-white-christmas-columbia-maryland-12-17-2026/event/1500652F
+ D1FDBC1C\\n\\nRefreshed daily from live listings.
+LOCATION:Toby's Dinner Theatre Columbia\, Columbia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/tobys-dinner-theatre-presents-white-chris
+ tmas-columbia-maryland-12-17-2026/event/1500652FD1FDBC1C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwV@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv1AvZk4_GkeOxbu9@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T180000
+DTEND:20261217T203000
+SUMMARY:Naughty & Nice Holiday Drag Show & Dinner
+DESCRIPTION:6PM Doors and 7PM Show Dinner Buffet from 6:15-7PM Holiday Bab
+ yGreens & Pear Salad Chicken Piccata Fig & Mascarpone Ravioli Warm rolls 
+ and butter Pepermint Chocolate Mousse\\n\\nhttps://www.ticketmaster.com/n
+ aughty-nice-holiday-drag-show-dinner-salisbury-massachusetts-12-17-2026/e
+ vent/01006559A0898357\\n\\nRefreshed daily from live listings.
+LOCATION:Blue Ocean Music Hall\, Salisbury
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/naughty-nice-holiday-drag-show-dinner-sal
+ isbury-massachusetts-12-17-2026/event/01006559A0898357
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwg@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T183000
+DTEND:20261217T210000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_kSPg5Vd@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:NUTCRACKER! Magical Christmas Ballet
@@ -1549,7 +838,7 @@ URL:https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-green
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv-Ff@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:Hedwig And The Angry Inch 25th Anniversary Movie Tour
@@ -1562,7 +851,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv-Ff
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZz8z@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T190000
 DTEND:20261217T213000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -1574,8 +863,968 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz8z
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-17A8v0G6CTStwdk@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Washington Ballet's Nutcracker
+DESCRIPTION:LATECOMERS may be asked to wait in the lobby for appropriate b
+ reak in the show. NO ELEVATOR - All Balcony & Suite seating requires clim
+ bing stairs\, as there are no elevators in the Theatre. Only bags 12" x 6
+ " x 12" or smaller are permitted. No backpacks allowed. EVERYONE regardle
+ ss of age\, requires \\n\\nhttps://www.ticketmaster.com/the-washington-ba
+ llets-nutcracker-washington-district-of-columbia-12-17-2026/event/150064E
+ FF3A720C6\\n\\nRefreshed daily from live listings.
+LOCATION:Warner Theatre\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-washington-ballets-nutcracker-washing
+ ton-district-of-columbia-12-17-2026/event/150064EFF3A720C6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1A4ZkfKGke0EFd4@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Handel's Messiah
+DESCRIPTION:NO BAGS larger than 18 x 16 x 8 inches. All Terrace seats requ
+ ire climbing stairs. There are no elevators in the Auditorium. All patron
+ s\, regardless of age\, must have a ticket for admission. Notice of Infor
+ mation Sharing: By purchasing a ticket to this event\, you acknowledge th
+ at The George Washingt\\n\\nhttps://www.ticketmaster.com/handels-messiah-
+ washington-district-of-columbia-12-17-2026/event/15006513A49C80D5\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Lisner Auditorium\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/handels-messiah-washington-district-of-co
+ lumbia-12-17-2026/event/15006513A49C80D5
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1AdZZ_4GklCXa5k@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Slam Frank
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/slam-frank-new-york-new-york-12-17-2026/event/
+ 3000655ACEF892C6\\n\\nRefreshed daily from live listings.
+LOCATION:Orpheum Theatre NYC\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/slam-frank-new-york-new-york-12-17-2026/e
+ vent/3000655ACEF892C6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1AvfZ_3GklvvqUk@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:BISFA's Holiday Spectacular
+DESCRIPTION:We are a cashless venue at Concessions & Box Office. Only debi
+ t or credit cards will be accepted. Lobby Doors & Box Office Open 1 hour 
+ prior to showtime for ticketing support concessions will also be open. Ti
+ cket Scanning & Seating will begin 30 minutes prior to showtime. For more
+  details about our \\n\\nhttps://www.ticketmaster.com/bisfas-holiday-spec
+ tacular-hagerstown-maryland-12-17-2026/event/1500652AC105DD86\\n\\nRefres
+ hed daily from live listings.
+LOCATION:The Maryland Theatre\, Hagerstown
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/bisfas-holiday-spectacular-hagerstown-mar
+ yland-12-17-2026/event/1500652AC105DD86
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_uDNyCqb@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Carolina Ballet Presents the Nutcracker
+DESCRIPTION:Everyone that enters the theater is required to have a ticket 
+ regardless of age.\\n\\nhttps://www.ticketmaster.com/carolina-ballet-pres
+ ents-the-nutcracker-raleigh-north-carolina-12-17-2026/event/2D0064DEE3E4E
+ 758\\n\\nRefreshed daily from live listings.
+LOCATION:Martin Marietta Center for the Performing Arts\, Raleigh
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/carolina-ballet-presents-the-nutcracker-r
+ aleigh-north-carolina-12-17-2026/event/2D0064DEE3E4E758
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZbzm4LGPj@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Charleston Christmas Special
+DESCRIPTION:Doors at 6:00 pm | Show at 7:00 pm ACCESSIBILITY - Accessible 
+ seating is available online through Ticketmaster by filtering on the ADA 
+ Icon and selecting Accessible Seats or in person or over the phone via Th
+ e Charleston Music Hall box office during business hours. The Charleston 
+ Music Hall does NOT\\n\\nhttps://www.ticketmaster.com/the-charleston-chri
+ stmas-special-charleston-south-carolina-12-17-2026/event/2D00638B957CC95C
+ \\n\\nRefreshed daily from live listings.
+LOCATION:The Charleston Music Hall\, Charleston
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-charleston-christmas-special-charlest
+ on-south-carolina-12-17-2026/event/2D00638B957CC95C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QEC-3xsYJhRiNbwU@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Banksy Museum New York!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-banksy-museum-new-york-tickets-5PKNY0?r
+ ef=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:Banksy Museum New York\, New York
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-banksy-museum-new-york-tickets-5PK
+ NY0?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZCuZ1AvPVfS@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hamilton
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-17
+ -2026/event/Z1r9uZrrZCuZ1AvPVfS\\n\\nRefreshed daily from live listings.
+LOCATION:The National Theatre\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/hamilton-washington-district-of-columbia-
+ 12-17-2026/event/Z1r9uZrrZCuZ1AvPVfS
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Ae78vO@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Lion King (New York\, NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/the-lion-king-new-york-ny-new-york-new-york-12
+ -17-2026/event/Z1r9uZrrZbpZ1Ae78vO\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Minskoff Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-lion-king-new-york-ny-new-york-new-yo
+ rk-12-17-2026/event/Z1r9uZrrZbpZ1Ae78vO
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Ae7Aqz@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Schmigadoon!
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/schmigadoon-new-york-new-york-12-17-2026/event
+ /Z1r9uZrrZbpZ1Ae7Aqz\\n\\nRefreshed daily from live listings.
+LOCATION:Nederlander Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/schmigadoon-new-york-new-york-12-17-2026/
+ event/Z1r9uZrrZbpZ1Ae7Aqz
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Ae7xZ-@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Lost Boys
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/the-lost-boys-new-york-new-york-12-17-2026/eve
+ nt/Z1r9uZrrZbpZ1Ae7xZ-\\n\\nRefreshed daily from live listings.
+LOCATION:Palace Theatre New York\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-lost-boys-new-york-new-york-12-17-202
+ 6/event/Z1r9uZrrZbpZ1Ae7xZ-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1AeFoqF@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Six (New York\, NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-17-2026/e
+ vent/Z1r9uZrrZbpZ1AeFoqF\\n\\nRefreshed daily from live listings.
+LOCATION:Lena Horne Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/six-new-york-ny-new-york-new-york-12-17-2
+ 026/event/Z1r9uZrrZbpZ1AeFoqF
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1AeaV0A@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Blue Man Group - A New Holiday Surprise
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/blue-man-group-a-new-holiday-new-york-new-york
+ -12-17-2026/event/Z1r9uZrrZbpZ1AeaV0A\\n\\nRefreshed daily from live list
+ ings.
+LOCATION:Lunt-Fontanne Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/blue-man-group-a-new-holiday-new-york-new
+ -york-12-17-2026/event/Z1r9uZrrZbpZ1AeaV0A
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Aev7op@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Stranger Things: The First Shadow
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/stranger-things-the-first-shadow-new-york-new-
+ york-12-17-2026/event/Z1r9uZrrZbpZ1Aev7op\\n\\nRefreshed daily from live 
+ listings.
+LOCATION:Marquis Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/stranger-things-the-first-shadow-new-york
+ -new-york-12-17-2026/event/Z1r9uZrrZbpZ1Aev7op
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1Av0p0V@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:MJ
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/mj-new-york-new-york-12-17-2026/event/Z1r9uZrr
+ ZbpZ1Av0p0V\\n\\nRefreshed daily from live listings.
+LOCATION:Neil Simon Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/mj-new-york-new-york-12-17-2026/event/Z1r
+ 9uZrrZbpZ1Av0p0V
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZrrZbpZ1AvqdAw@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hamilton (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/hamilton-ny-new-york-new-york-12-17-2026/event
+ /Z1r9uZrrZbpZ1AvqdAw\\n\\nRefreshed daily from live listings.
+LOCATION:Richard Rodgers Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/hamilton-ny-new-york-new-york-12-17-2026/
+ event/Z1r9uZrrZbpZ1AvqdAw
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17J_O3@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Chicago
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/chicago-new-y
+ ork-new-york-12-17-2026/event/Z1r9uZruZqGZ17J_O3\\n\\nRefreshed daily fro
+ m live listings.
+LOCATION:Ambassador Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/chicago-new-york-new-york-12-17-2026/even
+ t/Z1r9uZruZqGZ17J_O3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17Jbqv@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Much Ado About Nothing
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/much-ado-abou
+ t-nothing-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17Jbqv\\n\\nRefr
+ eshed daily from live listings.
+LOCATION:Winter Garden Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/much-ado-about-nothing-new-york-new-york-
+ 12-17-2026/event/Z1r9uZruZqGZ17Jbqv
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17Jbxf@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Outsiders
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/the-outsiders
+ -new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17Jbxf\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Bernard B. Jacobs Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-outsiders-new-york-new-york-12-17-202
+ 6/event/Z1r9uZruZqGZ17Jbxf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17JejS@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Operation Mincemeat: A New Musical
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/operation-min
+ cemeat-a-new-musical-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17Jej
+ S\\n\\nRefreshed daily from live listings.
+LOCATION:John Golden Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/operation-mincemeat-a-new-musical-new-yor
+ k-new-york-12-17-2026/event/Z1r9uZruZqGZ17JejS
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ17PPbk@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Little Shop Of Horrors
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/little-shop-o
+ f-horrors-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ17PPbk\\n\\nRefr
+ eshed daily from live listings.
+LOCATION:Westside Theatre Upstairs\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/little-shop-of-horrors-new-york-new-york-
+ 12-17-2026/event/Z1r9uZruZqGZ17PPbk
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ37p@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Just In Time
+DESCRIPTION:(1) Children under 8 years old will not be admitted. (2) No we
+ apons permitted on the premises. No outside food or beverages\, electric 
+ scooters\, e-bikes\, or battery-powered transportation devices\, except w
+ hen medically necessary. No banners\, signs\, or flags. All items are sub
+ ject to inspection. Anyth\\n\\nhttps://www.ticketmaster.com/just-in-time-
+ new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ37p\\n\\nRefreshed dai
+ ly from live listings.
+LOCATION:Circle In The Square Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/just-in-time-new-york-new-york-12-17-2026
+ /event/Z1r9uZruZqGZ1AvZ37p
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ3C7@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Downstate
+DESCRIPTION:(1) No weapons permitted on the premises. No outside food or b
+ everages\, electric scooters\, e-bikes\, or battery-powered transportatio
+ n devices\, except when medically necessary. No banners\, signs\, or flag
+ s. All items are subject to inspection. Anything brought into the theatre
+  must fit on your lap or \\n\\nhttps://www.ticketmaster.com/downstate-new
+ -york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ3C7\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:Booth Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/downstate-new-york-new-york-12-17-2026/ev
+ ent/Z1r9uZruZqGZ1AvZ3C7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ3_z@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Here There Are Blueberries
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/here-there-ar
+ e-blueberries-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ3_z\\n\\
+ nRefreshed daily from live listings.
+LOCATION:Ethel Barrymore Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/here-there-are-blueberries-new-york-new-y
+ ork-12-17-2026/event/Z1r9uZruZqGZ1AvZ3_z
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ3ak@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Clifford Odets' Awake and Sing!
+DESCRIPTION:(1) Children under 4 years old will not be admitted.\\n\\nhttp
+ s://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-new-york-
+ 12-17-2026/event/Z1r9uZruZqGZ1AvZ3ak\\n\\nRefreshed daily from live listi
+ ngs.
+LOCATION:Samuel J Friedman Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/clifford-odets-awake-and-sing-new-york-ne
+ w-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ3ak
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ4Z8@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:A Kidman Carol
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/a-kidman-caro
+ l-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ4Z8\\n\\nRefreshed d
+ aily from live listings.
+LOCATION:New World Stages - Stage 3\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/a-kidman-carol-new-york-new-york-12-17-20
+ 26/event/Z1r9uZruZqGZ1AvZ4Z8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ68U@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Wanted
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/wanted-new-yo
+ rk-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ68U\\n\\nRefreshed daily fro
+ m live listings.
+LOCATION:James Earl Jones Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/wanted-new-york-new-york-12-17-2026/event
+ /Z1r9uZruZqGZ1AvZ68U
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ6FY@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Buena Vista Social Club
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/buena-vista-s
+ ocial-club-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ6FY\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Gerald Schoenfeld Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/buena-vista-social-club-new-york-new-york
+ -12-17-2026/event/Z1r9uZruZqGZ1AvZ6FY
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ6OA@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Galileo
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/galileo-new-y
+ ork-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZ6OA\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Shubert Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/galileo-new-york-new-york-12-17-2026/even
+ t/Z1r9uZruZqGZ1AvZ6OA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZ8uZ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:A Few Good Men
+DESCRIPTION:(1) Children under 5 years old will not be admitted.\\n\\nhttp
+ s://www.ticketmaster.com/a-few-good-men-new-york-new-york-12-17-2026/even
+ t/Z1r9uZruZqGZ1AvZ8uZ\\n\\nRefreshed daily from live listings.
+LOCATION:Lincoln Center - Vivian Beaumont Theater\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/a-few-good-men-new-york-new-york-12-17-20
+ 26/event/Z1r9uZruZqGZ1AvZ8uZ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZFfI@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Maybe Happy Ending
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/maybe-happy-e
+ nding-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZFfI\\n\\nRefresh
+ ed daily from live listings.
+LOCATION:Belasco Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/maybe-happy-ending-new-york-new-york-12-1
+ 7-2026/event/Z1r9uZruZqGZ1AvZFfI
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZa_-@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Billy Crystal: 860
+DESCRIPTION:(1) Children under 4 years old will not be admitted. (2) Herba
+ l cigarettes are used on stage. (3) No weapons permitted on the premises.
+  No outside food or beverages\, electric scooters\, e-bikes\, or battery-
+ powered transportation devices\, except when medically necessary. No bann
+ ers\, signs\, or flags. A\\n\\nhttps://www.ticketmaster.com/billy-crystal
+ -860-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZa_-\\n\\nRefreshe
+ d daily from live listings.
+LOCATION:Imperial Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/billy-crystal-860-new-york-new-york-12-17
+ -2026/event/Z1r9uZruZqGZ1AvZa_-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZak8@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Play That Goes Wrong
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/the-play-that
+ -goes-wrong-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZak8\\n\\nR
+ efreshed daily from live listings.
+LOCATION:New World Stages - Stage 4\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-play-that-goes-wrong-new-york-new-yor
+ k-12-17-2026/event/Z1r9uZruZqGZ1AvZak8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZf4I@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:It's a Wonderful Life: A Live Radio Play
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/its-a-wonderf
+ ul-life-a-live-new-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZf4I\\n\
+ \nRefreshed daily from live listings.
+LOCATION:Broadhurst Theatre \, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/its-a-wonderful-life-a-live-new-york-new-
+ york-12-17-2026/event/Z1r9uZruZqGZ1AvZf4I
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZkqe@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Inter Alia
+DESCRIPTION:(1) Herbal cigarettes are used on stage. (2) No weapons permit
+ ted on the premises. No outside food or beverages\, electric scooters\, e
+ -bikes\, or battery-powered transportation devices\, except when medicall
+ y necessary. No banners\, signs\, or flags. All items are subject to insp
+ ection. Anything brought \\n\\nhttps://www.ticketmaster.com/inter-alia-ne
+ w-york-new-york-12-17-2026/event/Z1r9uZruZqGZ1AvZkqe\\n\\nRefreshed daily
+  from live listings.
+LOCATION:Music Box Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/inter-alia-new-york-new-york-12-17-2026/e
+ vent/Z1r9uZruZqGZ1AvZkqe
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z1r9uZruZqGZ1AvZo-t@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:August Wilson's Seven Guitars
+DESCRIPTION:(1) Children under 5 years old will not be admitted.\\n\\nhttp
+ s://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new-york-1
+ 2-17-2026/event/Z1r9uZruZqGZ1AvZo-t\\n\\nRefreshed daily from live listin
+ gs.
+LOCATION:Lincoln Center - Mitzi E. Newhouse Theater\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/august-wilsons-seven-guitars-new-york-new
+ -york-12-17-2026/event/Z1r9uZruZqGZ1AvZo-t
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7-_vv@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Blue Man Group
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-_vv\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:ICON Park\, Orlando
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-_vv
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A703AK@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Chicago - The Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A703AK\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ambassador Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A703AK
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A706ov@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Inter Alia
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A706ov\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Music Box Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A706ov
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A707q_@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Anthony Rodia
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A707q_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Funny Bone Comedy Club - Orlando\, Orlando
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A707q_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70Mkf@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Lost Boys (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70Mkf\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Palace Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70Mkf
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70VPv@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hairspray
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70VPv\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Short North Stage - Garden Theater\, Columbus
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70VPv
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70xb9@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Much Ado About Nothing
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70xb9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Winter Garden Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xb9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J3ud@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Paranormal Activity (NY) - recommended for ages 15 and up\; childr
+ en under 5 are not permitted in the theater
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J3ud\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:August Wilson Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J3ud
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J6O6@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:A Few Good Men
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J6O6\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Lincoln Center - Vivian Beaumont\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J6O6
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J6x9@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Cleveland Ballet presents The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J6x9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Connor Palace - Cleveland\, Cleveland
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J6x9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J71k@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Miami City Ballet Presents George Balanchine's The Nutcracker (Rec
+ ommended for ages 4 and Up)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J71k\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ziff Ballet Opera House-Adrienne Arsht PAC\, Miami
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J71k
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P-OJ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Wanted
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P-OJ\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:James Earl Jones Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P-OJ
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P0Fb@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P0Fb\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:The Sage\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P0Fb
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7P7_7@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Galileo
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7P7_7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Shubert Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P7_7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PN7b@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Other Desert Cities
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PN7b\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Hudson Theatre -NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PN7b
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PO4J@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Billy Crystal
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PO4J\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Imperial Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PO4J
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PS-8@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Harry Potter and the Cursed Child
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PS-8\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Lyric Theatre - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PS-8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7Pwv3@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Outsiders
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7Pwv3\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Jacobs Theatre-NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pwv3
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7PzuM@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Sarah Colonna - Ages: 21+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7PzuM\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Funny Bone Comedy Club - Columbus\, Columbus
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7PzuM
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7p8f_@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Little Shop of Horrors
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7p8f_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Westside Theatre Upstairs - NY\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7p8f_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x40z@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hamilton (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x40z\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:National Theatre-DC\, Washington
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x40z
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7x4vU@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Hadestown
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7x4vU\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Walter Kerr Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7x4vU
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7xF8a@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:MJ (NY)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7xF8a\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Neil Simon Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xF8a
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7xeFs@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Book of Mormon (children under 5 will not be admitted)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7xeFs\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Eugene O'Neill Theatre\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7xeFs
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7U7y@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:Cirque Musica
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7U7y\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Miller Theater - GA\, Augusta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7U7y
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAApo_@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Magic Flute
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAApo_\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Metropolitan Opera House\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAApo_
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAAvxd@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:The Play That Goes Wrong
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAAvxd\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:New World Stages - Stage 4\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAvxd
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZ734@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T190000
+DTEND:20261217T213000
+SUMMARY:A View from the Bridge
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ734\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:La MaMa\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ734
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5viZ_ClJ2wIo@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T193000
 DTEND:20261217T220000
 SUMMARY:Broadway at the Tennessee: The Great Gatsby
@@ -1593,7 +1842,7 @@ URL:https://www.ticketmaster.com/broadway-at-the-tennessee-the-great-knoxv
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_5KZTmrd@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T193000
 DTEND:20261217T220000
 SUMMARY:A Christmas Carol (CBT)
@@ -1611,7 +1860,7 @@ URL:https://www.ticketmaster.com/a-christmas-carol-cbt-knoxville-tennessee
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_p@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T193000
 DTEND:20261217T220000
 SUMMARY:Elf the Musical
@@ -1624,7 +1873,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_p
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZv7t@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T193000
 DTEND:20261217T220000
 SUMMARY:Ballet Austin
@@ -1637,7 +1886,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZv7t
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe8b_@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261217T193000
 DTEND:20261217T220000
 SUMMARY:JT Parr
@@ -1649,8 +1898,93 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe8b_
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70xG-@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T193000
+DTEND:20261217T220000
+SUMMARY:Colorado Ballet presents The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70xG-\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ellie Caulkins Opera House\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xG-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A7J8qY@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T193000
+DTEND:20261217T220000
+SUMMARY:Cirque Musica Holiday Wonderland
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J8qY\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Blue Arena at The Ranch Events Complex\, Loveland
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J8qY
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A708Qk@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T200000
+DTEND:20261217T223000
+SUMMARY:Dina Martina
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A708Qk\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Union Arts Center\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A708Qk
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_3TECjj6@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T200000
+DTEND:20261217T223000
+SUMMARY:'kristin Key's Chosen Family Christmas
+DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
+ . www.stgpresents.org/about/safety When purchasing ADA accessible seating
+ \, please feel free to contact us by email if assistance is needed with a
+ ccommodations or companion seating\; you may reach us at accessibility@st
+ gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/kristin-keys-chos
+ en-family-christmas-seattle-washington-12-17-2026/event/0F00652FE739C707\
+ \n\\nRefreshed daily from live listings.
+LOCATION:Moore Theatre\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/kristin-keys-chosen-family-christmas-seat
+ tle-washington-12-17-2026/event/0F00652FE739C707
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-1Ae0Z_4GkIbEscH@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261217T203000
+DTEND:20261217T230000
+SUMMARY:Fiona Cauley & Ahren Belisle
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/-fiona-cauley-ahren-belisle-laugh-out-loud-
+ comedy-club-tickets/14402364?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from
+  live listings.
+LOCATION:Laugh Out Loud Comedy Club\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/-fiona-cauley-ahren-belisle-laugh-out-
+ loud-comedy-club-tickets/14402364?REFERRAL_ID=tmfeed
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZVa9@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T130000
+DTEND:20261218T153000
+SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZVa9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Arvada Center\, Arvada
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZVa9
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_6CYSdLB@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:Nutcracker!  Magical Christmas Ballet 2026
@@ -1667,8 +2001,90 @@ URL:https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-2026-
  charlotte-north-carolina-12-18-2026/event/2D006473B0CC37FA
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-vvG1HZ_6lxCGBz@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T190000
+DTEND:20261218T213000
+SUMMARY:Dusty Slay: The Neighborhood Guy
+DESCRIPTION:Metal detectors & bag search at door. Arrive early. No weapons
+ . www.stgpresents.org/about/safety When purchasing ADA accessible seating
+ \, please feel free to contact us by email if assistance is needed with a
+ ccommodations or companion seating\; you may reach us at accessibility@st
+ gpresents.org. Each a\\n\\nhttps://www.ticketmaster.com/dusty-slay-the-ne
+ ighborhood-guy-seattle-washington-12-18-2026/event/0F00647AE238CEB8\\n\\n
+ Refreshed daily from live listings.
+LOCATION:Moore Theatre\, Seattle
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/dusty-slay-the-neighborhood-guy-seattle-w
+ ashington-12-18-2026/event/0F00647AE238CEB8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZZ-N@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T190000
+DTEND:20261218T213000
+SUMMARY:The Polar Express
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZZ-N\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Admiral Theatre - WA\, Bremerton
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZZ-N
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1HZ_C1WttiL@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T190000
+DTEND:20261218T213000
+SUMMARY:The Jinkx & DeLa Holiday Show
+DESCRIPTION:To ensure a seamless experience for all\, we require a ticket 
+ for every event attendee\, regardless of age. While all sales are final\,
+  your peace of mind is our priority\, please buy exclusively from TacomaC
+ ityTheaters.org or Ticketmaster.com to guarantee you hold an authentic\, 
+ authorized ticket for th\\n\\nhttps://www.ticketmaster.com/the-jinkx-dela
+ -holiday-show-tacoma-washington-12-18-2026/event/0F0064E2BDA69B1F\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Pantages Theater\, Tacoma
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-jinkx-dela-holiday-show-tacoma-washin
+ gton-12-18-2026/event/0F0064E2BDA69B1F
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_8QTbtBK@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T193000
+DTEND:20261218T220000
+SUMMARY:40th Annual Clayton Holiday Concert
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/40th-annual-clayton-holiday-concert-knoxville-
+ tennessee-12-18-2026/event/1B006506BF629E93\\n\\nRefreshed daily from liv
+ e listings.
+LOCATION:Knoxville Civic Auditorium\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/40th-annual-clayton-holiday-concert-knoxv
+ ille-tennessee-12-18-2026/event/1B006506BF629E93
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_5KZlmQQ@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261218T193000
+DTEND:20261218T220000
+SUMMARY:A Christmas Carol (CBT)
+DESCRIPTION:Children under the age of 4 are not permitted in the auditoriu
+ m. A ticket is required for each person entering the performance. Only re
+ gistered service animals are permitted\, please call the CBT Box Office f
+ or seating arrangements. Additional accessible seating options may be ava
+ ilable through the C\\n\\nhttps://www.ticketmaster.com/a-christmas-carol-
+ cbt-knoxville-tennessee-12-18-2026/event/1B0064B4C0AEE69A\\n\\nRefreshed 
+ daily from live listings.
+LOCATION:Clarence Brown Theatre\, Univ of Tennessee\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/a-christmas-carol-cbt-knoxville-tennessee
+ -12-18-2026/event/1B0064B4C0AEE69A
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_9@whats-happening.natel628.github.io
-DTSTAMP:20261216T172449Z
+DTSTAMP:20261217T132807Z
 DTSTART:20261218T193000
 DTEND:20261218T220000
 SUMMARY:Elf the Musical
@@ -1678,5 +2094,18 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Barter Theatre\, Abingdon
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70U__@whats-happening.natel628.github.io
+DTSTAMP:20261217T132807Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Elf the Musical
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70U__\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Barter Theatre\, Abingdon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U__
 END:VEVENT
 END:VCALENDAR
