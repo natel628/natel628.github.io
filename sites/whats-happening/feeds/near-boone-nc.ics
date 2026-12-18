@@ -6,60 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Boone\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Boone\, NC.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_4@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
-DTSTART:20261217T140000
-DTEND:20261217T163000
-SUMMARY:Elf the Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_4\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_4
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7oae@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
-DTSTART:20261217T193000
-DTEND:20261217T220000
-SUMMARY:Jiayoing Summers - Ages 18+
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7oae\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Comedy Club at Duckworth's\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oae
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1A70U_p@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
-DTSTART:20261217T193000
-DTEND:20261217T220000
-SUMMARY:Elf the Musical
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A70U_p\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Barter Theatre\, Abingdon
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_p
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvO8g@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
-DTSTART:20261217T200000
-DTEND:20261217T223000
-SUMMARY:Nightrain - Gun N Roses Tribute
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvO8g\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Radio Room\, Greenville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvO8g
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-G5eVZ_blJlhfc@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T171500
 DTEND:20261218T194500
 SUMMARY:Great Smoky Mountain Grapple: Friday Admission Only
@@ -74,7 +22,7 @@ URL:https://www.ticketmaster.com/great-smoky-mountain-grapple-friday-admis
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7oad@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:Jiayoing Summers - Ages 18+
@@ -87,7 +35,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oad
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2pXU-QL@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:Charlotte Hornets vs. Oklahoma City Thunder
@@ -102,7 +50,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-oklahoma-city-thunde
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_4rq5uEc@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:The Holiday (2006 Film) - 20th Anniversary
@@ -120,7 +68,7 @@ URL:https://www.ticketmaster.com/the-holiday-2006-film-20th-anniversary-ch
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_6CYSdLB@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:Nutcracker!  Magical Christmas Ballet 2026
@@ -138,7 +86,7 @@ URL:https://www.ticketmaster.com/nutcracker-magical-christmas-ballet-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_blNgnBo@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T190000
 DTEND:20261218T213000
 SUMMARY:Great Smoky Mountain Grapple: All Tournament Pass
@@ -153,7 +101,7 @@ URL:https://www.ticketmaster.com/great-smoky-mountain-grapple-all-tourname
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_bNItxml@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T193000
 DTEND:20261218T220000
 SUMMARY:2026 MLS Cup presented by Audi
@@ -171,7 +119,7 @@ URL:https://www.ticketmaster.com/2026-mls-cup-presented-by-audi-charlotte-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_okR2hbh@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T193000
 DTEND:20261218T220000
 SUMMARY:AJ Ghent and His Singing Guitar
@@ -189,7 +137,7 @@ URL:https://www.ticketmaster.com/aj-ghent-and-his-singing-guitar-charlotte
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_9@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T193000
 DTEND:20261218T220000
 SUMMARY:Elf the Musical
@@ -202,7 +150,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_9
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KMG63rx@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T200000
 DTEND:20261218T223000
 SUMMARY:Grahame Lesh & Friends
@@ -216,7 +164,7 @@ URL:https://www.etix.com/ticket/p/78333867/grahame-lesh-friends-asheville-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAvZPp@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T200000
 DTEND:20261218T223000
 SUMMARY:Grahame Lesh & Friends
@@ -229,7 +177,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvZPp
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAvI_d@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T203000
 DTEND:20261218T230000
 SUMMARY:Guardians Of The Jukebox - band
@@ -242,7 +190,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvI_d
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7oa7@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261218T213000
 DTEND:20261219T000000
 SUMMARY:Jiayoing Summers - Ages 18+
@@ -255,7 +203,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oa7
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_blJih4e@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261219T090000
 DTEND:20261219T113000
 SUMMARY:Great Smoky Mountain Grapple: Saturday Admission Only
@@ -270,7 +218,7 @@ URL:https://www.ticketmaster.com/great-smoky-mountain-grapple-saturday-adm
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U__@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261219T140000
 DTEND:20261219T163000
 SUMMARY:Elf the Musical
@@ -283,7 +231,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U__
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAev8o@whats-happening.natel628.github.io
-DTSTAMP:20261217T132808Z
+DTSTAMP:20261218T130029Z
 DTSTART:20261219T140000
 DTEND:20261219T163000
 SUMMARY:Virginia Tech Hokies Womens Basketball vs. Wake Forest Demon Deaco
@@ -294,5 +242,63 @@ DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
 LOCATION:Cassell Coliseum\, Blacksburg
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAev8o
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_oC3UIGI@whats-happening.natel628.github.io
+DTSTAMP:20261218T130029Z
+DTSTART:20261219T160000
+DTEND:20261219T183000
+SUMMARY:Charlotte Checkers vs. Springfield Thunderbirds
+DESCRIPTION:BAG POLICY: Any non-clear bag larger than 4.5" x 6.5" is not p
+ ermitted. Parking is included in the ticket price. All purchase transacti
+ ons will be cashless. Purchases can be made with a debit card or credit c
+ ard\; matching ID required. All dates\, acts\, & ticket prices subject to
+  change without notice\\n\\nhttps://www.ticketmaster.com/charlotte-checke
+ rs-vs-springfield-thunderbirds-charlotte-north-carolina-12-19-2026/event/
+ 2D00651392DA8328\\n\\nRefreshed daily from live listings.
+LOCATION:Bojangles Coliseum\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/charlotte-checkers-vs-springfield-thunder
+ birds-charlotte-north-carolina-12-19-2026/event/2D00651392DA8328
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA70Qd@whats-happening.natel628.github.io
+DTSTAMP:20261218T130029Z
+DTSTART:20261219T160000
+DTEND:20261219T183000
+SUMMARY:East Tennessee State Buccaneers Mens Basketball vs. UNC Greensboro
+  Spartans Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA70Qd\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Freedom Hall Civic Center-TN\, Johnson City
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA70Qd
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAk7J8@whats-happening.natel628.github.io
+DTSTAMP:20261218T130029Z
+DTSTART:20261219T170000
+DTEND:20261219T193000
+SUMMARY:Dayshift - Ages 21+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAk7J8\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Blackbox Theater - Charlotte\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAk7J8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7oaA@whats-happening.natel628.github.io
+DTSTAMP:20261218T130029Z
+DTSTART:20261219T180000
+DTEND:20261219T203000
+SUMMARY:Jiayoing Summers - Ages 18+
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7oaA\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Comedy Club at Duckworth's\, Charlotte
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7oaA
 END:VEVENT
 END:VCALENDAR
