@@ -6,10 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Atlanta\, GA
 X-WR-CALDESC:Upcoming events within 100 miles of Atlanta\, GA.
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoB@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T120000
-DTEND:20261218T143000
+UID:tm-vvG1zZ_fT00MBO@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T120000
+DTEND:20261219T143000
+SUMMARY:Public Ice Skating 12:00PM - 1:00PM Session
+DESCRIPTION:Please enter through the rinkside door in the lower parking lo
+ t near the Convention Center facing I-16. Public Ice skating continues as
+  scheduled unless otherwise noted.\\n\\nhttps://www.ticketmaster.com/publ
+ ic-ice-skating-1200pm-100pm-session-macon-georgia-12-19-2026/event/0E0065
+ 4FE4937EA0\\n\\nRefreshed daily from live listings.
+LOCATION:Macon Coliseum\, Macon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/public-ice-skating-1200pm-100pm-session-m
+ acon-georgia-12-19-2026/event/0E00654FE4937EA0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHz8sDP4A-3CrdQ@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T123000
+DTEND:20261219T150000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -21,25 +37,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoD@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T123000
-DTEND:20261218T150000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTwu@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T130000
-DTEND:20261218T153000
+UID:tm-LvZ18QlHH9mm1vsFtso1w@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T130000
+DTEND:20261219T153000
 SUMMARY:The Christmas Carnival at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
@@ -51,10 +52,10 @@ URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
  ise-museum-tickets-7PQG9Y?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoH@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T130000
-DTEND:20261218T153000
+UID:tm-LvZ18QlHz8sDP4A-3Crdh@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T133000
+DTEND:20261219T160000
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -66,10 +67,10 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfG7@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T133000
-DTEND:20261218T160000
+UID:tm-LvZ18QlHzf3LA9EvNHt2u@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T134500
+DTEND:20261219T161500
 SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
@@ -81,379 +82,232 @@ URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
  -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoW@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T133000
-DTEND:20261218T160000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+UID:tm-vvG1zZ_4fL6GoW@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Georgia State Panthers Womens Basketball vs. Troy
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
+ tps://www.ticketmaster.com/georgia-state-panthers-womens-basketball-vs-at
+ lanta-georgia-12-19-2026/event/0E0065551F1CC47D\\n\\nRefreshed daily from
+  live listings.
+LOCATION:GSU Convocation Center\, Atlanta
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+URL:https://www.ticketmaster.com/georgia-state-panthers-womens-basketball-
+ vs-atlanta-georgia-12-19-2026/event/0E0065551F1CC47D
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1zZ_ok4nJfH@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T140000
-DTEND:20261218T163000
+UID:tm-Z7r9jZ1A7OPa7@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Mrs. Doubtfire (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7OPa7\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Fox Theatre - Atlanta\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7OPa7
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70gC4@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:A Christmas Carol
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70gC4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Alliance Theatre - Coca-Cola Stage\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70gC4
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_6K15XL1@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Atlanta Ballet Presents The Nutcracker
+DESCRIPTION:Before you purchase\, please note: Tickets are required for al
+ l attendees\, regardless of age. The Nutcracker is not recommended for ch
+ ildren under the age of four. Offer codes must be entered prior to select
+ ing seats and may not be applicable to all performances. Performance poli
+ cies: Please arrive 4\\n\\nhttps://www.ticketmaster.com/atlanta-ballet-pr
+ esents-the-nutcracker-atlanta-georgia-12-19-2026/event/0E006474CA2FE7CA\\
+ n\\nRefreshed daily from live listings.
+LOCATION:Cobb Energy Performing Arts Centre\, Atlanta
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/atlanta-ballet-presents-the-nutcracker-at
+ lanta-georgia-12-19-2026/event/0E006474CA2FE7CA
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_ok4lU43@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
 SUMMARY:Tours: Truist Park
 DESCRIPTION:Tours begin based on the following schedule: In-Season (April-
  September/Playoffs) Monday - Saturday : 10:00am\, 11:00am\, Noon\, 1:00pm
  \, 2:00pm Sundays: 1:00pm\, 3:00pm Off-Season (Oct-Mar) Mon-Sat: 10:00am\
  , 12:00pm\, 2:00pm Tours are 90 minutes in length. No Tours are given if 
  a day game is being played\\n\\nhttps://www.ticketmaster.com/tours-truist
- -park-atlanta-georgia-12-18-2026/event/0E00651195AA653C\\n\\nRefreshed da
+ -park-atlanta-georgia-12-19-2026/event/0E00651195AF6552\\n\\nRefreshed da
  ily from live listings.
 LOCATION:Truist Park\, Atlanta
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-18-2
- 026/event/0E00651195AA653C
+URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-19-2
+ 026/event/0E00651195AF6552
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTwC@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T140000
-DTEND:20261218T163000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
+UID:tm-Z7r9jZ1A7J_oK@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Anastasia (Touring)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoX@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T140000
-DTEND:20261218T163000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfGA@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T143000
-DTEND:20261218T170000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MIoT@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T143000
-DTEND:20261218T170000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTw2@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T150000
-DTEND:20261218T173000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3Z@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T150000
-DTEND:20261218T173000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfGk@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T153000
-DTEND:20261218T180000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3v@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T153000
-DTEND:20261218T180000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTw8@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T160000
-DTEND:20261218T183000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3e@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T160000
-DTEND:20261218T183000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfG6@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T163000
-DTEND:20261218T190000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3d@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T163000
-DTEND:20261218T190000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTwo@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T170000
-DTEND:20261218T193000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI37@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T170000
-DTEND:20261218T193000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfGF@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T173000
-DTEND:20261218T200000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3A@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T173000
-DTEND:20261218T200000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHHbyjMmbN6FTw3@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T180000
-DTEND:20261218T203000
-SUMMARY:The Christmas Carnival at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
- useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
- ings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
- ise-museum-tickets-7PQG9Y?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3k@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T180000
-DTEND:20261218T203000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHz8JW9Gw3KXfGa@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T183000
-DTEND:20261218T210000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI36@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T183000
-DTEND:20261218T210000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1zZ_FDxvrbX@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T183000
-DTEND:20261218T210000
-SUMMARY:ZARNA GARG: MILLION DOLLAR EXCUSES
-DESCRIPTION:This is a fully reserved\, seated event. All ages welcome. Doo
- rs at 5:30 PM Show at 6:30 PM.\\n\\nhttps://www.ticketmaster.com/zarna-ga
- rg-million-dollar-excuses-atlanta-georgia-12-18-2026/event/0E00648EE205E6
- 3E\\n\\nRefreshed daily from live listings.
-LOCATION:Buckhead Theatre by SCANA Energy\, Atlanta
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-atlanta
- -georgia-12-18-2026/event/0E00648EE205E63E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QlHzfb43T2F_MI3F@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T190000
-DTEND:20261218T213000
-SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
- ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Selfie Paradise Museum\, Douglasville
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
- -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AA7bvk@whats-happening.natel628.github.io
-DTSTAMP:20261218T130029Z
-DTSTART:20261218T200000
-DTEND:20261218T223000
-SUMMARY:Bloodkin and Friends - Special Guest Kevn Kinney - Ages 18+
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AA7bvk\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7J_oK\\n\\nRefreshed daily from 
  live listings.
-LOCATION:40 Watt Club\, Athens
+LOCATION:Sandy Springs Performing Arts Center\, Sandy Springs
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7bvk
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7J_oK
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHH9mm1vsFtso1S@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:The Christmas Carnival at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
+ useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
+ ings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
+ ise-museum-tickets-7PQG9Y?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_fT0P6BY@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T140000
+DTEND:20261219T163000
+SUMMARY:Public Ice Skating 2:00PM - 3:00PM Session
+DESCRIPTION:Please enter through the rinkside door in the lower parking lo
+ t near the Convention Center facing I-16. Public Ice skating continues as
+  scheduled unless otherwise noted.\\n\\nhttps://www.ticketmaster.com/publ
+ ic-ice-skating-200pm-300pm-session-macon-georgia-12-19-2026/event/0E00654
+ FE4947EB0\\n\\nRefreshed daily from live listings.
+LOCATION:Macon Coliseum\, Macon
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/public-ice-skating-200pm-300pm-session-ma
+ con-georgia-12-19-2026/event/0E00654FE4947EB0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzf3LA9EvNHt2C@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T141500
+DTEND:20261219T164500
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHz8sDP4A-3Crdj@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T143000
+DTEND:20261219T170000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHH9mm1vsFtso1V@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T150000
+DTEND:20261219T173000
+SUMMARY:The Christmas Carnival at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/the-christmas-carnival-at-selfie-paradise-m
+ useum-tickets-7PQG9Y?ref=ticketmaster\\n\\nRefreshed daily from live list
+ ings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/the-christmas-carnival-at-selfie-parad
+ ise-museum-tickets-7PQG9Y?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vvG1zZ_ury_lMi@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T150000
+DTEND:20261219T173000
+SUMMARY:The Nutcracker with Live Orchestra - (Gwinnett Ballet Theatre)
+DESCRIPTION:Ages 2 and older require a ticket. No Refunds. No Exchanges. P
+ ricing\, line-up\, and production setup may change without notice. Ticket
+  purchases exceeding the posted ticket limit\, either within a single ord
+ er or across multiple orders\, may be subject to order(s) being voided wi
+ thout notice. Las perso\\n\\nhttps://www.ticketmaster.com/the-nutcracker-
+ with-live-orchestra-gwinnett-duluth-georgia-12-19-2026/event/0E0064D7B966
+ BDEC\\n\\nRefreshed daily from live listings.
+LOCATION:Gas South Theater\, Duluth
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-nutcracker-with-live-orchestra-gwinne
+ tt-duluth-georgia-12-19-2026/event/0E0064D7B966BDEC
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzf3LA9EvNHt22@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T151500
+DTEND:20261219T174500
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHz8sDP4A-3Crdq@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T153000
+DTEND:20261219T180000
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QlHzf3LA9EvNHt28@whats-happening.natel628.github.io
+DTSTAMP:20261219T123058Z
+DTSTART:20261219T154500
+DTEND:20261219T181500
+SUMMARY:Holiday Portraits: Capture the Magic at Selfie Paradise Museum
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holiday-portraits-capture-the-magic-at-self
+ ie-paradise-museum-tickets-6HVT5N?ref=ticketmaster\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Selfie Paradise Museum\, Douglasville
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holiday-portraits-capture-the-magic-at
+ -selfie-paradise-museum-tickets-6HVT5N?ref=ticketmaster
 END:VEVENT
 END:VCALENDAR
