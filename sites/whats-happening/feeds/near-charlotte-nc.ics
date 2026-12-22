@@ -6,73 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Charlotte\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Charlotte\, NC.
 BEGIN:VEVENT
-UID:tm-G5eVZ_G6jkXuK@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
-DTSTART:20261221T150000
-DTEND:20261221T173000
-SUMMARY:Vienna Light Orchestra
-DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
-  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
- . Note: the Carolina Theatre has the original\, historic stairs in the ba
- lcony. Please take that into consideration when buying balcony tickets. C
- ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/vienna-light-orche
- stra-charlotte-north-carolina-12-21-2026/event/2D0064C1DC1BE353\\n\\nRefr
- eshed daily from live listings.
-LOCATION:The Carolina\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/vienna-light-orchestra-charlotte-north-ca
- rolina-12-21-2026/event/2D0064C1DC1BE353
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_2pXy-h1@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
-DTSTART:20261221T190000
-DTEND:20261221T213000
-SUMMARY:Charlotte Hornets vs. Philadelphia 76ers
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/charlotte-hornets-vs-philadelphia-76ers-charlo
- tte-north-carolina-12-21-2026/event/2D0064F5BEE616CA\\n\\nRefreshed daily
-  from live listings.
-LOCATION:Spectrum Center\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/charlotte-hornets-vs-philadelphia-76ers-c
- harlotte-north-carolina-12-21-2026/event/2D0064F5BEE616CA
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5eVZ_G6j6mu9@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
-DTSTART:20261221T190000
-DTEND:20261221T213000
-SUMMARY:Vienna Light Orchestra
-DESCRIPTION:ACCESSIBILITY - Accessible seating is available online through
-  Ticketmaster by filtering on the ADA Icon and selecting Accessible Seats
- . Note: the Carolina Theatre has the original\, historic stairs in the ba
- lcony. Please take that into consideration when buying balcony tickets. C
- ASHLESS VENUE - the \\n\\nhttps://www.ticketmaster.com/vienna-light-orche
- stra-charlotte-north-carolina-12-21-2026/event/2D0064C1DC1EE357\\n\\nRefr
- eshed daily from live listings.
-LOCATION:The Carolina\, Charlotte
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/vienna-light-orchestra-charlotte-north-ca
- rolina-12-21-2026/event/2D0064C1DC1EE357
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAAEuJ@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
-DTSTART:20261221T190000
-DTEND:20261221T213000
-SUMMARY:High Point Panthers Mens Basketball vs. Loyola Maryland Greyhounds
-  Mens Basketball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAAEuJ\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Qubein Center\, High Point
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuJ
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAAJoE@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T140000
 DTEND:20261222T163000
 SUMMARY:Davidson College Wildcats Mens Basketball vs. Tennessee Martin Sky
@@ -86,7 +21,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJoE
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_G6jFruO@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T150000
 DTEND:20261222T173000
 SUMMARY:Vienna Light Orchestra
@@ -104,7 +39,7 @@ URL:https://www.ticketmaster.com/vienna-light-orchestra-charlotte-north-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_fhdpLMK@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T160000
 DTEND:20261222T183000
 SUMMARY:University of South Carolina Gamecocks Mens Basketball vs. North C
@@ -120,7 +55,7 @@ URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-me
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7ap_@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T160000
 DTEND:20261222T183000
 SUMMARY:Wake Forest Demon Deacons Mens Basketball vs. Presbyterian Blue Ho
@@ -134,7 +69,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7ap_
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe3jI@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T180000
 DTEND:20261222T203000
 SUMMARY:UNC Charlotte 49ers Mens Basketball vs. North Carolina A & T Aggie
@@ -148,7 +83,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe3jI
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_G6jaruY@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261222T190000
 DTEND:20261222T213000
 SUMMARY:Vienna Light Orchestra
@@ -166,7 +101,7 @@ URL:https://www.ticketmaster.com/vienna-light-orchestra-charlotte-north-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_4rqGcI9@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261223T190000
 DTEND:20261223T213000
 SUMMARY:Elf (2003 Film)
@@ -184,7 +119,7 @@ URL:https://www.ticketmaster.com/elf-2003-film-charlotte-north-carolina-12
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8B0jPSL@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261223T190000
 DTEND:20261223T213000
 SUMMARY:Premium Lounge- Cirque Dreams Holidaze
@@ -199,7 +134,7 @@ URL:https://www.ticketmaster.com/premium-lounge-cirque-dreams-holidaze-gre
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8BTVumP@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261223T190000
 DTEND:20261223T213000
 SUMMARY:Cirque Dreams Holidaze (Touring)
@@ -213,7 +148,7 @@ URL:https://www.ticketmaster.com/cirque-dreams-holidaze-touring-greensboro
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8B0cABN@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261224T110000
 DTEND:20261224T133000
 SUMMARY:Premium Lounge- Cirque Dreams Holidaze
@@ -228,7 +163,7 @@ URL:https://www.ticketmaster.com/premium-lounge-cirque-dreams-holidaze-gre
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8BTgcmy@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261224T110000
 DTEND:20261224T133000
 SUMMARY:Cirque Dreams Holidaze (Touring)
@@ -242,7 +177,7 @@ URL:https://www.ticketmaster.com/cirque-dreams-holidaze-touring-greensboro
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4v-ZS@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261225T190000
 DTEND:20261225T213000
 SUMMARY:Christmas Night Metal Show
@@ -256,7 +191,7 @@ URL:https://www.ticketweb.com/event/christmas-night-metal-show-the-premier
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_p9o2R3I@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T153000
 DTEND:20261226T180000
 SUMMARY:Duke's Mayo Bowl:  Illinois vs North Carolina
@@ -274,7 +209,7 @@ URL:https://www.ticketmaster.com/dukes-mayo-bowl-illinois-vs-north-charlot
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1Af8yCf@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Hourglass Kids
@@ -288,7 +223,7 @@ URL:https://www.ticketweb.com/event/hourglass-kids-the-premier-tickets/144
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7P41_@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Diva Royale Drag Queen Show (18+ Event)
@@ -301,7 +236,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P41_
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_o5q_xXW@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Greensboro Gargoyles vs Norfolk Admirals - Marvel Night
@@ -317,8 +252,23 @@ URL:https://www.ticketmaster.com/greensboro-gargoyles-vs-norfolk-admirals-
  marvel-greensboro-north-carolina-12-26-2026/event/2D006512DD662FBD
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-G5eVZ_8QFN6Fg@whats-happening.natel628.github.io
+DTSTAMP:20261222T142131Z
+DTSTART:20261226T190000
+DTEND:20261226T213000
+SUMMARY:PEE DEE ICECATS VS ROANOKE RAIL YARD DAWGS
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/pee-dee-icecats-vs-roanoke-rail-florence-south
+ -carolina-12-26-2026/event/2D006506888C7235\\n\\nRefreshed daily from liv
+ e listings.
+LOCATION:Florence Center\, Florence
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/pee-dee-icecats-vs-roanoke-rail-florence-
+ south-carolina-12-26-2026/event/2D006506888C7235
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7e7M@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T203000
 DTEND:20261226T230000
 SUMMARY:Thurston Howell - Ages 18+
@@ -331,7 +281,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7e7M
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAvPZk@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261226T220000
 DTEND:20261227T003000
 SUMMARY:NGHTMRE - Ages 18+
@@ -343,8 +293,25 @@ STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvPZk
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-G5eVZ_o5qQwTh@whats-happening.natel628.github.io
+DTSTAMP:20261222T142131Z
+DTSTART:20261227T150000
+DTEND:20261227T173000
+SUMMARY:Greensboro Gargoyles vs Norfolk Admirals - Sunday Funday
+DESCRIPTION:Ages 2 and up need a ticket for entry. First Horizon Coliseum 
+ has an updated bag policy. Please visit FirstHorizonColiseum.com for more
+  info. First Horizon Coliseum is a cashless venue. Greensboro Gargoyles s
+ hoot twice at the 117 end.\\n\\nhttps://www.ticketmaster.com/greensboro-g
+ argoyles-vs-norfolk-admirals-sunday-greensboro-north-carolina-12-27-2026/
+ event/2D006512DD6B2FDB\\n\\nRefreshed daily from live listings.
+LOCATION:First Horizon Coliseum\, Greensboro
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/greensboro-gargoyles-vs-norfolk-admirals-
+ sunday-greensboro-north-carolina-12-27-2026/event/2D006512DD6B2FDB
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_2Tpsj_n@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261227T150500
 DTEND:20261227T173500
 SUMMARY:Greenville Swamp Rabbits vs. South Carolina Stingrays
@@ -360,7 +327,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-south-carolin
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_F6kYzVc@whats-happening.natel628.github.io
-DTSTAMP:20261221T154742Z
+DTSTAMP:20261222T142131Z
 DTSTART:20261227T190000
 DTEND:20261227T213000
 SUMMARY:Gary Owen:  No Hard Feelings Tour
@@ -375,5 +342,40 @@ LOCATION:Ovens Auditorium\, Charlotte
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/gary-owen-no-hard-feelings-tour-charlotte
  -north-carolina-12-27-2026/event/2D006481C6C38D2D
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZbow_mKYN@whats-happening.natel628.github.io
+DTSTAMP:20261222T142131Z
+DTSTART:20261227T193000
+DTEND:20261227T220000
+SUMMARY:The Greatest Love of All - A Tribute to Whitney Houston
+DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
+ nt. You don't need to do a thing. We'll issue a refund to the [original m
+ ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
+ 869009) used at time of purchase\, as soon as funds are received from the
+  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/the-greatest-love
+ -of-all-a-spartanburg-south-carolina-12-27-2026/event/2D00611C99B93C23\\n
+ \\nRefreshed daily from live listings.
+LOCATION:Spartanburg Memorial Auditorium\, Spartanburg
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/the-greatest-love-of-all-a-spartanburg-so
+ uth-carolina-12-27-2026/event/2D00611C99B93C23
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eVZ_f5vM_xH@whats-happening.natel628.github.io
+DTSTAMP:20261222T142131Z
+DTSTART:20261228T180000
+DTEND:20261228T203000
+SUMMARY:University of South Carolina Gamecocks Women's Basketball vs. Gard
+ ner Webb Bulldogs Women's Basketball
+DESCRIPTION:CHILDREN AGES 2 AND UNDER ARE FREE. NO REFUNDS OR EXCHANGES. A
+ LL SALES ARE FINAL. THERE IS A CLEAR BAG POLICY IN EFFECT FOR ALL EVENTS.
+ \\n\\nhttps://www.ticketmaster.com/university-of-south-carolina-gamecocks
+ -womens-columbia-south-carolina-12-28-2026/event/2D006542C1DD98BC\\n\\nRe
+ freshed daily from live listings.
+LOCATION:Colonial Life Arena\, Columbia
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-wo
+ mens-columbia-south-carolina-12-28-2026/event/2D006542C1DD98BC
 END:VEVENT
 END:VCALENDAR
