@@ -6,70 +6,56 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Sports
 X-WR-CALDESC:Upcoming sports.
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7Pk-O@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
-DTSTART:20261224T123000
-DTEND:20261224T150000
-SUMMARY:Isleta New Mexico Bowl: Wyoming vs Tulane
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7Pk-O\\n\\nRefreshed daily from 
- live listings.
-LOCATION:University Stadium\, Albuquerque
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7Pk-O
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1zZ_ok4Yp4X@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
-DTSTART:20261224T140000
-DTEND:20261224T163000
-SUMMARY:Tours: Truist Park
-DESCRIPTION:Tours begin based on the following schedule: In-Season (April-
- September/Playoffs) Monday - Saturday : 10:00am\, 11:00am\, Noon\, 1:00pm
- \, 2:00pm Sundays: 1:00pm\, 3:00pm Off-Season (Oct-Mar) Mon-Sat: 10:00am\
- , 12:00pm\, 2:00pm Tours are 90 minutes in length. No Tours are given if 
- a day game is being played\\n\\nhttps://www.ticketmaster.com/tours-truist
- -park-atlanta-georgia-12-24-2026/event/0E00651195C1657E\\n\\nRefreshed da
- ily from live listings.
-LOCATION:Truist Park\, Atlanta
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/tours-truist-park-atlanta-georgia-12-24-2
- 026/event/0E00651195C1657E
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAZ6GM@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
-DTSTART:20261224T140000
-DTEND:20261224T163000
-SUMMARY:Sheraton Hawaii Bowl: San Diego State vs UNLV
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAZ6GM\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Clarence T. C. Ching Athletics Complex\, Honolulu
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ6GM
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv17FZ_kGkUp7BhQ@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
-DTSTART:20261224T201500
-DTEND:20261224T224500
-SUMMARY:Philadelphia Eagles vs. Houston Texans
+UID:tm-vv1A7ZkoKGkd-5hQF@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T120000
+DTEND:20261225T143000
+SUMMARY:Chicago Bears vs. Green Bay Packers
 DESCRIPTION:Flex Schedule: Please be aware that there are certain games th
  at are subject to flexible scheduling and the date and time of those game
  s may be changed from what is currently reflected on the schedule and wha
  t may appear on the ticket. For more detailed information about NFL flexi
- ble scheduling proc\\n\\nhttps://www.ticketmaster.com/philadelphia-eagles
- -vs-houston-texans-philadelphia-pennsylvania-12-24-2026/event/0200646D961
- 3A6DA\\n\\nRefreshed daily from live listings.
-LOCATION:Lincoln Financial Field\, Philadelphia
+ ble scheduling proc\\n\\nhttps://www.ticketmaster.com/chicago-bears-vs-gr
+ een-bay-packers-chicago-illinois-12-25-2026/event/04006453E12DB688\\n\\nR
+ efreshed daily from live listings.
+LOCATION:Soldier Field\, Chicago
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/philadelphia-eagles-vs-houston-texans-phi
- ladelphia-pennsylvania-12-24-2026/event/0200646D9613A6DA
+URL:https://www.ticketmaster.com/chicago-bears-vs-green-bay-packers-chicag
+ o-illinois-12-25-2026/event/04006453E12DB688
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5diZ_o6tab_6@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T120000
+DTEND:20261225T143000
+SUMMARY:New York Knicks vs. San Antonio Spurs
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/new-york-knicks-vs-san-antonio-new-york-new-yo
+ rk-12-25-2026/event/3B006511E9258647\\n\\nRefreshed daily from live listi
+ ngs.
+LOCATION:Madison Square Garden\, New York
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/new-york-knicks-vs-san-antonio-new-york-n
+ ew-york-12-25-2026/event/3B006511E9258647
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5eYZ_8SdoOz2@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T140000
+DTEND:20261225T163000
+SUMMARY:Los Angeles Lakers vs. Philadelphia 76ers
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/los-angeles-lakers-vs-philadelphia-76ers-los-a
+ ngeles-california-12-25-2026/event/2C00650CC3460E0F\\n\\nRefreshed daily 
+ from live listings.
+LOCATION:Crypto.com Arena\, Los Angeles
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/los-angeles-lakers-vs-philadelphia-76ers-
+ los-angeles-california-12-25-2026/event/2C00650CC3460E0F
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_2KruT3F@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261225T143000
 DTEND:20261225T170000
 SUMMARY:HALF PRICE: Denver Broncos v Buffalo Bills
@@ -87,7 +73,7 @@ URL:https://www.ticketmaster.com/half-price-denver-broncos-v-buffalo-denve
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_6O7adqy@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261225T143000
 DTEND:20261225T170000
 SUMMARY:Denver Broncos vs. Buffalo Bills
@@ -104,8 +90,26 @@ URL:https://www.ticketmaster.com/denver-broncos-vs-buffalo-bills-denver-co
  lorado-12-25-2026/event/1E00647804243779
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-vv177Z_8GkwKwtkA@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T143000
+DTEND:20261225T170000
+SUMMARY:Boston Celtics vs. Miami Heat
+DESCRIPTION:Please adhere to the published ticket limits. Guests attending
+  TD Garden events are advised that only small bags\, clutches\, crossbodi
+ es\, and wristlets measuring 6" x 4" x1.5" or smaller are permitted into 
+ the arena. Laptops\, tablets\, backpacks\, luggage\, briefcases\, outside
+  food/beverages\, profession\\n\\nhttps://www.ticketmaster.com/boston-cel
+ tics-vs-miami-heat-boston-massachusetts-12-25-2026/event/0100650C93CA9185
+ \\n\\nRefreshed daily from live listings.
+LOCATION:TD Garden\, Boston
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/boston-celtics-vs-miami-heat-boston-massa
+ chusetts-12-25-2026/event/0100650C93CA9185
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-vvG1HZ_F5JJEKO@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261225T171500
 DTEND:20261225T194500
 SUMMARY:Seattle Seahawks vs. Los Angeles Rams
@@ -122,8 +126,72 @@ URL:https://www.ticketmaster.com/seattle-seahawks-vs-los-angeles-rams-seat
  tle-washington-12-25-2026/event/0F006482E69A74E0
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZJoM@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T190000
+DTEND:20261225T213000
+SUMMARY:Minnesota Timberwolves vs. Oklahoma City Thunder
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZJoM\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Target Center\, Minneapolis
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZJoM
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5vVZbM3XkJ7L@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T190000
+DTEND:20261225T213000
+SUMMARY:Classic Tour at Yankee Stadium
+DESCRIPTION:CLASSIC TOUR ENTRANCE: Classic Tour guests will enter through 
+ the Hard Rock Cafe adjacent to Gate 6 (corner of 161st St. and River Ave.
+ ) Please arrive 15 minutes prior to designated tour start time. Knowledge
+ able and passionate guides lead each sixty (60)-minute Classic Tour. Clas
+ sic Tours and Lunch\\n\\nhttps://www.ticketmaster.com/classic-tour-at-yan
+ kee-stadium-bronx-new-york-12-25-2026/event/1D006374BE1A611F\\n\\nRefresh
+ ed daily from live listings.
+LOCATION:Yankee Stadium\, Bronx
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/classic-tour-at-yankee-stadium-bronx-new-
+ york-12-25-2026/event/1D006374BE1A611F
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5vVZbMKYKEG9@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T190000
+DTEND:20261225T213000
+SUMMARY:Glimpse of Greatness
+DESCRIPTION:TOUR ENTRANCE: Guests will enter through the Hard Rock Cafe ad
+ jacent to Gate 6 (corner of 161st St. and River Ave). Glimpse of Greatnes
+ s offers a quick peek inside Yankee Stadium's treasured New York Yankees 
+ Museum presented by Bank of America. This self-guided experience allows g
+ uests to explore th\\n\\nhttps://www.ticketmaster.com/glimpse-of-greatnes
+ s-bronx-new-york-12-25-2026/event/1D006374F04E7317\\n\\nRefreshed daily f
+ rom live listings.
+LOCATION:Yankee Stadium\, Bronx
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/glimpse-of-greatness-bronx-new-york-12-25
+ -2026/event/1D006374F04E7317
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5vYZ_8nSlu-k@whats-happening.natel628.github.io
+DTSTAMP:20261225T140203Z
+DTSTART:20261225T193000
+DTEND:20261225T220000
+SUMMARY:Golden State Warriors vs. Denver Nuggets
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/golden-state-warriors-vs-denver-nuggets-san-fr
+ ancisco-california-12-25-2026/event/1C00650AB3ACD846\\n\\nRefreshed daily
+  from live listings.
+LOCATION:Chase Center\, San Francisco
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/golden-state-warriors-vs-denver-nuggets-s
+ an-francisco-california-12-25-2026/event/1C00650AB3ACD846
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_p9o2R3I@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261226T153000
 DTEND:20261226T180000
 SUMMARY:Duke's Mayo Bowl:  Illinois vs North Carolina
@@ -141,7 +209,7 @@ URL:https://www.ticketmaster.com/dukes-mayo-bowl-illinois-vs-north-charlot
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_3JsFWt-@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261226T180000
 DTEND:20261226T203000
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts
@@ -158,7 +226,7 @@ URL:https://www.ticketmaster.com/knoxville-ice-bears-vs-evansville-thunder
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_o5q_xXW@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Greensboro Gargoyles vs Norfolk Admirals - Marvel Night
@@ -175,7 +243,7 @@ URL:https://www.ticketmaster.com/greensboro-gargoyles-vs-norfolk-admirals-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_8QFN6Fg@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:PEE DEE ICECATS VS ROANOKE RAIL YARD DAWGS
@@ -190,7 +258,7 @@ URL:https://www.ticketmaster.com/pee-dee-icecats-vs-roanoke-rail-florence-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_o5qQwTh@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261227T150000
 DTEND:20261227T173000
 SUMMARY:Greensboro Gargoyles vs Norfolk Admirals - Sunday Funday
@@ -207,7 +275,7 @@ URL:https://www.ticketmaster.com/greensboro-gargoyles-vs-norfolk-admirals-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_3Js1qtl@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261227T150000
 DTEND:20261227T173000
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts
@@ -224,7 +292,7 @@ URL:https://www.ticketmaster.com/knoxville-ice-bears-vs-evansville-thunder
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2Tpsj_n@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261227T150500
 DTEND:20261227T173500
 SUMMARY:Greenville Swamp Rabbits vs. South Carolina Stingrays
@@ -240,7 +308,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-south-carolin
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_oPDgfxQ@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261227T180000
 DTEND:20261227T203000
 SUMMARY:Greensboro Swarm vs. Laketown Squadron
@@ -255,7 +323,7 @@ URL:https://www.ticketmaster.com/greensboro-swarm-vs-laketown-squadron-gre
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAev8K@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T140000
 DTEND:20261228T163000
 SUMMARY:Virginia Tech Hokies Womens Basketball vs. Charleston Cougars Wome
@@ -269,7 +337,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAev8K
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA77b0@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T150000
 DTEND:20261228T173000
 SUMMARY:Georgia Bulldogs Womens Basketball vs. Georgia Southern Eagles Wom
@@ -283,7 +351,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA77b0
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_fksXd6y@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T153000
 DTEND:20261228T180000
 SUMMARY:50th Annual AAR Invitational Session One
@@ -301,7 +369,7 @@ URL:https://www.ticketmaster.com/50th-annual-aar-invitational-session-one-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_pwhYbXo@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T173000
 DTEND:20261228T200000
 SUMMARY:Ice Skating With Twin City Thunderbird Players
@@ -316,7 +384,7 @@ URL:https://www.ticketmaster.com/ice-skating-with-twin-city-thunderbird-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_f5vM_xH@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T180000
 DTEND:20261228T203000
 SUMMARY:University of South Carolina Gamecocks Women's Basketball vs. Gard
@@ -333,7 +401,7 @@ URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-wo
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KS7GcMB@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T190000
 DTEND:20261228T213000
 SUMMARY:Clemson University Tigers Women's Basketball vs. Kennesaw State Ow
@@ -349,7 +417,7 @@ URL:https://www.ticketmaster.com/clemson-university-tigers-womens-basketba
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAAEuE@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T190000
 DTEND:20261228T213000
 SUMMARY:High Point Panthers Mens Basketball vs. Pfeiffer University Falcon
@@ -363,7 +431,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAEuE
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_oPDUfxV@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261228T190000
 DTEND:20261228T213000
 SUMMARY:Greensboro Swarm vs. Windy City Bulls
@@ -378,7 +446,7 @@ URL:https://www.ticketmaster.com/greensboro-swarm-vs-windy-city-bulls-gree
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_312q6hm@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261229T120000
 DTEND:20261229T143000
 SUMMARY:Clemson University Tigers Men's Basketball vs. Virginia Cavaliers 
@@ -394,7 +462,7 @@ URL:https://www.ticketmaster.com/clemson-university-tigers-mens-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_fhd9RM0@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261229T180000
 DTEND:20261229T203000
 SUMMARY:University of South Carolina Gamecocks Mens Basketball vs. South C
@@ -410,7 +478,7 @@ URL:https://www.ticketmaster.com/university-of-south-carolina-gamecocks-me
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7vbk@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261229T190000
 DTEND:20261229T213000
 SUMMARY:Georgia Bulldogs Mens Basketball vs. North Florida Ospreys Mens Ba
@@ -424,7 +492,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7vbk
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2pXBshn@whats-happening.natel628.github.io
-DTSTAMP:20261224T140537Z
+DTSTAMP:20261225T140203Z
 DTSTART:20261229T190000
 DTEND:20261229T213000
 SUMMARY:Charlotte Hornets vs. Orlando Magic
