@@ -6,60 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Denver\, CO
 X-WR-CALDESC:Upcoming events within 100 miles of Denver\, CO.
 BEGIN:VEVENT
-UID:tm-G5vzZ_2KruT3F@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
-DTSTART:20261225T143000
-DTEND:20261225T170000
-SUMMARY:HALF PRICE: Denver Broncos v Buffalo Bills
-DESCRIPTION:**Tickets are subject to availability **Limit of four tickets 
- per household **No multiple-game purchases are allowed **Cannot be re-sol
- d or transferred **Tickets will be delivered to the buyer's mobile device
-  on the day of the game. Please be aware that this event is subject to NF
- L flexible scheduli\\n\\nhttps://www.ticketmaster.com/half-price-denver-b
- roncos-v-buffalo-denver-colorado-12-25-2026/event/1E0064F4DE37F488\\n\\nR
- efreshed daily from live listings.
-LOCATION:Empower Field At Mile High\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/half-price-denver-broncos-v-buffalo-denve
- r-colorado-12-25-2026/event/1E0064F4DE37F488
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_6O7adqy@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
-DTSTART:20261225T143000
-DTEND:20261225T170000
-SUMMARY:Denver Broncos vs. Buffalo Bills
-DESCRIPTION:Flex Schedule: Please be aware that there are certain games th
- at are subject to flexible scheduling and the date and time of those game
- s may be changed from what is currently reflected on the schedule and wha
- t may appear on the ticket. For more detailed information about NFL flexi
- ble scheduling proc\\n\\nhttps://www.ticketmaster.com/denver-broncos-vs-b
- uffalo-bills-denver-colorado-12-25-2026/event/1E00647804243779\\n\\nRefre
- shed daily from live listings.
-LOCATION:Empower Field At Mile High\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/denver-broncos-vs-buffalo-bills-denver-co
- lorado-12-25-2026/event/1E00647804243779
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1AfZUkf@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
-DTSTART:20261225T190000
-DTEND:20261225T213000
-SUMMARY:Ladies Night & Noche Sonidera
-DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/ladies-night-noche-sonidera-la-rum
- ba-tickets/14036194\\n\\nRefreshed daily from live listings.
-LOCATION:La Rumba\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/ladies-night-noche-sonidera-la-rumba-t
- ickets/14036194
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-LvZ18Ql87Og78f0rHRumM@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T130000
 DTEND:20261226T153000
 SUMMARY:KSE Venue Ball Arena Tours
@@ -73,7 +21,7 @@ URL:https://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36C
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70xGz@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T130000
 DTEND:20261226T153000
 SUMMARY:Colorado Ballet presents The Nutcracker
@@ -86,7 +34,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xGz
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZzok@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T130000
 DTEND:20261226T153000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -99,7 +47,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZzok
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZy16@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T133000
 DTEND:20261226T160000
 SUMMARY:A Christmas Carol
@@ -112,7 +60,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZy16
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ8aK@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T140000
 DTEND:20261226T163000
 SUMMARY:Elf the Musical (Touring)
@@ -125,7 +73,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ8aK
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv3jt@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T140000
 DTEND:20261226T163000
 SUMMARY:What a Glorious Feeling
@@ -138,7 +86,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3jt
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70xGx@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T183000
 DTEND:20261226T210000
 SUMMARY:Colorado Ballet presents The Nutcracker
@@ -151,7 +99,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xGx
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1AfZgOf@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Sabados Sabrosos!
@@ -167,7 +115,7 @@ URL:https://www.ticketweb.com/event/sabados-sabrosos-la-rumba-tickets/1403
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZy1F@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:A Christmas Carol
@@ -180,7 +128,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZy1F
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4eZCK@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Vicki Barbolak
@@ -197,7 +145,7 @@ URL:https://www.ticketweb.com/event/vicki-barbolak-denver-improv-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZVae@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -210,7 +158,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZVae
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ8af@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T193000
 DTEND:20261226T220000
 SUMMARY:Elf the Musical (Touring)
@@ -223,7 +171,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ8af
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv3bw@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T193000
 DTEND:20261226T220000
 SUMMARY:What a Glorious Feeling
@@ -236,7 +184,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3bw
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe_FF@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T200000
 DTEND:20261226T223000
 SUMMARY:SIDEQUEST - DJ (16 and Over)
@@ -249,7 +197,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAe_FF
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_9uBweb4@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T210000
 DTEND:20261226T233000
 SUMMARY:CLUB SLAYYY: SLAYYYTER + HYPERPOP NIGHT
@@ -260,5 +208,79 @@ LOCATION:Ophelia's Electric Soapbox\, Denver
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/club-slayyy-slayyyter-hyperpop-night-denv
  er-colorado-12-26-2026/event/1E0065737AC82615
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1A4eb0d@whats-happening.natel628.github.io
+DTSTAMP:20261226T132710Z
+DTSTART:20261226T213000
+DTEND:20261227T000000
+SUMMARY:Último Bailazo Del Año 2026
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ .\\n\\nhttps://www.ticketweb.com/event/ltimo-bailazo-del-ao-2026-stampede
+ -tickets/15098903\\n\\nRefreshed daily from live listings.
+LOCATION:Stampede\, Aurora
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/ltimo-bailazo-del-ao-2026-stampede-tic
+ kets/15098903
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1Afu9v7@whats-happening.natel628.github.io
+DTSTAMP:20261226T132710Z
+DTSTART:20261226T220000
+DTEND:20261227T003000
+SUMMARY:Decadence Pre-Party: Dillon Francis
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ .\\n\\nhttps://www.ticketweb.com/event/decadence-pre-party-dillon-francis
+ -the-church-nightclub-tickets/14357044\\n\\nRefreshed daily from live lis
+ tings.
+LOCATION:The Church Nightclub\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/decadence-pre-party-dillon-francis-the
+ -church-nightclub-tickets/14357044
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1A4vspK@whats-happening.natel628.github.io
+DTSTAMP:20261226T132710Z
+DTSTART:20261226T220000
+DTEND:20261227T003000
+SUMMARY:Madam X
+DESCRIPTION:This event is 18 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 18 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ .\\n\\nhttps://www.ticketweb.com/event/madam-x-club-vinyl-tickets/1507159
+ 3\\n\\nRefreshed daily from live listings.
+LOCATION:Club Vinyl\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/madam-x-club-vinyl-tickets/15071593
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70xGV@whats-happening.natel628.github.io
+DTSTAMP:20261226T132710Z
+DTSTART:20261227T130000
+DTEND:20261227T153000
+SUMMARY:Colorado Ballet presents The Nutcracker
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70xGV\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Ellie Caulkins Opera House\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70xGV
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZ8a4@whats-happening.natel628.github.io
+DTSTAMP:20261226T132710Z
+DTSTART:20261227T130000
+DTEND:20261227T153000
+SUMMARY:Elf the Musical (Touring)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZ8a4\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Buell Theatre\, Denver
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ8a4
 END:VEVENT
 END:VCALENDAR

@@ -6,22 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Asheville\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Asheville\, NC.
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4v-ZS@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
-DTSTART:20261225T190000
-DTEND:20261225T213000
-SUMMARY:Christmas Night Metal Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/christmas-night-metal-show-the-premier-tick
- ets/15061033\\n\\nRefreshed daily from live listings.
-LOCATION:The Premier\, Hickory
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/christmas-night-metal-show-the-premier
- -tickets/15061033
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_J@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T140000
 DTEND:20261226T163000
 SUMMARY:Elf the Musical
@@ -34,7 +20,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_J
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_p9o2R3I@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T153000
 DTEND:20261226T180000
 SUMMARY:Duke's Mayo Bowl:  Illinois vs North Carolina
@@ -52,7 +38,7 @@ URL:https://www.ticketmaster.com/dukes-mayo-bowl-illinois-vs-north-charlot
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_3JsFWt-@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T180000
 DTEND:20261226T203000
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts
@@ -69,7 +55,7 @@ URL:https://www.ticketmaster.com/knoxville-ice-bears-vs-evansville-thunder
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_4mLEhof@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T180000
 DTEND:20261226T203000
 SUMMARY:Smokies Winter Wonderland Light Show
@@ -84,7 +70,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pCCek6_@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T180000
 DTEND:20261226T203000
 SUMMARY:Smokies Winter Wonderland Train Ride
@@ -99,7 +85,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1Af8yCf@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Hourglass Kids
@@ -113,7 +99,7 @@ URL:https://www.ticketweb.com/event/hourglass-kids-the-premier-tickets/144
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A7P41_@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T190000
 DTEND:20261226T213000
 SUMMARY:Diva Royale Drag Queen Show (18+ Event)
@@ -126,7 +112,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A7P41_
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_E@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T193000
 DTEND:20261226T220000
 SUMMARY:Elf the Musical
@@ -139,7 +125,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_E
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7e7M@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261226T203000
 DTEND:20261226T230000
 SUMMARY:Thurston Howell - Ages 18+
@@ -152,7 +138,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7e7M
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_3Js1qtl@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T150000
 DTEND:20261227T173000
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts
@@ -169,7 +155,7 @@ URL:https://www.ticketmaster.com/knoxville-ice-bears-vs-evansville-thunder
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1A70U_I@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T150000
 DTEND:20261227T173000
 SUMMARY:Elf the Musical
@@ -182,7 +168,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1A70U_I
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2Tpsj_n@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T150500
 DTEND:20261227T173500
 SUMMARY:Greenville Swamp Rabbits vs. South Carolina Stingrays
@@ -198,7 +184,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-south-carolin
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_4mLIhob@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T180000
 DTEND:20261227T203000
 SUMMARY:Smokies Winter Wonderland Light Show
@@ -213,7 +199,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pCCdp6V@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T180000
 DTEND:20261227T203000
 SUMMARY:Smokies Winter Wonderland Train Ride
@@ -228,7 +214,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZbow_mKYN@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261227T193000
 DTEND:20261227T220000
 SUMMARY:The Greatest Love of All - A Tribute to Whitney Houston
@@ -246,7 +232,7 @@ URL:https://www.ticketmaster.com/the-greatest-love-of-all-a-spartanburg-so
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pU8JyOz@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261228T180000
 DTEND:20261228T203000
 SUMMARY:Smokies Winter Wonderland Train Ride
@@ -261,7 +247,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pp3SbvN@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261228T180000
 DTEND:20261228T203000
 SUMMARY:Smokies Winter Wonderland Light Show
@@ -276,7 +262,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KS7GcMB@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261228T190000
 DTEND:20261228T213000
 SUMMARY:Clemson University Tigers Women's Basketball vs. Kennesaw State Ow
@@ -292,7 +278,7 @@ URL:https://www.ticketmaster.com/clemson-university-tigers-womens-basketba
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4v9Ad@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261228T200000
 DTEND:20261228T223000
 SUMMARY:Service Industry Night
@@ -308,7 +294,7 @@ URL:https://www.ticketweb.com/event/service-industry-night-the-808-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_312q6hm@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261229T120000
 DTEND:20261229T143000
 SUMMARY:Clemson University Tigers Men's Basketball vs. Virginia Cavaliers 
@@ -324,7 +310,7 @@ URL:https://www.ticketmaster.com/clemson-university-tigers-mens-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2pXBshn@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261229T190000
 DTEND:20261229T213000
 SUMMARY:Charlotte Hornets vs. Orlando Magic
@@ -339,7 +325,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-orlando-magic-charlo
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_32c0Sx0@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261229T193000
 DTEND:20261229T220000
 SUMMARY:Godsmack
@@ -357,7 +343,7 @@ URL:https://www.ticketmaster.com/godsmack-cherokee-north-carolina-12-29-20
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_K91iLbJ@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261229T193000
 DTEND:20261229T220000
 SUMMARY:Godsmack | Official Caesars Ticket + Hotel Packages
@@ -373,7 +359,7 @@ URL:https://travel.ticketmaster.com/en-US/event/181929968/pf?_uid=01e06df2
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KjBnXaR@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261230T193000
 DTEND:20261230T220000
 SUMMARY:Toy Factory Project
@@ -388,7 +374,7 @@ URL:https://www.ticketmaster.com/toy-factory-project-spartanburg-south-car
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KMGpw-O@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261230T200000
 DTEND:20261230T223000
 SUMMARY:Mountain Grass Unit
@@ -402,7 +388,7 @@ URL:https://www.etix.com/ticket/p/77511027/mountain-grass-unit-asheville-t
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAe8qV@whats-happening.natel628.github.io
-DTSTAMP:20261225T140203Z
+DTSTAMP:20261226T132710Z
 DTSTART:20261230T200000
 DTEND:20261230T223000
 SUMMARY:Mountain Grass Unit
