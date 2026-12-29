@@ -6,71 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Denver\, CO
 X-WR-CALDESC:Upcoming events within 100 miles of Denver\, CO.
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4vaPN@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
-DTSTART:20261228T180000
-DTEND:20261228T203000
-SUMMARY:Modern Swing Mondays
-DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/modern-swing-mondays-stampede-tick
- ets/15049963\\n\\nRefreshed daily from live listings.
-LOCATION:Stampede\, Aurora
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/modern-swing-mondays-stampede-tickets/
- 15049963
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_48nfnPg@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
-DTSTART:20261228T200000
-DTEND:20261228T223000
-SUMMARY:MAGIC ULTIMATES
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/magic-ultimates-denver-colorado-12-28-2026/eve
- nt/1E0065542A52A975\\n\\nRefreshed daily from live listings.
-LOCATION:Paramount Theatre\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/magic-ultimates-denver-colorado-12-28-202
- 6/event/1E0065542A52A975
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_bTZVp62@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
-DTSTART:20261228T200000
-DTEND:20261228T223000
-SUMMARY:Paramount Theatre Club Seating: Magic Ultimates
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/paramount-theatre-club-seating-magic-ultimates
- -denver-colorado-12-28-2026/event/1E00658FC0D161CF\\n\\nRefreshed daily f
- rom live listings.
-LOCATION:Paramount Theatre\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/paramount-theatre-club-seating-magic-ulti
- mates-denver-colorado-12-28-2026/event/1E00658FC0D161CF
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5vzZ_8mM9D-Z@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
-DTSTART:20261228T203000
-DTEND:20261228T230000
-SUMMARY:Denver Nuggets v Minnesota Timberwolves
-DESCRIPTION:By purchasing\, you share your contact details and ticket sale
- s data with the NBA Family including the Denver Nuggets. For example\, th
- e NBA Family may use this data to better understand fan engagement\, cust
- omize services\, and for advertising. For more information\, see https://
- www.nba.com/privacy-poli\\n\\nhttps://www.ticketmaster.com/denver-nuggets
- -v-minnesota-timberwolves-denver-colorado-12-28-2026/event/1E00650BB75FB8
- 40\\n\\nRefreshed daily from live listings.
-LOCATION:Ball Arena\, Denver
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/denver-nuggets-v-minnesota-timberwolves-d
- enver-colorado-12-28-2026/event/1E00650BB75FB840
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7aOa@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T180000
 DTEND:20261229T203000
 SUMMARY:Colorado Buffaloes Mens Basketball vs. Denver Pioneers Mens Basket
@@ -84,7 +21,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7aOa
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_CBwHaWX@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T190000
 DTEND:20261229T213000
 SUMMARY:Colorado Avalanche v St. Louis Blues
@@ -102,7 +39,7 @@ URL:https://www.ticketmaster.com/colorado-avalanche-v-st-louis-blues-denve
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZzoF@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T190000
 DTEND:20261229T213000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -115,7 +52,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZzoF
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAv3bV@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T193000
 DTEND:20261229T220000
 SUMMARY:What a Glorious Feeling
@@ -128,7 +65,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAv3bV
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_48c_QnB@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T200000
 DTEND:20261229T223000
 SUMMARY:MAGIC ULTIMATES
@@ -142,7 +79,7 @@ URL:https://www.ticketmaster.com/magic-ultimates-denver-colorado-12-29-202
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_bTvhUaS@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261229T200000
 DTEND:20261229T223000
 SUMMARY:Paramount Theatre Club Seating: Magic Ultimates
@@ -157,7 +94,7 @@ URL:https://www.ticketmaster.com/paramount-theatre-club-seating-magic-ulti
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmNwZnig6uNmgm4y@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T103000
 DTEND:20261230T130000
 SUMMARY:KSE Venue Ball Arena Tours
@@ -171,7 +108,7 @@ URL:https://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36C
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZUoa@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T105900
 DTEND:20261230T132900
 SUMMARY:Decadence
@@ -184,7 +121,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUoa
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-LvZ18QmNwZtLUaUuNjVN2@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T130000
 DTEND:20261230T153000
 SUMMARY:KSE Venue Ball Arena Tours
@@ -198,7 +135,7 @@ URL:https://www.universe.com/events/kse-venue-ball-arena-tours-tickets-36C
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZzoa@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T130000
 DTEND:20261230T153000
 SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
@@ -211,7 +148,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZzoa
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA70a0@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T130000
 DTEND:20261230T153000
 SUMMARY:Colorado State University Rams Womens Basketball vs. South Dakota 
@@ -225,7 +162,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA70a0
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_48sUQgk@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T140000
 DTEND:20261230T163000
 SUMMARY:Magic Ultimates
@@ -239,7 +176,7 @@ URL:https://www.ticketmaster.com/magic-ultimates-denver-colorado-12-30-202
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5vzZ_bTvDk57@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T140000
 DTEND:20261230T163000
 SUMMARY:Paramount Theatre Club Seating: Magic Ultimates
@@ -254,7 +191,7 @@ URL:https://www.ticketmaster.com/paramount-theatre-club-seating-magic-ulti
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZUoF@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T180000
 DTEND:20261230T203000
 SUMMARY:Decadence
@@ -267,7 +204,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUoF
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1AfAKk7@whats-happening.natel628.github.io
-DTSTAMP:20261228T165736Z
+DTSTAMP:20261229T151403Z
 DTSTART:20261230T180000
 DTEND:20261230T203000
 SUMMARY:Ladies Night 2026
@@ -280,5 +217,72 @@ LOCATION:Stampede\, Aurora
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/ladies-night-2026-stampede-tickets/141
  53184
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1A70vO-@whats-happening.natel628.github.io
+DTSTAMP:20261229T151403Z
+DTSTART:20261230T180000
+DTEND:20261230T203000
+SUMMARY:Ladies Night at Stampede
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1A70vO-\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Stampede - Aurora\, Aurora
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A70vO-
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7ooo@whats-happening.natel628.github.io
+DTSTAMP:20261229T151403Z
+DTSTART:20261230T180000
+DTEND:20261230T203000
+SUMMARY:Colorado Buffaloes Womens Basketball vs. Arizona State Sun Devils 
+ Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7ooo\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:CU Events Center\, Boulder
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7ooo
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AA7xkp@whats-happening.natel628.github.io
+DTSTAMP:20261229T151403Z
+DTSTART:20261230T183000
+DTEND:20261230T210000
+SUMMARY:Air Force Academy Falcons Womens Basketball vs. Wyoming Cowgirls W
+ omens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AA7xkp\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Clune Arena\, USAF Academy
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7xkp
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZzo8@whats-happening.natel628.github.io
+DTSTAMP:20261229T151403Z
+DTSTART:20261230T190000
+DTEND:20261230T213000
+SUMMARY:Joseph and the Amazing Technicolor Dreamcoat
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZzo8\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Arvada Center\, Arvada
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZzo8
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvk8O@whats-happening.natel628.github.io
+DTSTAMP:20261229T151403Z
+DTSTART:20261230T190000
+DTEND:20261230T213000
+SUMMARY:The Infamous Stringdusters - Night 1
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvk8O\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Boulder Theater\, Boulder
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvk8O
 END:VEVENT
 END:VCALENDAR
