@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Chicago\, IL
 X-WR-CALDESC:Upcoming events within 100 miles of Chicago\, IL.
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6U6Tx2C_m0Hm2f@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T121500
-DTEND:20261230T144500
+UID:tm-LvZ18Qt6U6Tx2C_m0Hm2O@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T121500
+DTEND:20261231T144500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -21,10 +21,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6U6Tx2C_m0Hm24@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T123000
-DTEND:20261230T150000
+UID:tm-LvZ18Qt6U6Tx2C_m0Hm2-@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T123000
+DTEND:20261231T150000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -36,10 +36,24 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6U6Tx2C_m0Hm2p@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T124500
-DTEND:20261230T151500
+UID:tm-1AtZk4NGkdz5O0n@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T124500
+DTEND:20261231T151500
+SUMMARY:Classic Stadium Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/classic-stadium-tour-soldier-field-tickets/
+ 14415714?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
+LOCATION:Soldier Field\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/classic-stadium-tour-soldier-field-tic
+ kets/14415714?REFERRAL_ID=tmfeed
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6U6Tx2C_m0Hm2x@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T124500
+DTEND:20261231T151500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -51,37 +65,24 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A700_8@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T130000
-DTEND:20261230T153000
-SUMMARY:A Midsummer Night's Dream
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A700_8\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Chicago Shakespeare Theater\, Chicago
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A700_8
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1jZ_CUylKeP@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T130000
-DTEND:20261230T153000
+UID:tm-vvG1jZ_CUyiNet@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T130000
+DTEND:20261231T153000
 SUMMARY:Potted Potter (Chicago)
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/potted-potter-chicago-chicago-illinois-12-30-2
- 026/event/070064EDB9AD30A5\\n\\nRefreshed daily from live listings.
+ tps://www.ticketmaster.com/potted-potter-chicago-chicago-illinois-12-31-2
+ 026/event/070064EDB9B230A9\\n\\nRefreshed daily from live listings.
 LOCATION:Broadway Playhouse at Water Tower Place\, Chicago
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/potted-potter-chicago-chicago-illinois-12
- -30-2026/event/070064EDB9AD30A5
+ -31-2026/event/070064EDB9B230A9
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z6@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T130000
-DTEND:20261230T153000
+UID:tm-LvZ18Qt6lwLx2C_m0H3zj@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T130000
+DTEND:20261231T153000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -93,23 +94,23 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1A7-M4O@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T130000
-DTEND:20261230T153000
+UID:tm-Z7r9jZ1A7-M4x@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T130000
+DTEND:20261231T153000
 SUMMARY:Disney's Frozen the Musical
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1A7-M4O\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1A7-M4x\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Marriott Theater - Lincolnshire IL\, Lincolnshire
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-M4O
+URL:https://www.ticketmaster.com/event/Z7r9jZ1A7-M4x
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zF@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T131500
-DTEND:20261230T154500
+UID:tm-LvZ18Qt6lwLx2C_m0H3zq@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T131500
+DTEND:20261231T154500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -121,10 +122,24 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3za@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T133000
-DTEND:20261230T160000
+UID:tm-1k18vPxdGA1UZli@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T133000
+DTEND:20261231T160000
+SUMMARY:Classic Stadium Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketweb.com/event/classic-stadium-tour-soldier-field-tickets/
+ 15101123?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings.
+LOCATION:Soldier Field\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/classic-stadium-tour-soldier-field-tic
+ kets/15101123?REFERRAL_ID=tmfeed
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zr@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T133000
+DTEND:20261231T160000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -136,10 +151,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z1@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T134500
-DTEND:20261230T161500
+UID:tm-LvZ18Qt6lwLx2C_m0H3zL@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T134500
+DTEND:20261231T161500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -151,72 +166,54 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvPo4@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T140000
-DTEND:20261230T163000
-SUMMARY:Notre Dame Fighting Irish Mens Basketball vs. Stanford Cardinal Me
- ns Basketball
+UID:tm-LvZ18Qt6lwLx2C_m0H3zO@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T140000
+DTEND:20261231T163000
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvPo4\\n\\nRefreshed daily from 
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAZyoZ@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T140000
+DTEND:20261231T163000
+SUMMARY:A Christmas Carol (Children under 5 are not permitted in the theat
+ er)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZyoZ\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Purcell Pavilion\, Notre Dame
+LOCATION:Goodman Theatre - Albert\, Chicago
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvPo4
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZyoZ
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z5@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T140000
-DTEND:20261230T163000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vv17jZ_eGkDDltfQ@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T140000
-DTEND:20261230T163000
+UID:tm-vv17jZ_eGkDDcafr@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T140000
+DTEND:20261231T163000
 SUMMARY:Music Theater Works Presents: Hairspray
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketmaster.com/music-theater-works-presents-hairspray-skokie-
- illinois-12-30-2026/event/0700642EFBAE951A\\n\\nRefreshed daily from live
+ illinois-12-31-2026/event/0700642EFBB4951E\\n\\nRefreshed daily from live
   listings.
 LOCATION:George Van Dusen Theatre at North Shore Center\, Skokie
 STATUS:CONFIRMED
 URL:https://www.ticketmaster.com/music-theater-works-presents-hairspray-sk
- okie-illinois-12-30-2026/event/0700642EFBAE951A
+ okie-illinois-12-31-2026/event/0700642EFBB4951E
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vv1kjZ_K1AG7X396@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T140000
-DTEND:20261230T163000
-SUMMARY:The Unauthorized Hallmark(ish) Parody Musical
-DESCRIPTION:Unfortunately\, the Event Organizer has had to cancel your eve
- nt. You don't need to do a thing. We'll issue a refund to the [original m
- ethod of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074
- 869009) used at time of purchase\, as soon as funds are received from the
-  Event Organizer. It \\n\\nhttps://www.ticketmaster.com/the-unauthorized-
- hallmarkish-parody-musical-milwaukee-wisconsin-12-30-2026/event/070065328
- 5F925C7\\n\\nRefreshed daily from live listings.
-LOCATION:Wilson Theater at Vogel Hall\, Milwaukee
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/the-unauthorized-hallmarkish-parody-music
- al-milwaukee-wisconsin-12-30-2026/event/0700653285F925C7
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zG@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T141500
-DTEND:20261230T164500
+UID:tm-LvZ18Qt6lwLx2C_m0H3z-@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T141500
+DTEND:20261231T164500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -228,10 +225,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zu@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T143000
-DTEND:20261230T170000
+UID:tm-LvZ18Qt6lwLx2C_m0H3zx@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T143000
+DTEND:20261231T170000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -243,24 +240,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-vvG1jZ_CMBqPJS@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T143000
-DTEND:20261230T170000
-SUMMARY:Vape! The Grease Parody
-DESCRIPTION:Recommended for ages 13+ due to some mature subject matter.\\n
- \\nhttps://www.ticketmaster.com/vape-the-grease-parody-chicago-illinois-1
- 2-30-2026/event/070064EDFA7659B3\\n\\nRefreshed daily from live listings.
-LOCATION:Apollo Theater\, Chicago
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/vape-the-grease-parody-chicago-illinois-1
- 2-30-2026/event/070064EDFA7659B3
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zC@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T144500
-DTEND:20261230T171500
+UID:tm-LvZ18Qt6lwLx2C_m0H3zN@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T144500
+DTEND:20261231T171500
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -272,10 +255,10 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z2@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T150000
-DTEND:20261230T173000
+UID:tm-LvZ18Qt6lwLx2C_m0H3z0@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T150000
+DTEND:20261231T173000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -287,144 +270,159 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvzak@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T150000
-DTEND:20261230T173000
-SUMMARY:DePaul Blue Demons Mens Basketball vs. Seton Hall Pirates Mens Bas
- ketball
+UID:tm-vv11vYvP4_0pQ_vG@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T150500
+DTEND:20261231T173500
+SUMMARY:Milwaukee Wave vs. San Diego Sockers
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvzak\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/milwaukee-wave-vs-san-diego-sockers-milwaukee-
+ wisconsin-12-31-2026/event/070065559916699B\\n\\nRefreshed daily from liv
+ e listings.
+LOCATION:UW - Milwaukee Panther Arena \, Milwaukee
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/milwaukee-wave-vs-san-diego-sockers-milwa
+ ukee-wisconsin-12-31-2026/event/070065559916699B
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zP@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T151500
+DTEND:20261231T174500
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zJ@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T153000
+DTEND:20261231T180000
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zE@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T154500
+DTEND:20261231T181500
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zI@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T160000
+DTEND:20261231T183000
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv1k8Z_okKG7B4c-@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T160000
+DTEND:20261231T183000
+SUMMARY:Rockford IceHogs vs. Chicago Wolves
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/rockford-icehogs-vs-chicago-wolves-rockford-il
+ linois-12-31-2026/event/0400651193E95B61\\n\\nRefreshed daily from live l
+ istings.
+LOCATION:BMO Center\, Rockford
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/rockford-icehogs-vs-chicago-wolves-rockfo
+ rd-illinois-12-31-2026/event/0400651193E95B61
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zt@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T161500
+DTEND:20261231T184500
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zn@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T163000
+DTEND:20261231T190000
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18Qt6lwLx2C_m0H3zl@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T164500
+DTEND:20261231T191500
+SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
+ chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
+ stings.
+LOCATION:The Fields Studios\, Chicago
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
+ feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-Z7r9jZ1AAvbQF@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:Notre Dame Fighting Irish Womens Basketball vs. California Golden 
+ Bears Womens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAvbQF\\n\\nRefreshed daily from 
  live listings.
-LOCATION:Wintrust Arena\, Chicago
+LOCATION:Purcell Pavilion\, Notre Dame
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvzak
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvbQF
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z8@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T151500
-DTEND:20261230T174500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zo@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T153000
-DTEND:20261230T180000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z3@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T154500
-DTEND:20261230T181500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zK@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T160000
-DTEND:20261230T183000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-vvG1jZ_5lO5Ayf@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T160000
-DTEND:20261230T183000
-SUMMARY:Kwik Trip Holiday Face-Off presented by Toyota
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/kwik-trip-holiday-faceoff-presented-by-milwauk
- ee-wisconsin-12-30-2026/event/070064BAE02C5E54\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Fiserv Forum\, Milwaukee
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/kwik-trip-holiday-faceoff-presented-by-mi
- lwaukee-wisconsin-12-30-2026/event/070064BAE02C5E54
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zf@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T161500
-DTEND:20261230T184500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z4@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T163000
-DTEND:20261230T190000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zp@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T164500
-DTEND:20261230T191500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18Q4TKs8TpWZZvb6Ps@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T170000
-DTEND:20261230T193000
+UID:tm-LvZ18Q4TKs8TpWZZvb6Pw@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
 SUMMARY:Light Of Christmas Drive Thru
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/light-of-christmas-drive-thru-tickets-1TXL9
@@ -435,10 +433,10 @@ URL:https://www.universe.com/events/light-of-christmas-drive-thru-tickets-
  1TXL9D?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z9@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T170000
-DTEND:20261230T193000
+UID:tm-LvZ18Qt6lwLx2C_m0H3zi@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
 SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
@@ -450,33 +448,101 @@ URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
  feel-chicago-tickets-XZFMJ7?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3zb@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T171500
-DTEND:20261230T194500
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
+UID:tm-rZ7HnEZ1AfPNpK@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:Greg Warren : Impulse Buy Comedy Tour
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ . By purchasing tickets to this event\, you are authorizing this charge a
+ nd agreeing to our te\\n\\nhttps://www.ticketweb.com/event/greg-warren-im
+ pulse-buy-milwaukee-improv-main-room-tickets/14963593\\n\\nRefreshed dail
+ y from live listings.
+LOCATION:Milwaukee Improv (Main Room)\, Brookfield
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+URL:https://www.ticketweb.com/event/greg-warren-impulse-buy-milwaukee-impr
+ ov-main-room-tickets/14963593
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18Qt6lwLx2C_m0H3z_@whats-happening.natel628.github.io
-DTSTAMP:20261230T143206Z
-DTSTART:20261230T173000
-DTEND:20261230T200000
-SUMMARY:Balloon Museum | EmotionAir - Art You Can Feel - Chicago
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/balloon-museum-emotionair-art-you-can-feel-
- chicago-tickets-XZFMJ7?ref=ticketmaster\\n\\nRefreshed daily from live li
- stings.
-LOCATION:The Fields Studios\, Chicago
+UID:tm-vv17jZ_8GkRtQM3A@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:Harlem Globetrotters: Rivalry Tour Presented By Sprite
+DESCRIPTION:A warning to any fans with light sensitivity that strobing eff
+ ects will be used during light shows within the Harlem Globetrotters game
+ . By purchasing this ticket\, you give permission to use your likeness.\\
+ n\\nhttps://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presen
+ ted-by-milwaukee-wisconsin-12-31-2026/event/0700650BE96B7485\\n\\nRefresh
+ ed daily from live listings.
+LOCATION:Fiserv Forum\, Milwaukee
 STATUS:CONFIRMED
-URL:https://www.universe.com/events/balloon-museum-emotionair-art-you-can-
- feel-chicago-tickets-XZFMJ7?ref=ticketmaster
+URL:https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-present
+ ed-by-milwaukee-wisconsin-12-31-2026/event/0700650BE96B7485
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17jZ_8GkURgfWc@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:MVP Court Pass (Check In By 4:30 PM)
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/mvp-court-pass-check-in-by-milwaukee-wisconsin
+ -12-31-2026/event/0700650DAFD54F6D\\n\\nRefreshed daily from live listing
+ s.
+LOCATION:Fiserv Forum\, Milwaukee
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/mvp-court-pass-check-in-by-milwaukee-wisc
+ onsin-12-31-2026/event/0700650DAFD54F6D
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17jZ_8GkUVkgCr@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:Ultimate Fan Pass: 30-min Exclusive On-Court Access from 3:30 - 4:
+ 00PM
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/ultimate-fan-pass-30min-exclusive-oncourt-milw
+ aukee-wisconsin-12-31-2026/event/0700650DB41B539E\\n\\nRefreshed daily fr
+ om live listings.
+LOCATION:Fiserv Forum\, Milwaukee
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/ultimate-fan-pass-30min-exclusive-oncourt
+ -milwaukee-wisconsin-12-31-2026/event/0700650DB41B539E
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-vv17jZ_8GkUin0I4@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T170000
+DTEND:20261231T193000
+SUMMARY:Limited Edition Rivals Replica Game Ball From Spalding®
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/limited-edition-rivals-replica-game-ball-milwa
+ ukee-wisconsin-12-31-2026/event/0700650DACAA4A15\\n\\nRefreshed daily fro
+ m live listings.
+LOCATION:Fiserv Forum\, Milwaukee
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/limited-edition-rivals-replica-game-ball-
+ milwaukee-wisconsin-12-31-2026/event/0700650DACAA4A15
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-rZ7HnEZ1Afvoe7@whats-happening.natel628.github.io
+DTSTAMP:20261231T144357Z
+DTSTART:20261231T180000
+DTEND:20261231T203000
+SUMMARY:Kingston Mines New Year's Eve Blues Bash
+DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
+  valid identification indicating that they are at least 21 years of age w
+ ill not be admitted to this event\, and will not be eligible for a refund
+ . 21 years and over\\n\\nhttps://www.ticketweb.com/event/kingston-mines-n
+ ew-years-eve-kingston-mines-chicago-tickets/14051084\\n\\nRefreshed daily
+  from live listings.
+LOCATION:Kingston Mines - Chicago Blues Center\, Chicago
+STATUS:CONFIRMED
+URL:https://www.ticketweb.com/event/kingston-mines-new-years-eve-kingston-
+ mines-chicago-tickets/14051084
 END:VEVENT
 END:VCALENDAR
