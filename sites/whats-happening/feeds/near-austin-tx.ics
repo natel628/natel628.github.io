@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Austin\, TX
 X-WR-CALDESC:Upcoming events within 100 miles of Austin\, TX.
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE74X@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T130000
-DTEND:20270101T153000
+UID:tm-LvZ18QnGLAv-oM6soR6q-@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T120000
+DTEND:20270102T143000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -20,10 +20,10 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE74T@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T140000
-DTEND:20270101T163000
+UID:tm-LvZ18QnGqQ0RbhWNm46Cs@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T130000
+DTEND:20270102T153000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -34,10 +34,10 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pZ@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T150000
-DTEND:20270101T173000
+UID:tm-LvZ18QnGqQ0RbhWNm46Cw@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T140000
+DTEND:20270102T163000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -48,10 +48,10 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pv@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T160000
-DTEND:20270101T183000
+UID:tm-LvZ18QnGqQ0RbhWNm46CS@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T150000
+DTEND:20270102T173000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -62,10 +62,10 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pe@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T170000
-DTEND:20270101T193000
+UID:tm-LvZ18QnGqQ0RbhWNm46CV@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T160000
+DTEND:20270102T183000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -76,25 +76,52 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-16e0Z__FoG7U-IK@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T180000
-DTEND:20270101T203000
+UID:tm-Z7r9jZ1AAZUAw@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T170000
+DTEND:20270102T193000
+SUMMARY:Texas Longhorns Mens Basketball vs. Florida Gators Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZUAw\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Moody Center ATX\, Austin
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZUAw
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46Cg@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T170000
+DTEND:20270102T193000
+SUMMARY:Holidays at The Rock Skating Rink
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
+ B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
+LOCATION:The Rock at La Cantera\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
+ ets-8B9V0M?ref=ticketmaster
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-16e0Z__FoG7Uslk@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T180000
+DTEND:20270102T203000
 SUMMARY:Ralph Barbosa
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketweb.com/event/ralph-barbosa-laugh-out-loud-comedy-club-ti
- ckets/15127303?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings
+ ckets/15127333?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings
  .
 LOCATION:Laugh Out Loud Comedy Club\, San Antonio
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/ralph-barbosa-laugh-out-loud-comedy-cl
- ub-tickets/15127303?REFERRAL_ID=tmfeed
+ ub-tickets/15127333?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pd@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T180000
-DTEND:20270101T203000
+UID:tm-LvZ18QnGqQ0RbhWNm46CU@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T180000
+DTEND:20270102T203000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -105,10 +132,26 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7p7@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T190000
-DTEND:20270101T213000
+UID:tm-G5dIZ_o2b93ji@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T190000
+DTEND:20270102T213000
+SUMMARY:Texas Stars vs Rockford IceHogs
+DESCRIPTION:Limited Mobility seats are NOT wheelchair accessible. H-E-B Ce
+ nter at Cedar Park is a cashless venue. Children who have had their 2nd b
+ irthday require a ticket for admission.\\n\\nhttps://www.ticketmaster.com
+ /texas-stars-vs-rockford-icehogs-cedar-park-texas-01-02-2027/event/3A0065
+ 13D85D272C\\n\\nRefreshed daily from live listings.
+LOCATION:H-E-B Center at Cedar Park\, Cedar Park
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/texas-stars-vs-rockford-icehogs-cedar-par
+ k-texas-01-02-2027/event/3A006513D85D272C
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-LvZ18QnGqQ0RbhWNm46CM@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T190000
+DTEND:20270102T213000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -119,58 +162,54 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-rZ7HnEZ1A4e43d@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T190000
-DTEND:20270101T213000
-SUMMARY:2027 La Flor Escondida: Hard Rock Cafe San Antonio's Selena Speake
- asy
-DESCRIPTION:This event is 21 and over. Any ticket holder unable to present
-  valid identification indicating that they are at least 21 years of age w
- ill not be admitted to this event\, and will not be eligible for a refund
- .\\n\\nhttps://www.ticketweb.com/event/2027-la-flor-escondida-hard-hard-r
- ock-cafe-tickets/15095483\\n\\nRefreshed daily from live listings.
-LOCATION:Hard Rock Cafe - San Antonio\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/2027-la-flor-escondida-hard-hard-rock-
- cafe-tickets/15095483
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAeobK@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T193000
-DTEND:20270101T220000
+UID:tm-Z7r9jZ1AAeobp@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T193000
+DTEND:20270102T220000
 SUMMARY:Reg Thomas
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAeobK\\n\\nRefreshed daily from 
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAeobp\\n\\nRefreshed daily from 
  live listings.
 LOCATION:Cap City Comedy Club\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeobK
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeobp
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-G5dIZ_KEP9_0p@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T200000
-DTEND:20270101T223000
-SUMMARY:Old 97's w/ Buttercup
+UID:tm-Z7r9jZ1AAZz-9@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T193000
+DTEND:20270102T220000
+SUMMARY:Texas A&M Aggies Mens Basketball vs. Auburn Tigers Mens Basketball
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAZz-9\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Reed Arena\, College Station
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZz-9
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5dIZ__QY6PBO@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T200000
+DTEND:20270102T223000
+SUMMARY:Gary Clark Jr. w/ Sana Sana Música
 DESCRIPTION:Please Note: SEATING Your Antones ticket grants you General Ad
  mission entry with standing room. Limited seating may be available on a f
  irst-come\, first-served basis\, but is subject to change show to show. I
  f you have an ADA request\, please reach out and we will do our best to a
- ccommodate you. PARKIN\\n\\nhttps://www.ticketmaster.com/old-97s-w-butter
- cup-austin-texas-01-01-2027/event/3A006539E55D9916\\n\\nRefreshed daily f
- rom live listings.
+ ccommodate you. PARKIN\\n\\nhttps://www.ticketmaster.com/gary-clark-jr-w-
+ sana-sana-austin-texas-01-02-2027/event/3A006596B01E5EA0\\n\\nRefreshed d
+ aily from live listings.
 LOCATION:Antone's Nightclub\, Austin
 STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/old-97s-w-buttercup-austin-texas-01-01-20
- 27/event/3A006539E55D9916
+URL:https://www.ticketmaster.com/gary-clark-jr-w-sana-sana-austin-texas-01
+ -02-2027/event/3A006596B01E5EA0
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pA@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T200000
-DTEND:20270101T223000
+UID:tm-LvZ18QnGqQ0RbhWNm46Cz@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T200000
+DTEND:20270102T223000
 SUMMARY:Holidays at The Rock Skating Rink
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
@@ -181,87 +220,31 @@ URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
  ets-8B9V0M?ref=ticketmaster
 END:VEVENT
 BEGIN:VEVENT
-UID:tm-16e0Z__FoG7U-EX@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T203000
-DTEND:20270101T230000
+UID:tm-Z7r9jZ1AAApu0@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T200000
+DTEND:20270102T223000
+SUMMARY:Los Palominos - 35th Anniversary Tour
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/event/Z7r9jZ1AAApu0\\n\\nRefreshed daily from 
+ live listings.
+LOCATION:Majestic Theatre San Antonio\, San Antonio
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/event/Z7r9jZ1AAApu0
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-16e0Z__FoG7U-nM@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270102T203000
+DTEND:20270102T230000
 SUMMARY:Ralph Barbosa
 DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
  tps://www.ticketweb.com/event/ralph-barbosa-laugh-out-loud-comedy-club-ti
- ckets/15127323?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings
+ ckets/15127313?REFERRAL_ID=tmfeed\\n\\nRefreshed daily from live listings
  .
 LOCATION:Laugh Out Loud Comedy Club\, San Antonio
 STATUS:CONFIRMED
 URL:https://www.ticketweb.com/event/ralph-barbosa-laugh-out-loud-comedy-cl
- ub-tickets/15127323?REFERRAL_ID=tmfeed
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ-wCK-ItE7pk@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T210000
-DTEND:20270101T233000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAeobf@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T214500
-DTEND:20270102T001500
-SUMMARY:Reg Thomas
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAeobf\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Cap City Comedy Club\, Austin
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAeobf
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-LvZ18QnGqQ0RbhWNm46CY@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270102T110000
-DTEND:20270102T133000
-SUMMARY:Holidays at The Rock Skating Rink
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.universe.com/events/holidays-at-the-rock-skating-rink-tickets-8
- B9V0M?ref=ticketmaster\\n\\nRefreshed daily from live listings.
-LOCATION:The Rock at La Cantera\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.universe.com/events/holidays-at-the-rock-skating-rink-tick
- ets-8B9V0M?ref=ticketmaster
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-rZ7HnEZ1Af8p7f@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270102T110000
-DTEND:20270102T133000
-SUMMARY:Pin Trading Meet Up at Hard Rock Cafe San Antonio
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketweb.com/event/pin-trading-meet-up-at-hard-rock-cafe-ticke
- ts/14416114\\n\\nRefreshed daily from live listings.
-LOCATION:Hard Rock Cafe - San Antonio\, San Antonio
-STATUS:CONFIRMED
-URL:https://www.ticketweb.com/event/pin-trading-meet-up-at-hard-rock-cafe-
- tickets/14416114
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-Z7r9jZ1AAvUO-@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270102T110000
-DTEND:20270102T133000
-SUMMARY:Baylor Bears Mens Basketball vs. Kansas State Wildcats Mens Basket
- ball
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/event/Z7r9jZ1AAvUO-\\n\\nRefreshed daily from 
- live listings.
-LOCATION:Foster Pavilion\, Waco
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/event/Z7r9jZ1AAvUO-
+ ub-tickets/15127313?REFERRAL_ID=tmfeed
 END:VEVENT
 END:VCALENDAR

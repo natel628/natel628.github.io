@@ -6,38 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:What's Happening? - Near Asheville\, NC
 X-WR-CALDESC:Upcoming events within 100 miles of Asheville\, NC.
 BEGIN:VEVENT
-UID:tm-G5viZ_4mLFlGj@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T180000
-DTEND:20270101T203000
-SUMMARY:Smokies Winter Wonderland Light Show
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-light-show-knoxville
- -tennessee-01-01-2027/event/1B00655B9F22B31C\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
- ville-tennessee-01-01-2027/event/1B00655B9F22B31C
-END:VEVENT
-BEGIN:VEVENT
-UID:tm-G5viZ_pCurpem@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
-DTSTART:20270101T180000
-DTEND:20270101T203000
-SUMMARY:Smokies Winter Wonderland Train Ride
-DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
- tps://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knoxville
- -tennessee-01-01-2027/event/1B0065638D7960AE\\n\\nRefreshed daily from li
- ve listings.
-LOCATION:Covenant Health Park\, Knoxville
-STATUS:CONFIRMED
-URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
- ville-tennessee-01-01-2027/event/1B0065638D7960AE
-END:VEVENT
-BEGIN:VEVENT
 UID:tm-G5eVZ_2pXWojm@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T130000
 DTEND:20270102T153000
 SUMMARY:Charlotte Hornets vs. Cleveland Cavaliers
@@ -52,7 +22,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-cleveland-cavaliers-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AA7KCf@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T130000
 DTEND:20270102T153000
 SUMMARY:Appalachian State Mountaineers Mens Basketball vs. South Alabama J
@@ -66,7 +36,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AA7KCf
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAAJoI@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T143000
 DTEND:20270102T170000
 SUMMARY:Davidson College Wildcats Mens Basketball vs. Dayton Flyers Mens B
@@ -80,7 +50,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAAJoI
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ9vx@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
 SUMMARY:Terence Young
@@ -93,7 +63,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ9vx
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_4mLalGn@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
 SUMMARY:Smokies Winter Wonderland Light Show
@@ -108,7 +78,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_pCuLUd6@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T180000
 DTEND:20270102T203000
 SUMMARY:Smokies Winter Wonderland Train Ride
@@ -123,7 +93,7 @@ URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1AfusoV@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T190000
 DTEND:20270102T213000
 SUMMARY:Yacht Rock Radio Live
@@ -137,7 +107,7 @@ URL:https://www.ticketweb.com/event/yacht-rock-radio-live-the-premier-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2Tpwi_H@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T190500
 DTEND:20270102T213500
 SUMMARY:Greenville Swamp Rabbits vs. Jacksonville Icemen
@@ -153,7 +123,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-jacksonville-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_4ULgImb@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T193000
 DTEND:20270102T220000
 SUMMARY:Congress the Band
@@ -171,7 +141,7 @@ URL:https://www.ticketmaster.com/congress-the-band-charlotte-north-carolin
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_3JY0uNt@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T193000
 DTEND:20270102T220000
 SUMMARY:Knoxville Ice Bears vs. Fayetteville Marksmen
@@ -188,7 +158,7 @@ URL:https://www.ticketmaster.com/knoxville-ice-bears-vs-fayetteville-marks
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_8BdU9Zz@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T200000
 DTEND:20270102T223000
 SUMMARY:Tennessee Volunteers Mens Basketball vs. Vanderbilt Commodores Men
@@ -207,7 +177,7 @@ URL:https://www.ticketmaster.com/tennessee-volunteers-mens-basketball-vs-v
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-Z7r9jZ1AAZ9vN@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T203000
 DTEND:20270102T230000
 SUMMARY:Terence Young
@@ -220,7 +190,7 @@ URL:https://www.ticketmaster.com/event/Z7r9jZ1AAZ9vN
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1A4vICd@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270102T210000
 DTEND:20270102T233000
 SUMMARY:Govinda & Subsqwad Remystify Tour
@@ -236,7 +206,7 @@ URL:https://www.ticketweb.com/event/govinda-subsqwad-remystify-tour-the-80
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_FNxdCC8@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270103T130000
 DTEND:20270103T153000
 SUMMARY:Registix Reserve Access (Not A Game Ticket) - Seahawks at Panthers
@@ -254,7 +224,7 @@ URL:https://www.ticketmaster.com/registix-reserve-access-not-a-game-charlo
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_kmM9ris@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270103T130000
 DTEND:20270103T153000
 SUMMARY:Carolina Panthers v Seattle Seahawks
@@ -272,7 +242,7 @@ URL:https://www.ticketmaster.com/carolina-panthers-v-seattle-seahawks-char
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_KSdBqSc@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270103T140000
 DTEND:20270103T163000
 SUMMARY:Clemson University Tigers Women's Basketball vs. North Carolina Ta
@@ -288,7 +258,7 @@ URL:https://www.ticketmaster.com/clemson-university-tigers-womens-basketba
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2TpSjQF@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270103T150500
 DTEND:20270103T173500
 SUMMARY:Greenville Swamp Rabbits vs. Jacksonville Icemen
@@ -304,7 +274,7 @@ URL:https://www.ticketmaster.com/greenville-swamp-rabbits-vs-jacksonville-
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5viZ_o2j2g5h@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270103T170000
 DTEND:20270103T193000
 SUMMARY:Tennessee Lady Volunteers Women's Basketball vs. Ole Miss Rebels W
@@ -322,8 +292,38 @@ URL:https://www.ticketmaster.com/tennessee-lady-volunteers-womens-basketba
  ll-vs-knoxville-tennessee-01-03-2027/event/1B006513DC3F52DB
 END:VEVENT
 BEGIN:VEVENT
+UID:tm-G5viZ_4mL1DGS@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270103T180000
+DTEND:20270103T203000
+SUMMARY:Smokies Winter Wonderland Light Show
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/smokies-winter-wonderland-light-show-knoxville
+ -tennessee-01-03-2027/event/1B00655B9F2BB333\\n\\nRefreshed daily from li
+ ve listings.
+LOCATION:Covenant Health Park\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/smokies-winter-wonderland-light-show-knox
+ ville-tennessee-01-03-2027/event/1B00655B9F2BB333
+END:VEVENT
+BEGIN:VEVENT
+UID:tm-G5viZ_pCu-kd2@whats-happening.natel628.github.io
+DTSTAMP:20270102T135500Z
+DTSTART:20270103T180000
+DTEND:20270103T203000
+SUMMARY:Smokies Winter Wonderland Train Ride
+DESCRIPTION:Listed by Ticketmaster with no additional description.\\n\\nht
+ tps://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knoxville
+ -tennessee-01-03-2027/event/1B0065638D8460CF\\n\\nRefreshed daily from li
+ ve listings.
+LOCATION:Covenant Health Park\, Knoxville
+STATUS:CONFIRMED
+URL:https://www.ticketmaster.com/smokies-winter-wonderland-train-ride-knox
+ ville-tennessee-01-03-2027/event/1B0065638D8460CF
+END:VEVENT
+BEGIN:VEVENT
 UID:tm-G5eVZ_2pXX-jM@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270105T190000
 DTEND:20270105T213000
 SUMMARY:Charlotte Hornets vs. Atlanta Hawks
@@ -338,7 +338,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-atlanta-hawks-charlo
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-G5eVZ_2pXTsjT@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270107T190000
 DTEND:20270107T213000
 SUMMARY:Charlotte Hornets vs. Denver Nuggets
@@ -353,7 +353,7 @@ URL:https://www.ticketmaster.com/charlotte-hornets-vs-denver-nuggets-charl
 END:VEVENT
 BEGIN:VEVENT
 UID:tm-rZ7HnEZ1Afus37@whats-happening.natel628.github.io
-DTSTAMP:20270101T150929Z
+DTSTAMP:20270102T135500Z
 DTSTART:20270108T190000
 DTEND:20270108T213000
 SUMMARY:King Nothing & Appetite for Illusion - Metallica & Guns & Roses Tr
